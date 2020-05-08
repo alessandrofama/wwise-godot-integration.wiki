@@ -6,7 +6,8 @@ This is a list of possible ideas and things we could do, in no particular order:
 * WAAPI integration
 * Integration app (similar to Wwise launcher)
 * Platform support for Windows, Mac, iOS and Android
-* Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper
+* Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper
+* Custom I/O support
 * Multi-platform compilation of the GDNative wrapper with VS and Scons
 * Integration documentation
 * Wwise plugins support and testing
