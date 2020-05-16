@@ -18,3 +18,6 @@ This is a list of possible ideas and things we could do, in no particular order:
 * ~~Investigate swapping debug, profile and release GDNative wrapper DLLs in Godot (initially done in .godot)~~
 * Integration demos (e.g. integrate Wwise in a game demo)
 * ~~Wwise_IDs.h conversion script to GDScript constants~~
+* System-specific events handling for iOS and Android
+* External sources support
+* Game-defined aux sends
