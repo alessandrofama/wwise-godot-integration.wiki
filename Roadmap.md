@@ -13,7 +13,7 @@ This is a list of possible ideas and things we could do, in no particular order:
 * Wwise plugins support and testing
 * GDNative wrapper testbed
 * GDNative wrapper custom memory allocators (e.g. Godot allocators)
-* Wwise callbacks support
+* Wwise callbacks support (integration with Godot signals?)
 * Wwise spatial audio integration in Godot
 * ~~Investigate swapping debug, profile and release GDNative wrapper DLLs in Godot (initially done in .godot)~~
 * Integration demos (e.g. integrate Wwise in a game demo)
