@@ -8,7 +8,7 @@ This is a list of possible ideas and things we could do, in no particular order:
 * Platform support for ~~Windows, Mac,~~ iOS and Android
 * Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper
 * Custom I/O support
-* Multi-platform compilation of the GDNative wrapper with VS and Scons
+* ~~Multi-platform compilation of the GDNative wrapper with VS and Scons~~
 * Integration documentation
 * Wwise plugins support and testing
 * GDNative wrapper testbed
