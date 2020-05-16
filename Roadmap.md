@@ -21,3 +21,4 @@ This is a list of possible ideas and things we could do, in no particular order:
 * System-specific events handling for iOS and Android
 * External sources support
 * Game-defined aux sends
+* Localisation support (AK::StreamMgr::SetCurrentLanguage)
