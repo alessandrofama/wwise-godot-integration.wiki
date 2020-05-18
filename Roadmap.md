@@ -22,3 +22,5 @@ This is a list of possible ideas and things we could do, in no particular order:
 * External sources support
 * Game-defined aux sends
 * Localisation support (AK::StreamMgr::SetCurrentLanguage)
+* Add CI builds
+* GDNative wrapper unit tests (as GDScripts?)
