@@ -13,7 +13,7 @@ This is a list of possible ideas and things we could do, in no particular order:
 * Localisation support (AK::StreamMgr::SetCurrentLanguage)
 * Integration documentation
 * Wwise plugins support and testing
-* GDNative wrapper testbed
+* ~~GDNative wrapper testbed~~
 * ~~GDNative wrapper custom memory allocators (e.g. Godot allocators)~~
 * ~~Wwise callbacks support (integration with Godot signals?)~~
 * Wwise spatial audio integration in Godot
