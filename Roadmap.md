@@ -1,7 +1,7 @@
 This is a list of possible ideas and things we could do, in no particular order:
 
 * Custom Visual Script nodes for Godot (post Wwise event, load Wwise bank etc)
-* Custom Godot nodes (similar to Unity integration AkSoundBank, AkAmbient etc)
+* ~~Custom Godot nodes (similar to Unity integration AkSoundBank, AkAmbient etc)~~
 * Godot 4.0 support (when it comes out)
 * WAAPI integration
 * Integration app (similar to Wwise launcher)
