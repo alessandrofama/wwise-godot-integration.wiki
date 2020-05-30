@@ -1,6 +1,6 @@
 This is a list of possible ideas and things we could do, in no particular order:
 
-* Custom Visual Script nodes for Godot (post Wwise event, load Wwise bank etc)
+* ~~Custom Visual Script nodes for Godot (post Wwise event, load Wwise bank etc)~~
 * ~~Custom Godot nodes (similar to Unity integration AkSoundBank, AkAmbient etc)~~
 * Godot 4.0 support (when it comes out)
 * WAAPI integration
@@ -10,7 +10,7 @@ This is a list of possible ideas and things we could do, in no particular order:
 * Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper
 * Custom I/O support
 * ~~Multi-platform compilation of the GDNative wrapper with VS and Scons~~
-* Localisation support (AK::StreamMgr::SetCurrentLanguage)
+* ~~Localisation support (AK::StreamMgr::SetCurrentLanguage)~~
 * Integration documentation
 * Wwise plugins support and testing
 * ~~GDNative wrapper testbed~~
