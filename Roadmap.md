@@ -7,7 +7,7 @@ This is a list of possible ideas and things we could do, in no particular order:
 * Integration app (similar to Wwise launcher)
 * Platform support for ~~Windows, Mac,~~ iOS and Android
 * System-specific events handling for iOS and Android
-* Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper
+* ~~Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper~~
 * Custom I/O support
 * ~~Multi-platform compilation of the GDNative wrapper with VS and Scons~~
 * ~~Localisation support (AK::StreamMgr::SetCurrentLanguage)~~
