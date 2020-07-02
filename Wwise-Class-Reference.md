@@ -2,10 +2,10 @@
 
 | | |
 |-|-|
-| bool | load_bank(String bank_name) |
-| bool | load_bank_id(int bank_id) |
-| bool | unload_bank(String bank_id) |
-| bool | unload_bank_id(int bank_id) |
+| bool | [load_bank](#load-bank)(String bank_name) |
+| bool | [load_bank_id](#load-bank-id)(int bank_id) |
+| bool | [unload_bank](#unload-bank)(String bank_id) |
+| bool | [unload_bank_id](#unload-bank-id)(int bank_id) |
 | bool | register_listener(Object game_object) |
 | bool | register_game_obj(Object game_object, String game_object_name) |
 | bool | unregister_game_obj(Object game_object) |
@@ -49,5 +49,50 @@
 | bool | remove_output(int output_id) |
 | bool | suspend(bool render_anyway) |
 | bool | wakeup_from_suspend() |
+
+## Method descriptions
+
+* bool **load_bank**(String bank_name)<a name="load-bank"></a>
+
+Loads a bank with the given `bank_name`. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456fa178ce8ebebe67b21a0348818fb.html).
+
+Note: You need to check the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [load_bank_id](#load-bank-id) as the alternative method.
+
+Returns `true` if bank loading succeeded.
+
+***
+
+* bool **load_bank_id**(int bank_id)<a name="load-bank-id"></a>
+
+Loads a bank with the given `bank_id`. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a94aeed6bd9baaf2da1f62aeb2d2c739d.html).
+
+Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [load_bank](#load-bank) as the alternative method.
+
+Returns `true` if bank loading succeeded.
+
+***
+
+* bool **unload_bank**(String bank_name)<a name="unload-bank"></a>
+
+Unloads a bank with the given `bank_name`. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a90ea19e018f672864b8c912ab119f531.html).
+
+Note: You need to check the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [unload_bank_id](#unload-bank-id) as the alternative method.
+
+Returns `true` if bank unloading succeeded.
+
+***
+
+
+* bool **unload_bank_id**(int bank_id)<a name="unload-bank-id"></a>
+
+Unloads a bank with the given `bank_id`. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a4845e3290daebae86782ef10120f3709.html).
+
+Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [unload_bank_id](#unload-bank) as the alternative method.
+
+Returns `true` if bank unloading succeeded.
+
+
+
+
 
 
