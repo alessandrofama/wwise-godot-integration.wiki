@@ -6,16 +6,16 @@
 | bool | [load_bank_id](#load-bank-id)(int bank_id) |
 | bool | [unload_bank](#unload-bank)(String bank_id) |
 | bool | [unload_bank_id](#unload-bank-id)(int bank_id) |
-| bool | register_listener(Object game_object) |
-| bool | register_game_obj(Object game_object, String game_object_name) |
-| bool | unregister_game_obj(Object game_object) |
-| bool | set_listeners(Object game_object, Object listener) |
-| bool | set_3d_position(Object game_object, Transform transform) |
-| bool | set_2d_position(Object game_object, Transform2D transform2D, float z_depth) |
-| int | post_event(String event_name, Object game_object) |
-| int | post_event_callback(String event_name, int flags, Object game_object) |
-| int | post_event_id(int event_id, Object game_object) |
-| int | post_event_id_callback(int event_id, int flags, Object game_object) |
+| bool | [register_listener](#register-listener)(Object game_object) |
+| bool | [register_game_obj](#register-game-obj)(Object game_object, String game_object_name) |
+| bool | [unregister_game_obj](#unregister-game-obj)(Object game_object) |
+| bool | [set_listeners](#set-listeners)(Object game_object, Object listener) |
+| bool | [set_3d_position](#set-3d-position)(Object game_object, Transform transform) |
+| bool | [set_2d_position](#set-2d-position)(Object game_object, Transform2D transform2D, float z_depth) |
+| int | [post_event](#post-event)(String event_name, Object game_object) |
+| int | [post_event_callback](#post-event-callback)(String event_name, int flags, Object game_object) |
+| int | [post_event_id](#post-event-id)(int event_id, Object game_object) |
+| int | [post_event_id_callback](post-event-id-callback)(int event_id, int flags, Object game_object) |
 | bool | stop_event(int playing_id, int fade_time, int interpolation) |
 | bool | set_switch(String switch_group, String switch_state, Object game_object) |
 | bool | set_switch_id(int switch_group_id, int switch_state_id, Object game_object) |
@@ -82,7 +82,6 @@ Returns `true` if bank unloading succeeded.
 
 ***
 
-
 * bool **unload_bank_id**(int bank_id)<a name="unload-bank-id"></a>
 
 Unloads a bank with the given `bank_id`. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a4845e3290daebae86782ef10120f3709.html).
@@ -91,8 +90,86 @@ Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Sett
 
 Returns `true` if bank unloading succeeded.
 
+***
 
+* bool **register_listener**(Object game_object)<a name="register-listener"></a>
 
+Registers a listener with the given `game_object`. 
 
+Returns `true` if registering succeeded.
+
+***
+
+* bool **register_game_obj**(Object game_object, String game_object_name)<a name="register-game-obj"></a>
+
+Registers a game object with the given `game_object` and `game_object_name`. Calls [AK::SoundEngine::RegisterGameObj](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a8c00a13419faa96dfaa8883e4d5de6ca.html).
+
+Returns `true` if registering succeeded.
+
+***
+
+* bool **unregister_game_obj**(Object game_object)<a name="unregister-game-obj"></a>
+
+Unregisters a game object with the given `game_object`. Calls [AK::SoundEngine::UnregisterGameObj](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a171b5ec486711d7a750ce8af09a69efc.html).
+
+Returns `true` if unregistering succeeded.
+
+***
+
+* bool **set_listeners**(Object emitter, Object listener)<a name="set-listeners"></a>
+
+Associates game object `emitter` with `listener` object. Calls [AK::SoundEngine::SetListeners](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a594672b3c08588e3c3b6965e3299ca4a.html).
+
+Returns `true` if succeded.
+
+***
+
+* bool **set_3d_position**(Object game_object, Transform transform)<a name="set-3d-position"></a>
+
+Sets the 3D position of the given `game_object` with the given `transform`. Calls [AK::SoundEngine::SetPosition](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1d3ce88c88683855f22bcfb10e43d567.html).
+
+Returns `true` if positioning succeded.
+
+***
+
+* bool **set_2d_position**(Object game_object, Transform2D transform2D, float z_depth)<a name="set-2d-position"></a>
+
+Sets the 3D position of the given `game_object` with the given `transform2D` and `z_depth`. Calls [AK::SoundEngine::SetPosition](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1d3ce88c88683855f22bcfb10e43d567.html).
+
+Use the `z_depth` parameter to position the game object on the z-axis.
+
+Returns `true` if positioning succeded.
+
+***
+
+* int **post_event**(String event_name, Object game_object)<a name="post-event"></a>
+
+Posts an Event with the given `event_name` on the given `game_object` to the sound engine. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_af834fd2f3fd0488d23b7cc72b9424b59.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
+***
+
+* int **post_event_callback**(String event_name, int flags, Object game_object)<a name="post-event-callback"></a>
+
+Posts an Event (with callbacks) with the given `event_name` on the given `game_object` to the sound engine. Pass the `AKCallbackType` bitmask specified in the `AkUtils` class to `flags`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_af834fd2f3fd0488d23b7cc72b9424b59.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
+***
+
+* int **post_event_id**(int event_id, Object game_object)<a name="post-event-id"></a>
+
+Posts an Event with the given `event_id` on the given `game_object` to the sound engine. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456e3cee77348a2e1132424768236e0.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
+***
+
+* int **post_event_id_callback**(String event_name, int flags, Object game_object)<a name="post-event-id-callback"></a>
+
+Posts an Event (with callbacks) with the given `event_id` on the given `game_object` to the sound engine. Pass the `AKCallbackType` bitmask specified in the `AkUtils` class to `flags`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456e3cee77348a2e1132424768236e0.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 
