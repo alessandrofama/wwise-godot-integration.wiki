@@ -86,7 +86,7 @@ Returns `true` if bank unloading succeeded.
 
 Unloads a bank with the given `bank_id`. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a4845e3290daebae86782ef10120f3709.html).
 
-Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [unload_bank_id](#unload-bank) as the alternative method.
+Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [unload_bank](#unload-bank) as the alternative method.
 
 Returns `true` if bank unloading succeeded.
 
