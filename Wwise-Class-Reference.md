@@ -212,3 +212,19 @@ Sets the given `state_value_id` of the `state_group_id`. Calls [AK::SoundEngine:
 
 Returns `true` if setting the state succeeded.
 
+***
+
+* float **get_rtpc**(String rtpc_name, Object game_object)<a name="get-rtpc"></a>
+
+Gets the RTPC value of the given `rtpc_name` of the `game_object`. Calls [AK::SoundEngine::Query::GetRTPCValue](https://www.audiokinetic.com/library/2017.1.9_6501/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_a2bbdf4f43a2fcc72ea2a2bde9248a5f8.html).
+
+Returns the RTPC value if succeeded, 1 if failed.
+
+
+***
+
+* float **get_rtpc_id**(int rtpc_id, Object game_object)<a name="get-rtpc-id"></a>
+
+Gets the RTPC value of the given `rtpc_id` of the `game_object`. Calls [AK::SoundEngine::Query::GetRTPCValue]https://www.audiokinetic.com/library/2017.1.9_6501/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_ae5eebf2e9e717e1ac691cb887e4f2e2f.html).
+
+Returns the RTPC value if succeeded, 1 if failed.
