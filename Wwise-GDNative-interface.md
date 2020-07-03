@@ -27,13 +27,13 @@
 | bool | [set_rtpc_id](#set-rtpc-id)(int rtpc_id, float rtpc_value, Object game_object) |
 | bool | [post_trigger](#post-trigger)(String trigger_name, Object game_object) |
 | bool | [post_trigger_id](#post-trigger-id)(int trigger_id, Object game_object) |
-| int | post_external_source(String event_name, Object game_object, String source_object_name, String file_name, int id_codec) |
-| int | post_external_source_id(int event_id, Object game_object, int source_object_id, String file_name, int id_codec) |
-| int | get_source_play_position(int playing_id, bool extrapolate) |
-| Dictionary | get_playing_segment_info(int playing_id, bool extrapolate) |
-| bool | set_game_obj_output_bus_volume(int event_id, int listener_id, float control_value) |
-| bool | set_game_obj_aux_send_values(int event_id, Array ak_aux_send_values, int send_values) |
-| bool | set_obj_obstruction_and_occlusion(int event_id, int listener_id, float calculated_obs, float calculated_occ) |
+| int | [post_external_source](#post-external-source)(String event_name, Object game_object, String source_object_name, String file_path, int id_codec) |
+| int | [post_external_source_id](#post-external_source_id)(int event_id, Object game_object, int source_object_id, String file_path, int id_codec) |
+| int | [get_source_play_position](#get-source-play-position)(int playing_id, bool extrapolate) |
+| Dictionary | [get_playing_segment_info](#get-playing-segment-info)(int playing_id, bool extrapolate) |
+| bool | [set_game_obj_output_bus_volume](#set-game-obj-output-bus-volume)(int game_obj_id, int listener_id, float control_value) |
+| bool | [set_game_obj_aux_send_values](#set-game-obj-aux-send-values)(int game_obj_id, Array ak_aux_send_values, int send_values) |
+| bool | [set_obj_obstruction_and_occlusion](#set-obj-obstruction-and-occlusion)(int game_obj_id, int listener_id, float calculated_obs, float calculated_occ) |
 | bool | set_geometry(Array vertices, Array triangles, String acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room) |
 | bool | remove_geometry(Object game_object) |
 | bool | register_spatial_listener(Object game_object) |
@@ -263,3 +263,56 @@ Returns `true` if posting the trigger succeeded.
 
 ***
 
+* int **post_external_source**(String event_name, Object game_object, String source_object_name, String file_path, int id_codec)<a name="post-external-source"></a>
+
+Posts an Event with the given `event_name` with an External Source on the `game_object`. `source_object_name` is the Wwise External Source SFX name added through the Contents Editor in the authoring application. `file_path` refers to the relative file path of the external source specified in the Output Path of the External Sources settings in the authoring application. Pass the AkCodecID value defined in `AkUtils` class to `id_codec`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_af834fd2f3fd0488d23b7cc72b9424b59.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
+***
+
+* int **post_external_source_id**(int event_id, Object game_object, int source_object_id, String file_path, int id_codec)<a name="post-external-source-id"></a>
+
+Posts an Event with the given `event_id` with an External Source on the `game_object`. `source_object_id` is the Wwise External Source SFX ID added through the Contents Editor in the authoring application. `file_path` refers to the relative file path of the external source specified in the Output Path of the External Sources settings in the authoring application. Pass the AkCodecID value defined in `AkUtils` class to `id_codec`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456e3cee77348a2e1132424768236e0.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
+***
+
+* int **get_source_play_position**(int playing_id, bool extrapolate)<a name="get-source-play-position"></a>
+
+Gets the current position of the source associated with the given `playing_id`, obtained from [post_event_callback](#post-event-callback)() or [post_event_id_callback](post-event-id-callback)(). You need to pass the `AK_EnableGetSourcePlayPosition` AkCallbackType flag defined in the `AkUtils` class to use this method. Calls [AK::SoundEngine::GetSourcePlayPosition](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a737d48fb95c6dba29fea700fe5c05819.html).
+
+Returns the current position of the source if succeeded, 0 if failed.
+
+***
+
+* Dictionary **get_playing_segment_info**(int playing_id, bool extrapolate)<a name="get-playing-segment-info"></a>
+
+Queries information on the active segment of a music object that is playing, associated with the given `playing_id`, obtained from [post_event_callback](#post-event-callback)() or [post_event_id_callback](post-event-id-callback)(). You need to pass the `AK_EnableGetMusicPlayPosition` AkCallbackType flag defined in the `AkUtils` class to use this method. Calls [AK::MusicEngine::GetPlayingSegmentInfo](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_music_engine_a94879bd2ae7268ca3a2206c0a3f32858.html).
+
+Returns a Dictionary with the segment info.
+
+***
+
+* bool **set_game_obj_output_bus_volume**(int game_obj_id, int listener_id, float control_value)<a name="set-game-obj-output-bus-volume"></a>
+
+Sets the Output Bus Volume of the given `game_object_id`. Calls [AK::SoundEngine::SetGameObjectOutputBusVolume](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ae43cb04666771a193c1b38422e3dab44.html).
+
+Returns `true` if setting the Output Bus Volume succeeded.
+
+***
+
+* bool **set_game_obj_aux_send_values**(int game_obj_id, Array ak_aux_send_values, int send_values)<a name="set-game-obj-aux-send-values"></a>
+
+Sets the Auxiliary Busses to route the specified game object with `game_obj_id`. Pass an Array of Dictionaries to `ak_aux_send_values` representing environments. The Dictionaries should contain the keys `aux_bus_id` (the Aux Bus ID) and `control_value` (float representing the attenuation or amplification factor applied to the volume of the sound going through the auxiliary bus). Pass the number of environments to `send_values`, 0 to clear the game object's auxiliary send. Calls [AK::SoundEngine::SetGameObjectAuxSendValues](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_aeaeb62e80152a4cfb0447a9d30ef3216.html).
+
+Returns `true` if succeeded.
+
+***
+
+* bool **set_obj_obstruction_and_occlusion**(int game_obj_id, int listener_id, float calculated_obs, float calculated_occ)<a name="set-obj-obstruction-and-occlusion"></a>
+
+Sets a game object's specified with `game_obj_id` obstruction and occlusion levels. It's up to you to calculate the `calculated_obs` and `calculated_occ` values. Calls [AK::SoundEngine::SetObjObstructionAndOcclusion](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a493a3e75c9a0b86156fc9fba8b00020a.html).
+
+Returns `true` if succeeded.
