@@ -354,7 +354,7 @@ Returns `true` if registering the spatial audio listener succeeded.
 
 Adds a room with the given `game_object`. Pass the reverb aux bus that is associated with the room to `ak_aux_bus_id`. Calls [AK::SpatialAudio::SetRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a066977e6cf9cb48d636bda48eb8ebfc6.html).
 
-Returns `true`` if setting the room succeeded.
+Returns `true` if setting the room succeeded.
 
 ***
 
@@ -362,7 +362,7 @@ Returns `true`` if setting the room succeeded.
 
 Removes a room with the given `game_object`. Calls [AK::SpatialAudio::RemoveRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a212fcbfb076cf2e08c1d6ac44e19cf88.html).
 
-Returns `true`` if removing the room succeeded.
+Returns `true` if removing the room succeeded.
 
 ***
 
