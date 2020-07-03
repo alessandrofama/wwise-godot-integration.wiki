@@ -21,12 +21,12 @@
 | bool | [set_switch_id](#set-switch-id)(int switch_group_id, int switch_state_id, Object game_object) |
 | bool | [set_state](#set-state)(String state_group, String state_value) |
 | bool | [set_state_id](#set-state-id)(int state_group_id, int state_value_id) |
-| float | get_rtpc(String rtpc_name, Object game_object) |
-| float | get_rtpc_id(int rtpc_id, Object game_object) |
-| bool | set_rtpc(String rtpc_name, float rtpc_value, Object game_object) |
-| bool | set_rtpc_id(int rtpc_id, float rtpc_value, Object game_object) |
-| bool | post_trigger(String trigger_name, Object game_object) |
-| bool | post_trigger_id(int trigger_id, Object game_object) |
+| float | [get_rtpc](#get-rtpc)(String rtpc_name, Object game_object) |
+| float | [get_rtpc_id](#get-rtpc-id)(int rtpc_id, Object game_object) |
+| bool | [set_rtpc](#set-rtpc)(String rtpc_name, float rtpc_value, Object game_object) |
+| bool | [set_rtpc_id](#set-rtpc-id)(int rtpc_id, float rtpc_value, Object game_object) |
+| bool | [post_trigger](#post-trigger)(String trigger_name, Object game_object) |
+| bool | [post_trigger_id](#post-trigger-id)(int trigger_id, Object game_object) |
 | int | post_external_source(String event_name, Object game_object, String source_object_name, String file_name, int id_codec) |
 | int | post_external_source_id(int event_id, Object game_object, int source_object_id, String file_name, int id_codec) |
 | int | get_source_play_position(int playing_id, bool extrapolate) |
@@ -128,7 +128,7 @@ Returns `true` if succeded.
 
 Sets the 3D position of the given `game_object` with the given `transform`. Calls [AK::SoundEngine::SetPosition](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1d3ce88c88683855f22bcfb10e43d567.html).
 
-Returns `true` if positioning succeded.
+Returns `true` if positioning succeeded.
 
 ***
 
@@ -228,3 +228,38 @@ Returns the RTPC value if succeeded, 1 if failed.
 Gets the RTPC value of the given `rtpc_id` of the `game_object`. Calls [AK::SoundEngine::Query::GetRTPCValue](https://www.audiokinetic.com/library/2017.1.9_6501/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_ae5eebf2e9e717e1ac691cb887e4f2e2f.html).
 
 Returns the RTPC value if succeeded, 1 if failed.
+
+***
+
+* bool **set_rtpc**(String rtpc_name, float rtpc_value, Object game_object)<a name="set-rtpc"></a> 
+
+Sets the RTPC `rtpc_name` with the given `rtpc_value` on the `game_object`. Calls [AK::SoundEngine::SetRTPCValue](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a4ee9f988753c11ff387256f348c474b1.html).
+
+Returns `true` if setting the RTPC succeeded.
+
+***
+
+* bool **set_rtpc_id**(int rtpc_id, float rtpc_value, Object game_object)<a name="set-rtpc-id"></a> 
+
+Sets the RTPC `rtpc_id` with the given `rtpc_value` on the `game_object`. Calls [AK::SoundEngine::SetRTPCValue](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ac2eb2d937d25f74ff497c67dc1afbd04.html).
+
+Returns `true` if setting the RTPC succeeded.
+
+***
+
+* bool **post_trigger**(String trigger_name, Object game_object)<a name="post-trigger"></a> 
+
+Posts a trigger with the given `trigger_name` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a869c62153fc1fab269a2eaf745063b55.html).
+
+Returns `true` if posting the trigger succeeded.
+
+***
+
+* bool **post_trigger_id**(int trigger_id, Object game_object)<a name="post-trigger-id"></a>  
+
+Posts a trigger with the given `trigger_id` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_aae9e3e383b48f9b08cc3f951bfc2d09f.html).
+
+Returns `true` if posting the trigger succeeded.
+
+***
+
