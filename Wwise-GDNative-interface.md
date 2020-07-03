@@ -34,12 +34,12 @@
 | bool | [set_game_obj_output_bus_volume](#set-game-obj-output-bus-volume)(int game_obj_id, int listener_id, float control_value) |
 | bool | [set_game_obj_aux_send_values](#set-game-obj-aux-send-values)(int game_obj_id, Array ak_aux_send_values, int send_values) |
 | bool | [set_obj_obstruction_and_occlusion](#set-obj-obstruction-and-occlusion)(int game_obj_id, int listener_id, float calculated_obs, float calculated_occ) |
-| bool | set_geometry(Array vertices, Array triangles, String acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room) |
-| bool | remove_geometry(Object game_object) |
-| bool | register_spatial_listener(Object game_object) |
-| bool | set_room(Object game_object, int ak_aux_bus_id, String room_name) |
-| bool | remove_room(Object game_object) |
-| bool | set_portal(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name) |
+| bool | [set_geometry](#set-geometry)(Array vertices, Array triangles, String acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room) |
+| bool | [remove_geometry](#remove-geometry)(Object game_object) |
+| bool | [register_spatial_listener](#register-spatial-listener)(Object game_object) |
+| bool | [set_room](#set-room)(Object game_object, int ak_aux_bus_id, String room_name) |
+| bool | [remove_room](#remove-room)(Object game_object) |
+| bool | [set_portal](#set-portal)(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name) |
 | bool | remove_portal(Object game_object) |
 | bool | set_game_obj_in_room(Object game_object, Object room) |
 | bool | remove_game_obj_from_room(Object game_object) |
@@ -316,3 +316,57 @@ Returns `true` if succeeded.
 Sets a game object's specified with `game_obj_id` obstruction and occlusion levels. It's up to you to calculate the `calculated_obs` and `calculated_occ` values. Calls [AK::SoundEngine::SetObjObstructionAndOcclusion](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a493a3e75c9a0b86156fc9fba8b00020a.html).
 
 Returns `true` if succeeded.
+
+***
+
+* bool set_geometry(Array vertices, Array triangles, String acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room)<a name="set-geometry"></a>
+
+Adds a set of geometry from the SpatialAudio module for geometric reflection and diffaction processing on the given 'game_object'. `vertices` should be an Array containing Vertices (Vector3), pass an Array of triangles (int) to `triangles`. `enable_diffraction` enables or disables geometric diffraction for this geometry, `enable_diffraction_on_boundary_edges` enables or disables geometric diffraction on boundary edges for this geometry. Pass the `associated_room` object if the geometry is inside a room, doing so reduces the search space for ray casting performed by reflection and diffraction calculations. Pass `null` if the geometry should have a global scope. Calls [AK::SpatialAudio::SetGeometry](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a69dfb7d3669a0234e1c5cb6622db7ba3.html).
+
+Returns `true` if adding the geometry set succeeded.
+
+TODO: AcousticTexture
+
+***
+
+* bool **remove_geometry**(Object game_object)<a name="remove-geometry"></a>
+
+Removes a set of geometry to the SpatialAudio API. Pass the `game_object` that was used to register the geometry. Calls [AK::SpatialAudio::RemoveGeometry](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ae1b3729c8a5e6363b9cab07e96048d0d.html).
+
+Returns `true` if removing the geometry set succeeded.
+
+
+***
+
+* bool **register_spatial_listener**(Object game_object)<a name="register-spatial-listener"></a>
+
+Registers a spatial audio listener with the given `game_object`. 
+
+Note: There can be only one Spatial Audio listener registered at any given time
+
+Calls [AK::SpatialAudio::RegisterListener](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a0ee9e8e5343212c07a73500f5b533064.html).
+
+Returns `true` if registering the spatial audio listener succeeded.
+
+***
+
+* bool **set_room**(Object game_object, int ak_aux_bus_id, String room_name)<a name="set-room"></a>
+
+Adds a room with the given `game_object`. Pass the reverb aux bus that is associated with the room to `ak_aux_bus_id`. Calls [AK::SpatialAudio::SetRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a066977e6cf9cb48d636bda48eb8ebfc6.html).
+
+Returns `true`` if setting the room succeeded.
+
+***
+
+* bool **remove_room**(Object game_object)<a name="remove-room"></a>
+
+Removes a room with the given `game_object`. Calls [AK::SpatialAudio::RemoveRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a212fcbfb076cf2e08c1d6ac44e19cf88.html).
+
+Returns `true`` if removing the room succeeded.
+
+***
+
+* bool set_portal(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name)
+
+
+***
