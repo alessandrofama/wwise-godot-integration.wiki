@@ -225,6 +225,6 @@ Returns the RTPC value if succeeded, 1 if failed.
 
 * float **get_rtpc_id**(int rtpc_id, Object game_object)<a name="get-rtpc-id"></a>
 
-Gets the RTPC value of the given `rtpc_id` of the `game_object`. Calls [AK::SoundEngine::Query::GetRTPCValue]https://www.audiokinetic.com/library/2017.1.9_6501/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_ae5eebf2e9e717e1ac691cb887e4f2e2f.html).
+Gets the RTPC value of the given `rtpc_id` of the `game_object`. Calls [AK::SoundEngine::Query::GetRTPCValue](https://www.audiokinetic.com/library/2017.1.9_6501/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_ae5eebf2e9e717e1ac691cb887e4f2e2f.html).
 
 Returns the RTPC value if succeeded, 1 if failed.
