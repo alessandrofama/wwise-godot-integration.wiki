@@ -16,11 +16,11 @@
 | int | [post_event_callback](#post-event-callback)(String event_name, int flags, Object game_object) |
 | int | [post_event_id](#post-event-id)(int event_id, Object game_object) |
 | int | [post_event_id_callback](post-event-id-callback)(int event_id, int flags, Object game_object) |
-| bool | stop_event(int playing_id, int fade_time, int interpolation) |
-| bool | set_switch(String switch_group, String switch_state, Object game_object) |
-| bool | set_switch_id(int switch_group_id, int switch_state_id, Object game_object) |
-| bool | set_state(String state_group, String state_value) |
-| bool | set_state_id(int state_group_id, int state_value_id) |
+| bool | [stop_event](#stop-event)(int playing_id, int fade_time, int interpolation) |
+| bool | [set_switch](#set-switch)(String switch_group, String switch_state, Object game_object) |
+| bool | [set_switch_id](#set-switch-id)(int switch_group_id, int switch_state_id, Object game_object) |
+| bool | [set_state](#set-state)(String state_group, String state_value) |
+| bool | [set_state_id](#set-state-id)(int state_group_id, int state_value_id) |
 | float | get_rtpc(String rtpc_name, Object game_object) |
 | float | get_rtpc_id(int rtpc_id, Object game_object) |
 | bool | set_rtpc(String rtpc_name, float rtpc_value, Object game_object) |
@@ -172,4 +172,43 @@ Posts an Event (with callbacks) with the given `event_id` on the given `game_obj
 
 Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
+***
+
+* bool **stop_event**(int playing_id, int fade_time, int interpolation)<a name="stop-event"></a>
+
+Stops an Event with the given `playing_id`. `fade_time` describes the fade time duration in milliseconds. Pass the `AkCurveInterpolation` value from the `AkUtils` class to `interpolation`. Calls [AK::SoundEngine::ExecuteActionOnPlayingID](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_afda464b7c9bd07e7821ac1c78bd2a2ea.html#afda464b7c9bd07e7821ac1c78bd2a2ea).
+
+Always returns `true`.
+
+***
+
+* bool **set_switch**(String switch_group, String switch_state, Object game_object)<a name="set-switch"></a>
+
+Sets the given `switch_state` of the `switch_group` on the given `game_object`. Calls [AK::SoundEngine::SetSwitch](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a28ce0ec026af69a745b70616cc751c80.html).
+
+Returns `true` if setting the switch succeeded.
+
+***
+
+* bool **set_switch_id**(int switch_group_id, int switch_state_id, Object game_object)<a name="set-switch-id"></a>
+
+Sets the given `switch_state_id` of the `switch_group_id` on the given `game_object`. Calls [AK::SoundEngine::SetSwitch](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ac9813f18f6a2b9f01bb43c6677b190db.html).
+
+Returns `true` if setting the switch succeeded.
+
+***
+
+* bool **set_state**(String state_group, String state_value)<a name="set-state"></a>
+
+Sets the given `state_value` of the `state_group`. Calls [AK::SoundEngine::SetState](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_acbd2542e8b4a89022400baf118debf80.html).
+
+Returns `true` if setting the state succeeded.
+
+***
+
+* bool **set_state_id**(int state_group_id, int state_value_id)<a name="set-state-id"></a>
+
+Sets the given `state_value_id` of the `state_group_id`. Calls [AK::SoundEngine::SetState](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ab72de0466606a14e502ee3df05acef66.html).
+
+Returns `true` if setting the state succeeded.
 
