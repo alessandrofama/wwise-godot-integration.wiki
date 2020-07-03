@@ -366,7 +366,40 @@ Returns `true` if removing the room succeeded.
 
 ***
 
-* bool set_portal(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name)
-
+* bool **set_portal**(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name)<a name="set-portal"></a>
 
 ***
+
+* bool **remove_portal**(Object game_object)<a name="remove-portal"></a>
+
+***
+ 
+* bool **set_game_obj_in_room**(Object game_object, Object room)<a name="set-game-obj-in-room"></a>
+
+***
+ 
+* bool **remove_game_obj_from_room**(Object game_object)<a name="remove-game-obj-from-room"></a>  
+
+***
+
+* bool **set_early_reflections_aux_send**(Object game_object, int aux_bus_id)<a name="set-early-reflections-aux-send"></a>   
+
+***
+
+* bool **set_early_reflections_volume**(Object game_object, float volume)<a name="set-early-reflections-volume"></a> 
+
+***
+
+* bool **add_output**(String share_set, int output_id)<a name="add-output"></a>
+
+***
+ 
+* bool **remove_output**(int output_id)<a name="remove-output"></a>
+
+***
+
+* bool **suspend**(bool render_anyway)<a name="suspend"></a> 
+
+***
+
+* bool wakeup_from_suspend()<a name="wakeup-from-suspend"></a>
