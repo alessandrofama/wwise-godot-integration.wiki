@@ -40,15 +40,15 @@
 | bool | [set_room](#set-room)(Object game_object, int ak_aux_bus_id, String room_name) |
 | bool | [remove_room](#remove-room)(Object game_object) |
 | bool | [set_portal](#set-portal)(Object game_object, Transform transform, Vector3 extent, Object front_room, Object back_room, bool enabled, String portal_name) |
-| bool | remove_portal(Object game_object) |
-| bool | set_game_obj_in_room(Object game_object, Object room) |
-| bool | remove_game_obj_from_room(Object game_object) |
-| bool | set_early_reflections_aux_send(Object game_object, int aux_bus_id) |
-| bool | set_early_reflections_volume(Object game_object, float volume) |
-| bool | add_output(String share_set, int output_id) |
-| bool | remove_output(int output_id) |
-| bool | suspend(bool render_anyway) |
-| bool | wakeup_from_suspend() |
+| bool | [remove_portal](#remove-portal)(Object game_object) |
+| bool | [set_game_obj_in_room](#set-game-obj-in-room)(Object game_object, Object room) |
+| bool | [remove_game_obj_from_room](#remove-game-obj-from-room)(Object game_object) |
+| bool | [set_early_reflections_aux_send](#set-early-reflections-aux-send)(Object game_object, int aux_bus_id) |
+| bool | [set_early_reflections_volume](#set-early-reflections-volume)(Object game_object, float volume) |
+| bool | [add_output](#add-output)(String share_set, int output_id) |
+| bool | [remove_output](#remove-output)(int output_id) |
+| bool | [suspend](#suspend)(bool render_anyway) |
+| bool | [wakeup_from_suspend](#wakeup-from-suspend)() |
 
 ## Method descriptions
 
@@ -402,4 +402,4 @@ Returns `true` if removing the room succeeded.
 
 ***
 
-* bool wakeup_from_suspend()<a name="wakeup-from-suspend"></a>
+* bool **wakeup_from_suspend**()<a name="wakeup-from-suspend"></a>
