@@ -121,7 +121,7 @@ Returns a Dictionary with keys `callResult`, `resultString`
 
 * String **get_last_string**()<a name="get-last-string"></a>
 
-Gets the last string result from `subscribe` or `ùnsubscribe` calls. Useful for debugging.
+Gets the last string result from `subscribe`, `ùnsubscribe` or `call`. Useful for debugging.
 
 Returns a `result` String
 
