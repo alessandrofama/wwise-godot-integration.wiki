@@ -4,7 +4,7 @@
 |-|-|
 | bool | [connect_client](#connect-client)(String uri, unsigned int port) |
 | bool | [is_client_connected](#is-client-connected)() |
-| bool | [disconnect_client](#disconnect-client)() |
+| void| [disconnect_client](#disconnect-client)() |
 | Dictionary | [subscribe](#subscribe)(String uri, String options) |
 | Dictionary | [subscribe_with_timeout](#subscribe-with-timeout)(String uri, String options, int timeoutMs) |
 | Dictionary | [unsubscribe](#unsubscribe)(int subscriptionId) |
@@ -35,4 +35,53 @@ Returns `true` if connection succeeded.
 Checks the connection status of the Waapi client.
 
 Returns `true` if the client is connected, `false` otherwise.
+
+***
+
+* void **disconnect_client**()<a name="disconnect-client"></a>
+
+Disconnects the Waapi client from the current Wwise authoring session.
+
+***
+
+* Dictionary **subscribe**(String uri, String options)<a name="subscribe"></a>
+
+Subscribes the Waapi client to changes to e.g. the Wwise project in the authoring app.
+In order to get the `data` dictionary with keys `subscriptionID` and `jsonString`, the signal `wamp_event` should be connected in GDScripts, e.g. 
+
+```
+Waapi.connect("wamp_event", self, "_on_wamp_event")
+
+func _on_wamp_event(data):
+   print(data)
+```
+
+Returns a Dictionary with keys `subscriptionId`, `subscribeResult` and `resultString`
+
+***
+
+* Dictionary **subscribe_with_timeout**(String uri, String options, int timeoutMs)<a name="subscribe-with-timeout"></a>
+
+Subscribes the Waapi client to changes to e.g. the Wwise project in the authoring app and returns after some timeout in milliseconds has passed.
+Works similarly to subscribe but adding a timeout.
+
+Returns a Dictionary with keys `subscriptionId`, `subscribeResult` and `resultString`
+
+***
+
+* Dictionary **unsubscribe**(int subscriptionId)<a name="unsubscribe"></a>
+
+Unsubscribes the Waapi client to changes to e.g. the Wwise project in the authoring app, given a subscription ID.
+
+Returns a Dictionary with keys `unsubscribeResult`, `resultString`
+
+***
+
+* Dictionary **unsubscribe_with_timeout**(int unsubscriptionId, int timeoutMs)<a name="subscribe-with-timeout"></a>
+
+Unsubscribes the Waapi client to changes to e.g. the Wwise project in the authoring app with a timeout in milliseconds.
+Works similarly to unsubscribe but adding a timeout.
+
+Returns a Dictionary with keys `unsubscribeResult`, `resultString`
+
 ***
