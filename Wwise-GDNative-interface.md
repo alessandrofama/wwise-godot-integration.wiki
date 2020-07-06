@@ -1,6 +1,6 @@
 ## Methods
 
-| | |
+| Return value | Signature |
 |-|-|
 | bool | [load_bank](#load-bank)(String bank_name) |
 | bool | [load_bank_id](#load-bank-id)(int bank_id) |
