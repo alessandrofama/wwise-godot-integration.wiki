@@ -85,3 +85,45 @@ Works similarly to unsubscribe but adding a timeout.
 Returns a Dictionary with keys `unsubscribeResult`, `resultString`
 
 ***
+
+* Dictionary **client_call**(const String uri, const String args, const String options)<a name="client-call"></a>
+
+Calls the Waapi with a given `uri`, arguments and options. Example of usage:
+
+```
+var connectResult = Waapi.connect_client("127.0.0.1", 8080)
+
+if connectResult:	
+   var args = {"from": {"ofType": ["Project", "SwitchGroup", "StateGroup", "Bus", "Switch", "State",
+										"AuxBus", "Event", "SoundBank", "AcousticTexture", "WorkUnit"]}}
+   var options = {"return": ["id", "name", "type", "workunit", "path", "shortId"]}
+	
+   var clientCallDict = Waapi.client_call("ak.wwise.core.object.get", JSON.print(args), JSON.print(options))
+   var jsonProjectDocument = JSON.parse(clientCallDict["resultString"])
+
+   if jsonProjectDocument.error == OK and jsonProjectDocument.result.has("return"):
+      print(jsonProjectDocument.result["return"])
+
+if Waapi.is_client_connected():
+   Waapi.disconnect_client()
+```
+
+Returns a Dictionary with keys `callResult`, `resultString`
+
+***
+
+* Dictionary **client_call_with_timeout**(String uri, String args, String options, int timeoutMs)<a name="client-call-with-timeout"></a>
+
+Calls the Waapi with a given `uri`, arguments and options, specifying a time out in milliseconds.
+
+Returns a Dictionary with keys `callResult`, `resultString`
+
+***
+
+* String **get_last_string**()<a name="get-last-string"></a>
+
+Gets the last string result from `subscribe` or `ùnsubscribe` calls. Useful for debugging.
+
+Returns a `result` String
+
+***
