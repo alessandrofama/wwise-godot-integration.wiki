@@ -1,4 +1,6 @@
-| Return value | Function |
+## Methods
+
+| Return value | Signature |
 |-|-|
 | bool | [connect_client](#connect-client)(String uri, unsigned int port) |
 | bool | [is_client_connected](#is-client-connected)() |
@@ -28,16 +30,9 @@ Returns `true` if connection succeeded.
 
 ***
 
-* bool **connect_client**(String uri, unsigned int port)<a name="connect-client"></a>
+* bool **is_client_connected**()<a name="is-client-connected"></a>
 
-Connects the Waapi client at the given `uri` and `port`. The Wwise authoring application should be open and available at the given location and port in order for this call to succeed. Example:
+Checks the connection status of the Waapi client.
 
-```
-var connectResult = Waapi.connect_client("127.0.0.1", 8080)
-
-if connectResult:
-   # Do something...
-```
-
-Returns `true` if connection succeeded.
+Returns `true` if the client is connected, `false` otherwise.
 ***
