@@ -94,9 +94,8 @@ Calls the Waapi with a given `uri`, arguments and options. Example of usage:
 var connectResult = Waapi.connect_client("127.0.0.1", 8080)
 
 if connectResult:	
-   var args = {"from": {"ofType": ["Project", "SwitchGroup", "StateGroup", "Bus", "Switch", "State",
-										"AuxBus", "Event", "SoundBank", "AcousticTexture", "WorkUnit"]}}
-   var options = {"return": ["id", "name", "type", "workunit", "path", "shortId"]}
+   var args = {"from": {"ofType": ["Project", "Bus", "Switch", "State", "Event", "SoundBank"]}}
+   var options = {"return": ["name", "type", "workunit", "path", "shortId"]}
 	
    var clientCallDict = Waapi.client_call("ak.wwise.core.object.get", JSON.print(args), JSON.print(options))
    var jsonProjectDocument = JSON.parse(clientCallDict["resultString"])
