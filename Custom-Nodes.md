@@ -1,5 +1,7 @@
 wip
 
+# 3D Nodes
+
 
 ## AkBank
 ![ak_bank](https://i.imgur.com/F6yTsVl.png)
@@ -30,7 +32,16 @@ The Event will be affected by the `AkEnvironment` nodes present in the scene if 
 ![ak_listener](https://i.imgur.com/2jID7LN.png)
 
 ### Description
-The AkListener node registers the default Listener for the game. If `Is Spatial` is active, the node will also register the Listener as a spatial listener. The Listener will be added to `AkRoom` nodes.    
+The AkListener node registers the default Listener and updates its position in the game. If `Is Spatial` is active, the node will also register the Listener as a spatial listener. The Listener will be added to `AkRoom` nodes.    
 
 ***
  
+## AkSwitch
+
+
+### Description
+
+
+***
+
+# Spatial Audio Nodes
