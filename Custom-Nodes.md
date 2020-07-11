@@ -1,0 +1,25 @@
+wip
+
+
+## AkBank
+![ak_bank](https://i.imgur.com/F6yTsVl.png)
+
+### Description
+The AkBank node loads or unloads the given `Bank` at the **Game Event** defined in `Load On` and `Unload On`. 
+
+***
+
+## AkEvent
+![ak_event](https://i.imgur.com/JsCJ3XR.png)
+
+### Description
+The AkEvent node posts or stops the given `Event` at the **Game Event** defined in `Trigger On` and `Stop On`. `Stop Fade Time` describes the time in milliseconds that the Event will take to fade out when stopped. You can change the interpolation curve for the fade out in `Stop Interpolation Curve`. If the checkbox `Use Callback` is active, you can select a `Callback Type` and a `Callback Receiver` **NodePath**. The `Callback Receiver` node should hold a script with the corresponding callback receiver method. For the `AK_EndOfEvent` callback the method would look like:
+
+```
+func _on_end_of_event(data):
+	print(data)
+```
+
+You can find the predefined name of the remaining callbacks in the `Signals` class defined in `ak_utils.gd`.
+The Event will be affected by the `AkEnvironment` nodes present in the scene if `Is Environment Active` is active. Similarly, the Event will be added to Spatial Audio **Rooms** if `Is Spatial` is checked.
+ 
