@@ -21,5 +21,5 @@ func _on_end_of_event(data):
 ```
 
 You can find the predefined name of the remaining callbacks in the `Signals` class defined in `ak_utils.gd`.
-The Event will be affected by the `AkEnvironment` nodes present in the scene if `Is Environment Active` is active. Similarly, the Event will be added to Spatial Audio **Rooms** if `Is Spatial` is checked.
+The Event will be affected by the `AkEnvironment` nodes present in the scene if `Is Environment Active` is active. Similarly, the Event will be added to Spatial Audio `AkRoom` nodes if `Is Spatial` is checked.
  
