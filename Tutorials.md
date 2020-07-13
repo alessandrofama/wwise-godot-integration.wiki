@@ -86,6 +86,8 @@ Wwise.register_listener(self)
 Wwise.set_3d_position(self, self.get_global_transform())
 ```
 
+***
+
 ## Posting your first Event<a name="posting-first-event"></a>
 After loading the banks and registering a listener, is it time to play some sounds!
 
@@ -99,4 +101,16 @@ In the inspector of the AkEvent node you will find various fields:
 
 ![](https://i.imgur.com/EmGBImg.png)
 
-If you have converted the Wwise IDs with the provided tool, you will be able to select your desired event from the `Event` drop down list.
+If you have converted the Wwise IDs with the provided tool, you will be able to select your desired event from the `Event` drop down list. Select when the event should be posted in `Trigger On`. 
+
+### Posting an Event with GDScript
+To post an Event in code first register a GameObject by calling [[ register_game_obj() | Wwise-GDNative-interface#register-game-obj ]] and then call [[ post_event() | Wwise-GDNative-interface#post-event ]] or [[ post_event_id() | Wwise-GDNative-interface#post-event-id ]] on the registered GameObject.
+
+Example:
+
+```
+Wwise.register_game_obj(self, self.get_name())
+Wwise.post_event_id(AK.EVENTS.MUSIC, self)
+```
+
+***
