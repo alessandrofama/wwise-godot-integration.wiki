@@ -2,7 +2,10 @@
 
 ## Table of Contents
 
-1. [Setting up the integration](#setting-up-integration)
+* [Setting up the integration](#setting-up-integration)
+* [Loading Banks](#loading-banks)
+* [Registering a Listener](#register-listener)
+* [Posting your first Event](#posting-first-event)
 
 
 
@@ -35,7 +38,7 @@ Make sure to click on the `Generate header file` checkbox and select a `Header f
 
 The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class.
 
-## Loading Banks
+## Loading Banks<a name="loading-banks"></a>
 
 ### Loading Banks by using the AkBank node
 Create a new node and select the `AkBank` node from the node list:
@@ -61,6 +64,6 @@ var result = Wwise.load_bank_id(AK.BANKS.INIT)
 print(result)
 ```
 
-## Registering a Listener
+## Registering a Listener<a name="register-listener"></a>
 
-## Posting your first Event
+## Posting your first Event<a name="posting-first-event"></a>
