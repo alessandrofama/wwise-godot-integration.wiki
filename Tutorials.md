@@ -65,5 +65,22 @@ print(result)
 ```
 
 ## Registering a Listener<a name="register-listener"></a>
+### Registering a Listener using the AkListener node
+To register a listener, create a new node and select the `AkListener` from the node list:
+
+![](https://i.imgur.com/rgKVzHz.png)
+
+That's it! The listener's position will be updated according to the node's position in the scene.
+
+### Registering a Listener with GDScript
+
+To register a listener in code call [[ register_listener() | Wwise-GDNative-interface#register-listener ]]. Make sure to update the listener position by calling [[ set_3d_position() | Wwise-GDNative-interface#set-3d-position ]]
+
+Example:
+
+```
+Wwise.register_spatial_listener(self)
+Wwise.set_3d_position(self, self.get_global_transform())
+```
 
 ## Posting your first Event<a name="posting-first-event"></a>
