@@ -79,7 +79,7 @@ To register a listener in code call [[ register_listener() | Wwise-GDNative-inte
 Example:
 
 ```
-Wwise.register_spatial_listener(self)
+Wwise.register_listener(self)
 Wwise.set_3d_position(self, self.get_global_transform())
 ```
 
