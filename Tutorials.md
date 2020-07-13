@@ -74,7 +74,7 @@ That's it! The listener's position will be updated according to the node's posit
 
 ### Registering a Listener with GDScript
 
-To register a listener in code call [[ register_listener() | Wwise-GDNative-interface#register-listener ]]. Make sure to update the listener position by calling [[ set_3d_position() | Wwise-GDNative-interface#set-3d-position ]]
+To register a listener in code call [[ register_listener() | Wwise-GDNative-interface#register-listener ]]. Make sure to update the listener position by calling [[ set_3d_position() | Wwise-GDNative-interface#set-3d-position ]].
 
 Example:
 
