@@ -37,10 +37,20 @@ The AkListener node registers the default Listener and updates its position in t
 ***
  
 ## AkSwitch
+![ak_switch](https://i.imgur.com/Qg6pP5n.png)
 
 
 ### Description
+The AkSwitch node sets the given `switch_value` (String) belonging to the given `switch_group` (String) on the GameObject registered with an `AkEvent` node. The Switch will be set based on the selected `Trigger On` event. 
 
+***
+
+## AkState
+![ak_state](https://i.imgur.com/2sXqSmR.png)
+
+
+### Description
+The AkState node sets the given `state_value` (String) belonging to the given `state_group` (String). The State will be set based on the selected `Trigger On` event. 
 
 ***
 
