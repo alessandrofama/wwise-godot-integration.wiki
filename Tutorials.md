@@ -50,7 +50,7 @@ Make sure to load the automatically exported `Init` bank before other banks in y
 
 ### Loading Banks with GDScript
 
-To load a bank with GDScript call [https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDNative-interface#load-bank](load_bank()) or [https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDNative-interface#load-bank-id](load_bank_id()). 
+To load a bank with GDScript call [[ load_bank() | Wwise-GDNative-interface#load-bank ]] or [[ load_bank_id() | Wwise-GDNative-interface#load-bank-id ]]. 
 
 Note: The first string version will only work if you checked the `Use SoundBank names` in the SoundBanks project settings in the authoring app.
 
