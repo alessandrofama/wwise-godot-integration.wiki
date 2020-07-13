@@ -37,9 +37,22 @@ The integration ships with a `Convert Wwise IDs` tool that will convert the C++ 
 
 ## Loading Banks
 
-### Loading Banks using the AkBank node
+### Loading Banks by using the AkBank node
+Create a new node and select the `AkBank` node from the node list:
+
+![](https://i.imgur.com/1Xpaws3.png)
+
+In the inspector, select your desired bank and specify when the bank should be loaded or unloaded in `Load On` and `Unload on`. Make sure to load the automatically exported `Init` bank before other banks in your project. 
 
 ### Loading Banks with GDScript
+
+To load a bank with GDScript call [https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDNative-interface#load-bank](load_bank()) or [https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDNative-interface#load-bank-id](load_bank_id()). The first string version will only work if you checked the `Use SoundBank names` in the SoundBanks project settings in the authoring app.
+
+Example:
+```
+var result = Wwise.load_bank_id(AK.BANKS.INIT)
+print(result)
+```
 
 ## Registering a Listener
 
