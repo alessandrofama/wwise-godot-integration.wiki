@@ -30,9 +30,12 @@ In the Wwise authoring app, go to your SoundBanks project settings and select th
 
 ![wwise-soundbanks-output-paths](https://i.imgur.com/7ucftGp.png)
 
-By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one.
+By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one. Make sure to click on the `Generate header file` checkbox and select a `Header file path`. This will be useful to convert the Wwise IDs to GDScript in the Godot Editor.
 
-Make sure to click on the `Generate header file` checkbox and select a `Header file path`. This will be useful to convert the Wwise IDs to GDScript in the Godot Editor.
+If you decide to choose your own custom path, don't forget to change the `Base Path` setting in Wwise's `Common User Settings` located in the project settings:
+
+![](https://i.imgur.com/vKZsbNM.png)
+
 
 ### Converting the Wwise IDs in Godot
 
@@ -88,4 +91,12 @@ After loading the banks and registering a listener, is it time to play some soun
 
 ### Posting an Event by using the AkEvent node
 
+Create a new node and select the `AkEvent` node from the node list:
 
+![](https://i.imgur.com/IikYs2N.png)
+
+In the inspector of the AkEvent node you will find various fields:
+
+![](https://i.imgur.com/EmGBImg.png)
+
+If you have converted the Wwise IDs with the provided tool, you will be able to select your desired event from the `Event` drop down list.
