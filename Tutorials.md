@@ -84,3 +84,8 @@ Wwise.set_3d_position(self, self.get_global_transform())
 ```
 
 ## Posting your first Event<a name="posting-first-event"></a>
+After loading the banks and registering a listener, is it time to play some sounds!
+
+### Posting an Event by using the AkEvent node
+
+
