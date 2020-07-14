@@ -57,7 +57,7 @@ Make sure to load the automatically exported `Init` bank before other banks in y
 
 ### Loading Banks with GDScript
 
-To load a bank with GDScript call [[ load_bank() | Wwise-GDNative-interface#load-bank ]] or [[ load_bank_id() | Wwise-GDNative-interface#load-bank-id ]]. 
+To load a bank with GDScript call [[ load_bank | Wwise-GDNative-interface#load-bank ]] or [[ load_bank_id | Wwise-GDNative-interface#load-bank-id ]]. 
 
 Note: The first string version will only work if you checked the `Use SoundBank names` in the SoundBanks project settings in the authoring app.
 
@@ -78,7 +78,7 @@ That's it! The listener's position will be updated according to the node's posit
 
 ### Registering a Listener with GDScript
 
-To register a listener in code call [[ register_listener() | Wwise-GDNative-interface#register-listener ]]. Make sure to update the listener position by calling [[ set_3d_position() | Wwise-GDNative-interface#set-3d-position ]].
+To register a listener in code call [[ register_listener | Wwise-GDNative-interface#register-listener ]]. Make sure to update the listener position by calling [[ set_3d_position | Wwise-GDNative-interface#set-3d-position ]].
 
 Example:
 
@@ -105,7 +105,7 @@ In the inspector of the AkEvent node you will find various fields:
 If you have converted the Wwise IDs with the provided tool, you will be able to select your desired event from the `Event` drop down list. Select when the event should be posted in `Trigger On`. 
 
 ### Posting an Event with GDScript
-To post an Event in code first register a GameObject by calling [[ register_game_obj() | Wwise-GDNative-interface#register-game-obj ]] and then call [[ post_event() | Wwise-GDNative-interface#post-event ]] or [[ post_event_id() | Wwise-GDNative-interface#post-event-id ]] on the registered GameObject.
+To post an Event in code first register a GameObject by calling [[ register_game_obj() | Wwise-GDNative-interface#register-game-obj ]] and then call [[ post_event | Wwise-GDNative-interface#post-event ]] or [[ post_event_id | Wwise-GDNative-interface#post-event-id ]] on the registered GameObject.
 
 Example:
 
@@ -124,6 +124,6 @@ Let's have a look at this example scene:
 
 ![](https://i.imgur.com/xqw3IO5.png) ![](https://i.imgur.com/jC05bXM.png)
 
-We would like to post the Event as soon as it enters the Area on the right. At the same time we can stop the Event when it leaves the area. To achieve this behaviour we select `Area Enter` and `Area Exit` in the `Trigger On` and `Stop On` field of the AkEvent node:
+We would like to post the Event as soon as it enters the Area on the right. At the same time we can stop the Event when it leaves the area. To achieve this behaviour we select `Area Enter` and `Area Exit` in the `Trigger On` and `Stop On` fields of the AkEvent node:
 
 ![](https://i.imgur.com/t3bkMBx.png)
