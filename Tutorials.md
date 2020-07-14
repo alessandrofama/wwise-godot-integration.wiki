@@ -6,6 +6,7 @@
 * [Loading Banks](#loading-banks)
 * [Registering a Listener](#register-listener)
 * [Posting your first Event](#posting-first-event)
+* [Using the Area and Body Entered/Exited Signals](#area-body-enter)
 
 
 
@@ -114,3 +115,8 @@ Wwise.post_event_id(AK.EVENTS.MUSIC, self)
 ```
 
 ***
+
+** Using the Area and Body Entered/Exited Signals<a name="area-body-enter"></a>
+
+Often we don't want to post an Event or to set a Switch as soon as the game starts. The integration makes use of the `area_entered`, `area_exited`, `body_entered` and `body_exited` signals to trigger an action on the custom Wwise nodes. 
+
