@@ -127,3 +127,20 @@ Let's have a look at this example scene:
 We would like to post the Event as soon as it enters the Area on the right. At the same time we can stop the Event when it leaves the area. To achieve this behaviour we select `Area Enter` and `Area Exit` in the `Trigger On` and `Stop On` fields of the AkEvent node:
 
 ![](https://i.imgur.com/t3bkMBx.png)
+
+After that, select the Area on the right in the scene tree, switch to the signals tab and connect the `area_entered` signal to the AkEvent node:
+
+![](https://i.imgur.com/TpNtRgQ.png)
+
+Make sure to rename the receiver method to `on_area_entered`, since by default Godot inserts the node's name into the method's name. Repeat this step for the `area_exited` signal. Now by moving the AkEvent with the Area on the left side to the Area on the right side will trigger the Event, while moving the AkEvent back will stop the Event.
+
+![](https://i.imgur.com/xNSLo33.gif)
+
+Note: every Area entering the Area on the right will trigger the Event. To properly filter out which exact Area node should post the Event, add a group tag to the AkEvent node:
+
+![](https://i.imgur.com/qh9U89H.png)
+
+and add the Area that is owned by the AkEvent node to a group with the same name. 
+
+*** 
+
