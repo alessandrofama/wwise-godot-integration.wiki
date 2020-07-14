@@ -120,3 +120,10 @@ Wwise.post_event_id(AK.EVENTS.MUSIC, self)
 
 Often we don't want to post an Event or to set a Switch as soon as the game starts. The integration makes use of the `area_entered`, `area_exited`, `body_entered` and `body_exited` signals to trigger an action on the custom Wwise nodes. 
 
+Let's have a look at this example scene:
+
+![](https://i.imgur.com/xqw3IO5.png) ![](https://i.imgur.com/jC05bXM.png)
+
+We would like to post the Event as soon as it enters the Area on the right. At the same time we can stop the Event when it leaves the area. To achieve this behaviour we select `Area Enter` and `Area Exit` in the `Trigger On` and `Stop On` field of the AkEvent node:
+
+![](https://i.imgur.com/t3bkMBx.png)
