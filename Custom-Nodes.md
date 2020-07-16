@@ -54,4 +54,13 @@ The AkState node sets the given `State Value` (String) belonging to the given `S
 
 ***
 
+## AkEnvironment
+![ak_environment](https://i.imgur.com/UeriD31.png)
+
+
+### Description
+The AkEnvironment node defines a reverb zone with the given `Aux Bus`. All `AkEvent` nodes with attached Rigid or Kinematic bodies that have the `Is Environment Aware` bool checked will have the reverb applied when entering the Environment. A Collision Shape needs to be attached to this node to work properly. If an `AkEvent` is inside multiple Environments, the `AkEnvironment` with a lower `Env Priority` will be applied.  
+
+***
+
 # Spatial Audio Nodes
