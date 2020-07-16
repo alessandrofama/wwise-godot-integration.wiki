@@ -79,3 +79,12 @@ The AkGeometry node adds a set of geometry from the Spatial Audio module for geo
 
 ### Description
 The AkRoom node registers a Spatial Audio Room. `AkEvent` nodes entering the room will be added to the room and removed from the room if exiting the room. 
+
+
+***
+
+## AkEarlyReflections
+![ak_early_reflections](https://i.imgur.com/fNlLoZ2.png)
+
+### Description
+The AkEarlyReflections node sets the given early reflections auxiliary bus `aux_bus` for a particular game object with the given early reflections `volume`.
