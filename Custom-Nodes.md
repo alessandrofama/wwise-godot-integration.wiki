@@ -70,5 +70,12 @@ The AkEnvironment node defines a reverb zone with the given `Aux Bus`. All `AkEv
 
 
 ### Description
-The AkGeometry node adds a set of geometry from the SpatialAudio module for geometric reflection and diffaction processing. The node needs to be a child of a `MeshInstance`. If `Is Static` is checked, the geometry set will not be updated when moving the Mesh. `Enable Diffraction` enables geometric diffraction, `Enable Diffraction On Boundary Edges` enables geometric diffraction on boundary edges for this geometry. You can add the name of an acoustic texture to `Acoustic Texture`. Currently, this only has a cosmetic effect, i.e. displays the color of the texture for the mesh in the Game Object 3D Viewer in the authoring app. By selecting an `AkRoom` node in the `Room field`, the geometry set will be associated with the selected room.
+The AkGeometry node adds a set of geometry from the Spatial Audio module for geometric reflection and diffaction processing. The node needs to be a child of a `MeshInstance` node. If `Is Static` is checked, the geometry set will not be updated when moving the Mesh. `Enable Diffraction` enables geometric diffraction, `Enable Diffraction On Boundary Edges` enables geometric diffraction on boundary edges for this geometry. You can add the name of an acoustic texture to `Acoustic Texture`. Currently, this only has a cosmetic effect, i.e. displays the color of the texture for the mesh in the Game Object 3D Viewer in the authoring app. By selecting an `AkRoom` node in the `Room field`, the geometry set will be associated with the selected room.
+
 ***
+
+## AkRoom
+![ak_room](https://i.imgur.com/FHe2wYI.png)
+
+### Description
+The AkRoom node registers a Spatial Audio Room. `AkEvent` nodes entering the room will be added to the room and removed from the room if exiting the room. 
