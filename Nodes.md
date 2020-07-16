@@ -1,5 +1,5 @@
 
-# Custom Nodes List
+# Nodes List
 
 * [AkBank](#ak-bank)
 * [AkEvent](#ak-event)
