@@ -24,6 +24,22 @@ The AkPostEvent visual script node posts the given `Event` at the specified `Tra
 
 ***
 
+## AkSet3DPosition <a name="akset3dposition"></a>
+![](https://i.imgur.com/snMPMEw.png)
+
+### Description
+The AkSet3DPosition visual script node sets the 3D position of the connected `Game Object` with the given `Transform`.
+
+***
+
+## AkGetRTPCValue <a name="akgetrtpc"></a>
+![](https://i.imgur.com/MczWjuu.png)
+
+### Description
+The AkGetRTPCValue visual script node gets the given RTPC value for the selected Game Parameter on the connected `Game Object`.
+
+***
+
 ## AkSetRTPCValue <a name="aksetrtpc"></a>
 ![](https://i.imgur.com/xvqGoYD.png)
 
