@@ -1,4 +1,4 @@
-This is a list of possible ideas and things we could do, in no particular order:
+Backlog, in no particular order:
 
 * ~~Custom Visual Script nodes for Godot (post Wwise event, load Wwise bank etc)~~
 * ~~Custom Godot nodes (similar to Unity integration AkSoundBank, AkAmbient etc)~~
