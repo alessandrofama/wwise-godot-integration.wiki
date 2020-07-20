@@ -12,6 +12,6 @@ When making a build of the app or the game, the soundbanks can be exported as lo
 
 ![Waapi picker](https://i.imgur.com/cIsMHEA.png)
 
-This addon allows inspecting the Wwise project that is currently open in the Wwwise authoring application. It also allows searching the items, refresh the project and export soundbanks remotely from the Godot editor.
+This addon allows inspecting the Wwise project that is currently open in the Wwise authoring application. It also allows searching the items in the project, refresh the project and export soundbanks remotely from the Godot editor.
 
-Additionally, it allows dragging and dropping events to the Godot viewport.
+Additionally, it allows dragging and dropping events to the Godot viewport!
