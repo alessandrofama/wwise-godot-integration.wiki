@@ -9,12 +9,12 @@ Backlog, in no particular order:
 * Linux platform support
 * System-specific events handling for iOS ~~and Android~~
 * ~~Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper~~
-* Custom I/O support
+* ~~Custom I/O support~~
 * Async bank loading support (see https://www.audiokinetic.com/library/edge/?source=SDK&id=soundengine_banks_loading.html)
 * ~~Multi-platform compilation of the GDNative wrapper with VS and Scons~~
 * ~~Localisation support (AK::StreamMgr::SetCurrentLanguage)~~
 * ~~Integration documentation~~
-* Wwise plugins support and testing
+* ~~Wwise plugins support and testing~~
 * ~~GDNative wrapper testbed~~
 * ~~GDNative wrapper custom memory allocators (e.g. Godot allocators)~~
 * ~~Wwise callbacks support (integration with Godot signals?)~~
