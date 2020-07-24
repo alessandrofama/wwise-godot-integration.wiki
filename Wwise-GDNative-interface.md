@@ -34,7 +34,7 @@
 | bool | [set_game_obj_output_bus_volume](#set-game-obj-output-bus-volume)(int game_obj_id, int listener_id, float control_value) |
 | bool | [set_game_obj_aux_send_values](#set-game-obj-aux-send-values)(int game_obj_id, Array ak_aux_send_values, int send_values) |
 | bool | [set_obj_obstruction_and_occlusion](#set-obj-obstruction-and-occlusion)(int game_obj_id, int listener_id, float calculated_obs, float calculated_occ) |
-| bool | [set_geometry](#set-geometry)(Array vertices, Array triangles, Reference acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room) |
+| bool | [set_geometry](#set-geometry)(Array vertices, Array triangles, Resource acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room) |
 | bool | [remove_geometry](#remove-geometry)(Object game_object) |
 | bool | [register_spatial_listener](#register-spatial-listener)(Object game_object) |
 | bool | [set_room](#set-room)(Object game_object, int ak_aux_bus_id, String room_name) |
