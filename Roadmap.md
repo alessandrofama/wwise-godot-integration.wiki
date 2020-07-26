@@ -5,7 +5,7 @@ Backlog, in no particular order:
 * Godot 4.0 support (when it comes out)
 * ~~WAAPI integration~~
 * ~~Integration app (similar to Wwise launcher)~~
-* Platform support for iOS, ~~Windows, Mac, and Android~~
+* Platform support for iOS, ~~Windows, Mac, Linux and Android~~
 * Linux platform support
 * System-specific events handling for iOS ~~and Android~~
 * ~~Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper~~
