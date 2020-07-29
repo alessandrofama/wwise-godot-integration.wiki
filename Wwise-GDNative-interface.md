@@ -1,5 +1,4 @@
 <div style="page-break-before: always !important;"/>
-
 ## Methods
 
 | Return value | Signature |
