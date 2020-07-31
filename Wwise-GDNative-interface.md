@@ -319,11 +319,11 @@ Returns `true` if succeeded.
 
 ***
 
-* bool set_geometry(Array vertices, Array triangles, String acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room)<a name="set-geometry"></a>
+* bool set_geometry(Array vertices, Array triangles, Resource acoustic_texture, float occlusion_value, Object game_object, bool enable_diffraction, bool enable_diffraction_on_boundary_edges, Object associated_room)<a name="set-geometry"></a>
 
-Adds a set of geometry from the SpatialAudio module for geometric reflection and diffaction processing on the given 'game_object'. `vertices` should be an Array containing Vertices (Vector3), pass an Array of triangles (int) to `triangles`. `enable_diffraction` enables or disables geometric diffraction for this geometry, `enable_diffraction_on_boundary_edges` enables or disables geometric diffraction on boundary edges for this geometry. Pass the `associated_room` object if the geometry is inside a room, doing so reduces the search space for ray casting performed by reflection and diffraction calculations. Pass `null` if the geometry should have a global scope. Calls [AK::SpatialAudio::SetGeometry](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a69dfb7d3669a0234e1c5cb6622db7ba3.html).
+Adds a set of geometry from the SpatialAudio module for geometric reflection and diffaction processing on the given 'game_object'. `vertices` should be an Array containing Vertices (Vector3), pass an Array of triangles (int) to `triangles`. `enable_diffraction` enables or disables geometric diffraction for this geometry, `enable_diffraction_on_boundary_edges` enables or disables geometric diffraction on boundary edges for this geometry. Pass the `associated_room` object if the geometry is inside a room, `null` if the geometry has a global scope. Doing so reduces the search space for ray casting performed by reflection and diffraction calculations. `acoustic_texture` is a `AkAcousticTexture` resource. Pass `null` here if you don't use acoustic textures. Calls [AK::SpatialAudio::SetGeometry](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a69dfb7d3669a0234e1c5cb6622db7ba3.html).
 
-Returns `true` if adding the geometry set succeeded.
+
 
 TODO: AcousticTexture
 
