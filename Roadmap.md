@@ -24,5 +24,5 @@ Backlog, in no particular order:
 * ~~Wwise_IDs.h conversion script to GDScript constants~~
 * ~~External sources support~~
 * ~~Game-defined aux sends~~
-* CI builds
+* CI builds and deploy
 * ~~GDNative wrapper unit tests using gut~~
