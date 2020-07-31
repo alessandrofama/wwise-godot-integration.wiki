@@ -6,7 +6,7 @@ Backlog, in no particular order:
 * ~~WAAPI integration~~
 * ~~Integration app (similar to Wwise launcher)~~
 * Platform support for iOS, ~~Windows, Mac, Linux and Android~~
-* Linux platform support
+* ~~Linux platform support~~
 * System-specific events handling for iOS ~~and Android~~
 * ~~Custom Wwise initialisation settings in the godot project (global and platform specific) and parsing in the GDNative wrapper~~
 * ~~Custom I/O support~~
