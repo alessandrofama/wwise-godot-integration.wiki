@@ -2,7 +2,7 @@
 
 ## Switching to the release version of the integration 
 
-The integration ships with both debug and release versions of the Wwise GDNative plugin. By default, the debug version is activated for both editor and exported projects. To switch to the release version of the GDNative plugin, open up the provided `override.cfg` file and the change the auto-loaded ``wwise-gdnative-debug.gdns``to ``wwise-gdnative-release.gdns``:
+The integration ships with both debug and release versions of the Wwise GDNative plugin. By default, the debug version is activated for both editor and exported projects. To switch to the release version of the GDNative plugin, open up the provided `override.cfg` file and then change the auto-loaded ``wwise-gdnative-debug.gdns``to ``wwise-gdnative-release.gdns``:
 
 <img width="50%" src="https://i.imgur.com/rMN9Oca.gif">
 
