@@ -6,3 +6,11 @@ The integration ships with both debug and release versions of the Wwise GDNative
 
 <img width="50%" src="https://i.imgur.com/rMN9Oca.gif">
 
+This is especially important if you plan to release and publish your game.
+
+## Platform specific settings
+
+### macOS
+
+Exporting on macOS is straight forward as on Windows. 
+
