@@ -1,4 +1,5 @@
 * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
+* [Exporting projects](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-the-project)
 * GDNative Interfaces
   * [Wwise](https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDNative-interface)
   * [Waapi](https://github.com/alessandrofama/wwise-godot-integration/wiki/Waapi-GDNative-interface)
@@ -7,4 +8,3 @@
   * [Visual Script](https://github.com/alessandrofama/wwise-godot-integration/wiki/Visual-Script-Nodes)
 * [Custom addons](https://github.com/alessandrofama/wwise-godot-integration/wiki/Custom-addons)
 * [Roadmap](https://github.com/alessandrofama/wwise-godot-integration/wiki/Roadmap)
-* [Exporting](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-the-project)
