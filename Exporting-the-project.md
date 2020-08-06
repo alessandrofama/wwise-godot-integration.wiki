@@ -8,17 +8,13 @@ This is especially important if you plan to release and publish your game.
 
 ## Platform specific settings
 
-### Windows and macOS
+### Windows, macOS, Linux and Android
 
 Exporting on macOS is as straight forward as on Windows. Make sure to add `*.bnk`, `*.xml` and `*.wem` to the non-resource export filter in the Resources tab in the Export dialog:
 
 <img width="50%" src="https://i.imgur.com/2njsGX3.png"> 
 
 Then export the project. On macOS, SoundBanks will be copied over to usr:// once the game is launched.  
-
-### Linux
-
-### Android
 
 ### iOS
 
