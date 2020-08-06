@@ -22,7 +22,7 @@ Then export the project. On macOS, SoundBanks will be copied over to usr:// once
 
 ### iOS
 
-The involved steps are mentioned in the guide [https://www.reddit.com/r/godot/comments/ds7hmk/test_your_godot_games_on_ios_without_an_apple/](https://www.reddit.com/r/godot/comments/ds7hmk/test_your_godot_games_on_ios_without_an_apple/). Here's a summary below, also adding the missing steps:
+The involved steps are mentioned in [this reddit post](https://www.reddit.com/r/godot/comments/ds7hmk/test_your_godot_games_on_ios_without_an_apple/). Here's a summary below, also adding some missing steps:
 
 - After exporting the project for iOS, open the Xcode project. We then need to configure the Project Signing & Capabilities - use your Apple developer credentials there for the Team. We have to remove the push notifications from Signing & Capabilities.
 - After that, we try to build the app for iOS and if there are any errors related to wwise_init redefinition, edit dummy.cpp from the project and remove the duplicated functions.
