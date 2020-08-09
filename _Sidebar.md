@@ -6,6 +6,6 @@
 * Custom Nodes
   * [Editor](https://github.com/alessandrofama/wwise-godot-integration/wiki/Nodes)
   * [Visual Script](https://github.com/alessandrofama/wwise-godot-integration/wiki/Visual-Script-Nodes)
-* [Custom addons](https://github.com/alessandrofama/wwise-godot-integration/wiki/Custom-addons)^
+* [Custom addons](https://github.com/alessandrofama/wwise-godot-integration/wiki/Custom-addons)
 * [Wwise version upgrade](https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-version-upgrade)
 * [Roadmap](https://github.com/alessandrofama/wwise-godot-integration/wiki/Roadmap)
