@@ -2,4 +2,5 @@ These are some of the involved steps for upgrading the Wwise version in the inte
 
 * Update Wwise GDNative wrapper and fix missing/breaking API changes.
 * Update Wwise Waapi wrapper and fix missing/breaking API changes.
+* Update and fix Godot nodes if required.
 * Update Wwise SDK in .travis.yml.
