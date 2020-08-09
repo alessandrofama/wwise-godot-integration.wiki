@@ -14,7 +14,7 @@ Exporting on macOS is as straight forward as on Windows. Make sure to add `*.bnk
 
 <img width="50%" src="https://i.imgur.com/2njsGX3.png"> 
 
-Then export the project. On macOS, SoundBanks will be copied over to usr:// once the game is launched.  
+Then export the project. On Windows, macOS and Linux, SoundBanks will be copied over to usr:// once the game is launched.  
 
 ### iOS
 
