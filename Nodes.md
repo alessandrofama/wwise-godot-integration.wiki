@@ -1,5 +1,6 @@
 
 # Nodes List
+### 3D
 
 * [AkBank](#ak-bank)
 * [AkEvent](#ak-event)
@@ -8,6 +9,12 @@
 * [AkState](#ak-state)
 * [AkEnvironment](#ak-environment)
 
+### 2D
+* [AkBank2D](#ak-bank-2d)
+* [AkEvent2D](#ak-event-2d)
+* [AkListener2D](#ak-listener-2d)
+* [AkSwitch2D](#ak-switch-2d)
+* [AkState2D](#ak-state-2d)
 
 ### Spatial Audio
 * [AkGeometry](#ak-geometry)
@@ -65,6 +72,64 @@ The AkSwitch node sets the given `Switch Value` (String) belonging to the given 
 
 ### Description
 The AkState node sets the given `State Value` (String) belonging to the given `State Group` (String). The State will be set based on the selected `Trigger On` event. 
+
+***
+
+## AkEnvironment <a name="ak-environment"></a>
+![ak_environment](https://i.imgur.com/UeriD31.png)
+
+
+### Description
+The AkEnvironment node defines a reverb zone with the given `Aux Bus`. All `AkEvent` nodes with attached Rigid or Kinematic bodies that have the `Is Environment Aware` bool checked will have the reverb applied when entering the Environment. A Collision Shape needs to be attached to this node to work properly. If an `AkEvent` is inside multiple Environments, the `AkEnvironment` with a lower `Env Priority` will be applied.  
+
+***
+
+## AkBank2D <a name="ak-bank-2d"></a>
+<img src="https://i.imgur.com/4FsS8Yn.png" width="35%">
+
+### Description
+The AkBank2D node loads or unloads the given `Bank` at the **Game Event** defined in `Load On` and `Unload On`. 
+
+***
+
+## AkEvent2D <a name="ak-event-2d"></a>
+<img src="https://i.imgur.com/f4fPD1V.png" width="35%">
+
+### Description
+The AkEvent2D node posts or stops the given `Event` at the **Game Event** defined in `Trigger On` and `Stop On`. `Stop Fade Time` describes the time in milliseconds that the Event will take to fade out when stopped. You can change the interpolation curve for the fade out in `Stop Interpolation Curve`. If the checkbox `Use Callback` is active, you can select a `Callback Type` and a `Callback Receiver` **NodePath**. The `Callback Receiver` node should hold a script with the corresponding callback receiver method. For the `AK_EndOfEvent` callback the method would look like:
+
+```
+func _on_end_of_event(data):
+	print(data)
+```
+
+You can find the predefined name of the remaining callbacks in the `Signals` class defined in `ak_utils.gd`.
+
+***
+
+
+## AkListener2D <a name="ak-listener-2d"></a>
+<img src="https://i.imgur.com/0hPqkUA.png" width="35%">
+
+### Description
+The AkListener2D node registers the default Listener and updates its position in-game.  
+
+***
+ 
+## AkSwitch2D <a name="ak-switch-2d"></a>
+<img src="https://i.imgur.com/Y4zBaZl.png" width="35%">
+
+### Description
+The AkSwitch2D node sets the given `Switch Value` (String) belonging to the given `Switch Group` (String) on the GameObject registered with an `AkEvent` node. The Switch will be set based on the selected `Trigger On` event. 
+
+***
+
+## AkState2D <a name="ak-state-2d"></a>
+<img src="https://i.imgur.com/Ydn2H6B.png" width="35%">
+
+
+### Description
+The AkState2D node sets the given `State Value` (String) belonging to the given `State Group` (String). The State will be set based on the selected `Trigger On` event. 
 
 ***
 
