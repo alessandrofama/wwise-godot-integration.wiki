@@ -105,6 +105,8 @@ func _on_end_of_event(data):
 
 You can find the predefined name of the remaining callbacks in the `Signals` class defined in `ak_utils.gd`.
 
+Note: The sound position on the Z axis which is missing in 2D is set and updated based on the Z Index value.
+
 ***
 
 
