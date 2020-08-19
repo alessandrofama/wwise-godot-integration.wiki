@@ -55,7 +55,7 @@ The AkSet3DPosition visual script node sets the 3D position of the connected `Ga
 ***
 
 ## AkSet2DPosition <a name="akset2dposition"></a>
-![](https://i.imgur.com/4AY846O.png)
+<img src="https://i.imgur.com/4AY846O.png" width="70%">
 
 ### Description
 The AkSet2DPosition visual script node sets the 2D position of the connected `Game Object` with the given `Transform2D`.
