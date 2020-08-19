@@ -39,7 +39,7 @@ The AkPostEvent visual script node posts the given `Event` at the specified `Tra
 ***
 
 ## AkPostEvent2D <a name="akpostevent2d"></a>
-![](https://i.imgur.com/nlRszRV.png)
+<img src="https://i.imgur.com/nlRszRV.png" width="70%">
 
 ### Description
 The AkPostEvent2D visual script node posts the given `Event` at the specified `Transform2D` position.
