@@ -3,7 +3,9 @@
 * [AkLoadBank](#akloadbank)
 * [AkUnloadBank](#akunloadbank)
 * [AkPostEvent](#akpostevent)
+* [AkPostEvent2D](#akpostevent2d)
 * [AkSet3DPosition](#akset3dposition)
+* [AkSet2DPosition](#akset2dposition)
 * [AkGetRTPCValue](#akgetrtpc)
 * [AkSetRTPCValue](#aksetrtpc)
 * [AkSetState](#aksetstate)
@@ -32,7 +34,15 @@ The AkUnloadBank visual script node unloads the given `Bank` (selected in the in
 ![](https://i.imgur.com/v7Bkuvq.png)
 
 ### Description
-The AkPostEvent visual script node posts the given `Event` at the specified `Transform`.
+The AkPostEvent visual script node posts the given `Event` at the specified `Transform` position.
+
+***
+
+## AkPostEvent2D <a name="akpostevent2d"></a>
+![](https://i.imgur.com/nlRszRV.png)
+
+### Description
+The AkPostEvent2D visual script node posts the given `Event` at the specified `Transform2D` position.
 
 ***
 
@@ -41,6 +51,14 @@ The AkPostEvent visual script node posts the given `Event` at the specified `Tra
 
 ### Description
 The AkSet3DPosition visual script node sets the 3D position of the connected `Game Object` with the given `Transform`.
+
+***
+
+## AkSet2DPosition <a name="akset2dposition"></a>
+![](https://i.imgur.com/4AY846O.png)
+
+### Description
+The AkSet2DPosition visual script node sets the 2D position of the connected `Game Object` with the given `Transform2D`.
 
 ***
 
