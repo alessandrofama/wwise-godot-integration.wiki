@@ -21,7 +21,7 @@
 
 Download the latest integration app from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of this repository:
 
-![wwise-godot-integration-app](https://i.imgur.com/DQpOvWy.png)
+![wwise-godot-integration-app](https://i.imgur.com/C9nmBzI.png)
 
 In the app, select the `project.godot` file of your desired project and click on `Install`. The app will download and copy the required files over to your project. The integration app will detect if the Wwise integration is already installed. In this case, you will be able to update or uninstall the integration.
 
