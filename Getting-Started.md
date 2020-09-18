@@ -1,6 +1,6 @@
 ## Setting up the integration<a name="setting-up-integration"></a>
 
-### Installing the integration package
+### 1.1 Installing the integration package (automatically)
 
 Download the latest integration app from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of this repository:
 
@@ -8,7 +8,10 @@ Download the latest integration app from the [Releases page](https://github.com/
 
 In the app, select your desired platforms, the `project.godot` file of your project and click on `Install`. The app will download and copy the required files over to your project. The integration app will detect if the Wwise integration is already installed. In this case, you will be able to update or uninstall the integration.
 
-### SoundBanks settings in Wwise
+### 1.2 Installing the integration package (manually)
+Download the ``Integration.zip`` file from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract it to your Godot project. This file contains all the scripts and addons required for the Wwise integration to work. Additionally, download the platform you are using (and want to support) from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract the files to ``your-godot-project/wwise/bin/``. 
+
+### 2. SoundBanks settings in Wwise
 
 In the Wwise authoring app, go to your SoundBanks project settings and select the output paths for your banks:
 
@@ -20,7 +23,6 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ![](https://i.imgur.com/vKZsbNM.png)
 
-
-### Converting the Wwise IDs in Godot
+### 3. Converting the Wwise IDs in Godot
 
 The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class.
