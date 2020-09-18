@@ -28,6 +28,8 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ![](https://i.imgur.com/vKZsbNM.png)
 
+Besides that it is required that the individual platform banks folder are named **Windows**, **Mac**, **Linux**, **Android** and **iOS** as demonstrated in the screenshot above.
+
 ### 4. Converting the Wwise IDs in Godot
 
 The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class. 
