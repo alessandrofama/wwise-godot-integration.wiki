@@ -14,7 +14,7 @@ Download the ``Integration.zip`` file from the [Releases page](https://github.co
 ### 2. Enabling the Wwise addons in Godot
 After opening up the project, check that the Wwise addons are enabled. To do that, click on ```Project->Project Settings``` and switch to the ```Plugins```tab. Make sure that ```Wwise Custom Nodes```, ```Wwise IDs Converter``` and ```Wwise Picker``` are enabled:
 
-<img src="https://i.imgur.com/ot1yrK6.png" width="50%">
+<img src="https://i.imgur.com/ot1yrK6.png" width="65%">
 
 ### 3. SoundBanks settings in Wwise
 
