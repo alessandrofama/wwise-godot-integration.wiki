@@ -12,7 +12,9 @@ In the app, select your desired platforms, the `project.godot` file of your proj
 Download the ``Integration.zip`` file from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract it to your Godot project. This file contains all the scripts and addons required for the Wwise integration to work. Additionally, download the platform you are using (and want to support) from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract the files to ``your-godot-project/wwise/bin/``. 
 
 ### 2. Enabling the Wwise addons in Godot
-After opening up the project, check that the Wwise addons are enabled. To do that, click on ```Project->Project Settings``` and switch to the ```Plugins```tab. Make sure that ```Wwise Custom Nodes```, ```Wwise IDs Converter``` and ```Wwise Picker``` are enabled.
+After opening up the project, check that the Wwise addons are enabled. To do that, click on ```Project->Project Settings``` and switch to the ```Plugins```tab. Make sure that ```Wwise Custom Nodes```, ```Wwise IDs Converter``` and ```Wwise Picker``` are enabled:
+
+<img src="https://i.imgur.com/ot1yrK6.png" width="50%">
 
 ### 3. SoundBanks settings in Wwise
 
@@ -26,6 +28,8 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ![](https://i.imgur.com/vKZsbNM.png)
 
-### 3. Converting the Wwise IDs in Godot
+### 4. Converting the Wwise IDs in Godot
 
-The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class. The integration is now ready to use.
+The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class. 
+
+The integration is now ready to use.
