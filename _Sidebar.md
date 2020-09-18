@@ -1,3 +1,4 @@
+* [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
 * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
 * [Exporting projects](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-the-project)
 * GDNative Interfaces
