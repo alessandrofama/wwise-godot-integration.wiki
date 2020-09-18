@@ -2,45 +2,12 @@
 
 ## Table of Contents
 
-* [Setting up the integration](#setting-up-integration)
 * [Loading Banks](#loading-banks)
 * [Registering a Listener](#register-listener)
 * [Posting your first Event](#posting-first-event)
 * [Using the Area and Body Entered/Exited Signals](#area-body-enter)
 
-
-
 ***
-
-
-
-
-## Setting up the integration<a name="setting-up-integration"></a>
-
-### Installing the integration package
-
-Download the latest integration app from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of this repository:
-
-<img src="https://i.imgur.com/C9nmBzI.png" width="60%">
-
-In the app, select your desired platforms, the `project.godot` file of your project and click on `Install`. The app will download and copy the required files over to your project. The integration app will detect if the Wwise integration is already installed. In this case, you will be able to update or uninstall the integration.
-
-### SoundBanks settings in Wwise
-
-In the Wwise authoring app, go to your SoundBanks project settings and select the output paths for your banks:
-
-![wwise-soundbanks-output-paths](https://i.imgur.com/7ucftGp.png)
-
-By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one. Make sure to click on the `Generate header file` checkbox and select a `Header file path`. This will be useful to convert the Wwise IDs to GDScript in the Godot Editor.
-
-If you decide to choose your own custom path, don't forget to change the `Base Path` setting in Wwise's `Common User Settings` located in the project settings:
-
-![](https://i.imgur.com/vKZsbNM.png)
-
-
-### Converting the Wwise IDs in Godot
-
-The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class.
 
 ## Loading Banks<a name="loading-banks"></a>
 
