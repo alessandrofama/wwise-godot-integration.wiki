@@ -11,7 +11,10 @@ In the app, select your desired platforms, the `project.godot` file of your proj
 ### 1.2 Installing the integration package (manually)
 Download the ``Integration.zip`` file from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract it to your Godot project. This file contains all the scripts and addons required for the Wwise integration to work. Additionally, download the platform you are using (and want to support) from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract the files to ``your-godot-project/wwise/bin/``. 
 
-### 2. SoundBanks settings in Wwise
+### 2. Enabling the Wwise addons in Godot
+After opening up the project, check that the Wwise addons are enabled. To do that, click on ```Project->Project Settings``` and switch to the ```Plugins```tab. Make sure that ```Wwise Custom Nodes```, ```Wwise IDs Converter``` and ```Wwise Picker``` are enabled.
+
+### 3. SoundBanks settings in Wwise
 
 In the Wwise authoring app, go to your SoundBanks project settings and select the output paths for your banks:
 
