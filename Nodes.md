@@ -1,20 +1,20 @@
 
 # Nodes List
-### 3D
 
+### General
 * [AkBank](#ak-bank)
-* [AkEvent](#ak-event)
-* [AkListener](#ak-listener)
 * [AkSwitch](#ak-switch)
 * [AkState](#ak-state)
+
+### 3D
+
+* [AkEvent](#ak-event)
+* [AkListener](#ak-listener)
 * [AkEnvironment](#ak-environment)
 
 ### 2D
-* [AkBank2D](#ak-bank-2d)
 * [AkEvent2D](#ak-event-2d)
 * [AkListener2D](#ak-listener-2d)
-* [AkSwitch2D](#ak-switch-2d)
-* [AkState2D](#ak-state-2d)
 
 ### Spatial Audio
 * [AkGeometry](#ak-geometry)
@@ -84,14 +84,6 @@ The AkEnvironment node defines a reverb zone with the given `Aux Bus`. All `AkEv
 
 ***
 
-## AkBank2D <a name="ak-bank-2d"></a>
-<img src="https://i.imgur.com/4FsS8Yn.png" width="35%">
-
-### Description
-The AkBank2D node loads or unloads the given `Bank` at the **Game Event** defined in `Load On` and `Unload On`. 
-
-***
-
 ## AkEvent2D <a name="ak-event-2d"></a>
 <img src="https://i.imgur.com/f4fPD1V.png" width="35%">
 
@@ -115,23 +107,6 @@ Note: The sound position on the Z axis which is missing in 2D is set and updated
 
 ### Description
 The AkListener2D node registers the default Listener and updates its position in-game.  
-
-***
- 
-## AkSwitch2D <a name="ak-switch-2d"></a>
-<img src="https://i.imgur.com/Y4zBaZl.png" width="35%">
-
-### Description
-The AkSwitch2D node sets the given `Switch Value` (String) belonging to the given `Switch Group` (String) on the GameObject registered with an `AkEvent` node. The Switch will be set based on the selected `Trigger On` event. 
-
-***
-
-## AkState2D <a name="ak-state-2d"></a>
-<img src="https://i.imgur.com/Ydn2H6B.png" width="35%">
-
-
-### Description
-The AkState2D node sets the given `State Value` (String) belonging to the given `State Group` (String). The State will be set based on the selected `Trigger On` event. 
 
 ***
 
