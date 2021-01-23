@@ -24,6 +24,7 @@ In the Wwise authoring app, go to your SoundBanks project settings and select th
 
 By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one. Make sure to click on the `Generate header file` checkbox and select a `Header file path`. This will be useful to convert the Wwise IDs to GDScript in the Godot Editor.
 Besides that it is required that the individual platform banks folder are named **Windows**, **Mac**, **Linux**, **Android** and **iOS** as demonstrated in the screenshot above.
+Make sure to disable the `Use SoundBank names` setting, otherwise our custom nodes will not work.
 
 If you decide to choose your own custom path, don't forget to change the `Base Path` setting in Wwise's `Common User Settings` located in the project settings:
 
