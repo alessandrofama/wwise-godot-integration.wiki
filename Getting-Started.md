@@ -13,11 +13,6 @@ Please close the Godot project before installing the integration. Open the Godot
 ### 1.2 Installing the integration package (manually)
 Download the ``Integration.zip`` file from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract it to your Godot project. This file contains all the scripts and addons required for the Wwise integration to work. Additionally, download the platform you are using (and want to support) from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) and extract the files to ``your-godot-project/wwise/bin/``. 
 
-
-Add these Autoload scripts manually as showed in the image below:
-
-![](https://user-images.githubusercontent.com/26153311/124278017-056aa180-db46-11eb-8fa8-21716ffea699.png)
-
 Enable the Wwise Setup plugin and wait for the installation to finish.
 
 
