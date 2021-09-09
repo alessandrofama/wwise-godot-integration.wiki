@@ -15,13 +15,7 @@ Download the ``Integration.zip`` file from the [Releases page](https://github.co
 
 Enable the Wwise Setup plugin and wait for the installation to finish.
 
-
-### 2. Enabling the Wwise addons in Godot
-After opening up the project, check that the Wwise addons are enabled. To do that, click on ```Project->Project Settings``` and switch to the ```Plugins```tab. Make sure that ```Wwise Custom Nodes```, ```Wwise IDs Converter``` and ```Wwise Picker``` are enabled:
-
-<img src="https://i.imgur.com/ot1yrK6.png" width="65%">
-
-### 3. SoundBanks settings in Wwise
+### 2. SoundBanks settings in Wwise
 
 In the Wwise authoring app, go to your SoundBanks project settings and select the output paths for your banks:
 
@@ -35,7 +29,7 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ![](https://i.imgur.com/vKZsbNM.png)
 
-### 4. Converting the Wwise IDs in Godot
+### 3. Converting the Wwise IDs in Godot
 
 The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class. 
 
