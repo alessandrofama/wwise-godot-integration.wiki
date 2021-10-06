@@ -1,12 +1,12 @@
 ## Switching to the release version of the integration 
 
+**In newer versions of the integration this step is not needed.**
+
 The integration ships with both debug and release versions of the Wwise GDNative plugin. By default, the debug version is activated for both editor and exported projects so that the Wwise authoring profiler can be used. To switch to the release version of the GDNative plugin, open up the project.godot file and then change the auto-loaded ``wwise-gdnative-debug.gdns``to ``wwise-gdnative-release.gdns``:
 
 <img width="50%" src="https://i.imgur.com/rMN9Oca.gif">
 
 This is especially important if you plan to release and publish your game.
-
-**In newer versions of the integration this step is not needed.**
 
 ## Platform specific settings
 
