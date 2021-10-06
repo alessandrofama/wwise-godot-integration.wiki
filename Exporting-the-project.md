@@ -6,7 +6,7 @@ The integration ships with both debug and release versions of the Wwise GDNative
 
 This is especially important if you plan to release and publish your game.
 
-**In newer version of the integration this step is not needed.**
+**In newer versions of the integration this step is not needed.**
 
 ## Platform specific settings
 
