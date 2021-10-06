@@ -16,7 +16,7 @@ Make sure to add `*.bnk`, `*.xml` and `*.wem` to the non-resource export filter 
 
 <img width="50%" src="https://i.imgur.com/2njsGX3.png"> 
 
-Then export the project.
+Then export the project. This is important to make sure the banks are included in the exported files.
 
 ### iOS
 
