@@ -16,7 +16,7 @@ Make sure to add `*.bnk`, `*.xml` and `*.wem` to the non-resource export filter 
 
 <img width="50%" src="https://i.imgur.com/2njsGX3.png"> 
 
-Then export the project. On Windows, macOS and Linux, SoundBanks will be copied over to usr:// once the game is launched.  
+Then export the project.
 
 ### iOS
 
