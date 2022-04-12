@@ -10,7 +10,7 @@ In the app, select your desired platforms, the `project.godot` file of your proj
 
 Please close the Godot project before installing the integration.
 
-After opening the Godot project, enable the Wwise plugin in the Plugins tab of the Porject Settings:
+After opening the Godot project, enable the Wwise plugin in the Plugins tab of the Project Settings:
 
 <img width="50%" alt="image" src="https://user-images.githubusercontent.com/26153311/163015186-b96b5413-58fa-4d65-bc5f-422bef65d534.png">
 
