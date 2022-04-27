@@ -41,7 +41,7 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ### 3. Generating the Wwise IDs in Godot
 
-The integration shipts with the tool "Convert Wwise IDs", which generates the Wwise IDs into a GDScript file. To use this tool, you must have the Wwise Authoring application open. Click on the Waapi Picker in the bottom dock and then click on the "Generate Wwise IDs" button:
+The integration ships with a tool that will generate the Wwise IDs required by the integration. To use this tool, you must have the Wwise Authoring application open. Click on the Waapi Picker in the bottom dock and then click on the "Generate Wwise IDs" button:
 
 <img width="749" alt="image" src="https://user-images.githubusercontent.com/26153311/165613924-e5c9b268-de28-49dc-ba38-ac39768db384.png">
 
