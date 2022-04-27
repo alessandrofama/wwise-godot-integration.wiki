@@ -37,7 +37,7 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ![](https://i.imgur.com/vKZsbNM.png)
 
-### 3. Converting the Wwise IDs in Godot
+### 3. Generating the Wwise IDs in Godot
 
 The integration shipts with the tool "Convert Wwise IDs", which generates the Wwise IDs into a GDScript file. To use this tool, you must have the Wwise Authoring application open. Click on the Waapi Picker in the bottom dock and then click on the "Generate Wwise IDs" button. In the file dialogue, select the existing wwise_ids.gd file located in `res://wwise/GeneratedSoundBanks` and overwrite it. The tool creates a `wwise_ids.gd` GDScript file that you can reference by accessing the `AK` class. 
 
