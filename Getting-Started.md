@@ -1,5 +1,7 @@
 ## Setting up the integration<a name="setting-up-integration"></a>
 
+When installaing the Wwise integration, you can choose between an automatic and manual process (1.1 or 1.2):
+
 ### 1.1 Installing the integration package (automatically)
 
 Download the latest integration app from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of this repository:
