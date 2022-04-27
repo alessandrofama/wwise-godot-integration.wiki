@@ -28,7 +28,7 @@ In the Wwise authoring app, go to your SoundBanks project settings and select th
 
 ![wwise-soundbanks-output-paths](https://i.imgur.com/7ucftGp.png)
 
-By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one. Make sure to click on the `Generate header file` checkbox and select a `Header file path`. This will be useful to convert the Wwise IDs to GDScript in the Godot Editor.
+By default, the integration creates the `GeneratedSoundBanks` folder inside the `wwise` directory of the Godot project. Feel free to export the Banks inside of that directory or choose your custom one.
 Besides that it is required that the individual platform banks folder are named **Windows**, **Mac**, **Linux**, **Android** and **iOS** as demonstrated in the screenshot above.
 
 **Make sure to disable the `Use SoundBank names` setting, otherwise our custom nodes will not work.**
@@ -39,6 +39,6 @@ If you decide to choose your own custom path, don't forget to change the `Base P
 
 ### 3. Converting the Wwise IDs in Godot
 
-The integration ships with a `Convert Wwise IDs` tool that will convert the C++ header file containing the Wwise Ids to GDScript. To use the tool click on `Project->Tools->Convert Wwise IDs` and select the `Wwise_IDs` header file that was exported after generating the SoundBanks. The tool will generate a `wwise_ids` GDScript file you can reference by accessing the `AK` class. 
+The integration shipts with the tool "Convert Wwise IDs", which generates the Wwise IDs into a GDScript file. To use this tool, you must have the Wwise Authoring application open. Click on the Waapi Picker in the bottom dock and then click on the "Generate Wwise IDs" button. In the file dialogue, select the existing wwise_ids.gd file located in `res://wwise/GeneratedSoundBanks` and overwrite it. The tool creates a `wwise_ids.gd` GDScript file that you can reference by accessing the `AK` class. 
 
 Restart the Godot Editor and the integration will be ready to use.
