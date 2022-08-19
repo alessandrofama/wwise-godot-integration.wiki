@@ -29,6 +29,7 @@
 
 ### Description
 The AkBank node loads or unloads the given `Bank` at the **Game Event** defined in `Load On` and `Unload On`. 
+
 Note: The Init bank must be loaded first at the start of the game. Only then will it be possible to load the other banks.
 
 ***
