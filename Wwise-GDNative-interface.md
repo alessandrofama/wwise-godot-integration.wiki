@@ -13,9 +13,9 @@
 | bool | [set_3d_position](#set-3d-position)(Object game_object, Transform transform) |
 | bool | [set_2d_position](#set-2d-position)(Object game_object, Transform2D transform2D, float z_depth) |
 | int | [post_event](#post-event)(String event_name, Object game_object) |
-| int | [post_event_callback](#post-event-callback)(String event_name, int flags, Object game_object) |
+| int | [post_event_callback](#post-event-callback)(String event_name, int flags, Object game_object, Object cookie) |
 | int | [post_event_id](#post-event-id)(int event_id, Object game_object) |
-| int | [post_event_id_callback](post-event-id-callback)(int event_id, int flags, Object game_object) |
+| int | [post_event_id_callback](post-event-id-callback)(int event_id, int flags, Object game_object, Object cookie) |
 | bool | [stop_event](#stop-event)(int playing_id, int fade_time, int interpolation) |
 | bool | [set_switch](#set-switch)(String switch_group, String switch_state, Object game_object) |
 | bool | [set_switch_id](#set-switch-id)(int switch_group_id, int switch_state_id, Object game_object) |
