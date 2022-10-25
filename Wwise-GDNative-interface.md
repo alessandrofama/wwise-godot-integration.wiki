@@ -166,9 +166,37 @@ Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 ***
 
-* int **post_event_id_callback**(String event_name, int flags, Object game_object)<a name="post-event-id-callback"></a>
+* int **post_event_id_callback**(String event_name, int flags, Object game_object, Object cookie)<a name="post-event-id-callback"></a>
 
-Posts an Event (with callbacks) with the given `event_id` on the given `game_object` to the sound engine. Pass the `AKCallbackType` bitmask specified in the `AkUtils` class to `flags`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456e3cee77348a2e1132424768236e0.html).
+Posts an Event (with callbacks) with the given `event_id` on the given `game_object` to the sound engine. Pass the `AKCallbackType` bitmask specified in the `AkUtils` class to `flags`. The `cookie` Object should be a `FuncRef` instance variable. Set the instance and the function of the FuncRef that should be called by Wwise.
+
+Example:
+```
+extends Node
+
+export(AkUtils.AkCallbackType) var callback_type = AkUtils.AkCallbackType.AK_MusicSyncBeat
+var cookie:FuncRef
+var playing_id = 0
+
+func _ready():
+	var register_result = Wwise.register_game_obj(self, "Beat Callback Test")
+	print("Registering GameObject: ", register_result)
+
+	cookie = FuncRef.new() # needs to be an instance variable
+	cookie.set_instance(self) # instance in which the function should be called
+	cookie.set_function("beat_callback") # name of the function
+	
+	playing_id= Wwise.post_event_id_callback(AK.EVENTS.MUSIC, callback_type, self, cookie)
+
+func beat_callback(data):
+	print(data)
+	
+func _exit_tree():
+	Wwise.stop_event(playing_id, 100, AkUtils.AkCurveInterpolation.LINEAR)
+	cookie.free()
+```
+
+Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a3456e3cee77348a2e1132424768236e0.html).
 
 Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
