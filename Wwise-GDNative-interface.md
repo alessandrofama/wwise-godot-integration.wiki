@@ -12,6 +12,7 @@
 | bool | [set_listeners](#set-listeners)(Object game_object, Object listener) |
 | bool | [set_3d_position](#set-3d-position)(Object game_object, Transform transform) |
 | bool | [set_2d_position](#set-2d-position)(Object game_object, Transform2D transform2D, float z_depth) |
+| void | [set_random_seed](#set-random-seed)(int seed) |
 | int | [post_event](#post-event)(String event_name, Object game_object) |
 | int | [post_event_callback](#post-event-callback)(String event_name, int flags, Object game_object, Object cookie) |
 | int | [post_event_id](#post-event-id)(int event_id, Object game_object) |
@@ -139,6 +140,14 @@ Sets the 3D position of the given `game_object` with the given `transform2D` and
 Use the `z_depth` parameter to position the game object on the z-axis.
 
 Returns `true` if positioning succeded.
+
+***
+
+* void **set_random_seed**(int seed)<a name="set-random-seed"></a>
+
+Sets the random seed value. Can be used to synchronize randomness across instances of the Sound Engine. Calls [AK::SoundEngine::SetRandomSeed](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a78af1f6a2130a905d671ed372d7bd20e.html).
+
+This seeds the number generator used for all container randomizations and the plug-in RNG; since it acts globally, this should be called right before any PostEvent call where randomness synchronization is required, and cannot guarantee similar results for continuous containers.
 
 ***
 
