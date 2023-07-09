@@ -1,5 +1,5 @@
 * 4.0+
-  * Getting Started
+  * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
 * 3.5
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
   * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
