@@ -2,6 +2,8 @@
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
   * [Loading Soundbanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-Soundbanks)
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
+  * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches)
+  * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States)
 * 3.5
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
   * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
