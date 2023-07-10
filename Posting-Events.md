@@ -1,4 +1,4 @@
-In this tutorial, we'll explore two methods for posting Wwise events in Godot: using the AkEvent node provided by the integration plugin and writing GDScript code.
+In this tutorial, we'll explore two methods for posting Wwise events in Godot: using the AkEvent nodes provided by the integration plugin and writing GDScript code.
 
 ## Posting Events with the AkEvent Node
 
