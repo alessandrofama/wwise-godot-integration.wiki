@@ -5,6 +5,8 @@
   * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches)
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States)
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library)
+  * GDExtension Interfaces
+    * [Wwise](https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDExtension-Interface)
 * 3.5
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
   * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
