@@ -4,6 +4,7 @@
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
   * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches)
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States)
+  * [Exporting Your Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-Your-Godot-Project)
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library)
   * GDExtension Interfaces
     * [Wwise](https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDExtension-Interface)
