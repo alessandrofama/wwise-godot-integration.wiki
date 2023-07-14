@@ -18,3 +18,7 @@ Exporting your Godot project with the necessary configurations for the Wwise int
 
 
 By following these steps, you can export your Godot project with the appropriate configurations for Wwise integration.
+
+## iOS specific settings
+
+Please note that in order to connect to the Wwise profiler on iOS, you must include the "Privacy - Local Network Usage Description" field in your Custom iOS Target Properties within Xcode.
