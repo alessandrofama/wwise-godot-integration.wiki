@@ -6,6 +6,20 @@ Before attempting to load any banks, make sure to set the correct Base path loca
 <img width="898" alt="wwise-godot-base-path-settings" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/2ed3840f-f0ca-40ba-9e2a-cdc79d38ff6d">
 <br><br>
 
+## Configuring Soundbank Names
+
+By default, the integration uses Soundbank names for loading soundbanks. However, if you prefer to use IDs instead, follow the steps below to deactivate the "Use SoundBank Names for Filenames" setting:
+
+1) Open the Wwise authoring app and go to the SoundBanks settings.
+2) Locate the "Use SoundBank Names for Filenames" setting and deactivate it.
+3) Additionally, deactivate the "Use Soundbank names" setting in the Project settings:
+
+<br><br>
+<img width="668" alt="wwise-godot-use-soundbank-names" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/65a45e3c-0dd7-4407-9313-5983ed850513">
+<br><br>
+
+By deactivating these settings, the integration will use IDs instead of Soundbank names for loading soundbanks. Make sure to regenerate your banks after applying these settings.
+
 ## Loading Soundbanks with the AkBank Node
 
 The integration provides a custom node called `AkBank` that allows you to select a soundbank and load or unload it using the `Enter Tree`, `Ready`, or `Exit Tree` callbacks:
@@ -37,7 +51,7 @@ func _enter_tree():
 
 ### load_bank_id
 
-Alternatively, you can directly pass the generated IDs to `load_bank_id`:
+Alternatively, you can directly pass the generated IDs to `load_bank_id` (if you are not using soundbank names):
 
 ```
 func _enter_tree():
