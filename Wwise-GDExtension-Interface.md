@@ -22,14 +22,14 @@
 | void | [set_random_seed](#set-random-seed)(seed: int) |
 | bool | [set_3d_position](#set-3d-position)(game_object: Object, transform_3d: Transform3D) |
 | bool | [set_2d_position](#set-2d-position)(game_object: Object, transform_2d: Transform2D, z_depth: float) |
-| bool | [set_multiple_positions_3d](#set-multiple-positions-3d)(game_object: Object, positions: Array, num_positions: int, multi_position_type: int) |
-| bool | [set_multiple_positions_2d](#set-multiple-positions-2d)(game_object: Object, positions: Array, z_depths: Array, num_positions: int, multi_position_type: int) |
+| bool | [set_multiple_positions_3d](#set-multiple-positions-3d)(game_object: Object, positions: Array[Transform3D], num_positions: int, multi_position_type: MultiPositionType) |
+| bool | [set_multiple_positions_2d](#set-multiple-positions-2d)(game_object: Object, positions: Array[Transform2D], z_depths: Array[float], num_positions: int, multi_position_type: MultiPositionType) |
 | bool | [set_game_object_radius](#set-game-object-radius)(game_object: Object, outer_radius: float, inner_radius: float) |
 | unsigned int | [post_event](#post-event)(event_name: String, game_object: Object) |
-| unsigned int | [post_event_callback](#post-event-callback)(event_name: String, flags: int, game_object: Object, cookie: CookieWrapper) |
+| unsigned int | [post_event_callback](#post-event-callback)(event_name: String, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) |
 | unsigned int | [post_event_id](#post-event-id)(event_id: int, game_object: Object) |
-| unsigned int | [post_event_id_callback](#post-event-id-callback)(event_id: int, flags: int, game_object: Object, cookie: CookieWrapper) |
-| bool | [stop_event](#stop-event)(playing_id: int, fade_time: int, interpolation: int) |
+| unsigned int | [post_event_id_callback](#post-event-id-callback)(event_id: int, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) |
+| bool | [stop_event](#stop-event)(playing_id: int, fade_time: int, interpolation: AkCurveInterpolation) |
 | bool | [set_switch](#set-switch)(switch_group: String, switch_value: String, game_object: Object) |
 | bool | [set_switch_id](#set-switch-id)(switch_group_id: int, switch_value_id: int, game_object: Object) |
 | bool | [set_state](#set-state)(state_group: String, state_value: String) |
@@ -40,8 +40,8 @@
 | bool | [set_rtpc_value_id](#set-rtpc-value-id)(rtpc_id: int, rtpc_value: float, game_object: Object) |
 | bool | [post_trigger](#post-trigger)(trigger_name: String, game_object: Object) |
 | bool | [post_trigger_id](#post-trigger-id)(trigger_id: int, game_object: Object) |
-| unsigned int | [post_external_source](#post-external-source)(event_name: String, game_object: Object, source_object_name: String, filename: String, id_codec: int) |
-| unsigned int | [post_external_source_id](#post-external-source-id)(event_id: int, game_object: Object, source_object_id: int, filename: String, id_codec: int) |
+| unsigned int | [post_external_source](#post-external-source)(event_name: String, game_object: Object, source_object_name: String, filename: String, id_codec: AkCodecID) |
+| unsigned int | [post_external_source_id](#post-external-source-id)(event_id: int, game_object: Object, source_object_id: int, filename: String, id_codec: AkCodecID) |
 | int | [get_source_play_position](#get-source-play-position)(playing_id: int, extrapolate: bool) |
 | Dictionary | [get_playing_segment_info](#get-playing-segment-info)(playing_id: int, extrapolate: bool) |
 | bool | [set_game_object_output_bus_volume](#set-game-object-output-bus-volume)(game_object: Object, listener: Object, control_value: float) |
@@ -179,11 +179,11 @@ Returns `true` if succeeded.
 
 ---
 
-* **set_multiple_positions_3d**(game_object: Object, positions: Array, num_positions: int, multi_position_type: int) -> bool<a name="set-multiple-positions-3d"></a>
+* **set_multiple_positions_3d**(game_object: Object, positions: Array[Transform3D], num_positions: int, multi_position_type: MultiPositionType) -> bool<a name="set-multiple-positions-3d"></a>
 
 ---
 
-* **set_multiple_positions_2d**(game_object: Object, positions: Array, z_depths: Array, num_positions: int, multi_position_type: int) -> bool<a name="set-multiple-positions-2d"></a>
+* **set_multiple_positions_2d**(game_object: Object, positions: Array[Transform2D], z_depths: Array, num_positions: int, multi_position_type: MultiPositionType) -> bool<a name="set-multiple-positions-2d"></a>
 
 ---
 
@@ -195,7 +195,7 @@ Returns `true` if succeeded.
 
 ---
 
-* **post_event_callback**(event_name: String, flags: int, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-callback"></a>
+* **post_event_callback**(event_name: String, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-callback"></a>
 
 ---
 
@@ -203,11 +203,11 @@ Returns `true` if succeeded.
 
 ---
 
-* **post_event_id_callback**(event_id: int, flags: int, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-id-callback"></a>
+* **post_event_id_callback**(event_id: int, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-id-callback"></a>
 
 ---
 
-* **stop_event**(playing_id: int, fade_time: int, interpolation: int) -> bool<a name="stop-event"></a>
+* **stop_event**(playing_id: int, fade_time: int, interpolation:  AkCurveInterpolation) -> bool<a name="stop-event"></a>
 
 ---
 
