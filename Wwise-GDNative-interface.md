@@ -439,7 +439,7 @@ Returns `true` if setting the portal succeeded.
 
 * bool **remove_portal**(Object game_object)<a name="remove-portal"></a>
 
-Removes a portal created previously with `set_portal`. Calls [AK::SpatialAudio::RemovePortal](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a6781abc10465aad700049f87ecf91603.html).
+Removes a portal created previously with `set_portal`. Calls [AK::SpatialAudio::RemovePortal](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a6185cae414e959f5d7e270c4afe0f68f.html).
 
 Returns `true` if removing the portal succeeded.
 
@@ -447,7 +447,7 @@ Returns `true` if removing the portal succeeded.
  
 * bool **set_game_obj_in_room**(Object game_object, Object room)<a name="set-game-obj-in-room"></a>
 
-Sets the room that the game object is currently located in. Pass a previously registered game object to `game_object` and the room to `room`. Calls [AK::SpatialAudio::SetGameObjInRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_aab0479706379ddc56a783d163f1f90e3.html).
+Sets the room that the game object is currently located in. Pass a previously registered game object to `game_object` and the room to `room`. Calls [AK::SpatialAudio::SetGameObjectInRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a3f080206f12c04b3464838cb18c43f4e.html).
 
 Returns `true` if setting the game object in a room succeeded.
 
@@ -455,7 +455,7 @@ Returns `true` if setting the game object in a room succeeded.
  
 * bool **remove_game_obj_from_room**(Object game_object)<a name="remove-game-obj-from-room"></a>  
 
-Removes the given `game_object` from any rooms. Calls [AK::SpatialAudio::SetGameObjInRoom](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_aab0479706379ddc56a783d163f1f90e3.html). 
+Removes the given `game_object` from any room. Calls [AK::SpatialAudio::SetGameObjectInRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a3f080206f12c04b3464838cb18c43f4e.html). 
 
 Returns `true` if removing the game object from a room succeeded.
 
@@ -463,7 +463,7 @@ Returns `true` if removing the game object from a room succeeded.
 
 * bool **set_early_reflections_aux_send**(Object game_object, int aux_bus_id)<a name="set-early-reflections-aux-send"></a> 
 
-Set the given early reflections auxiliary bus `aux_bus_id` for the particular game object `game_object`.  Calls [AK::SpatialAudio::SetEarlyReflectionsAuxSend](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a41c0a1c58b3f3bb44a240320f38750c6.html).
+Set the given early reflections auxiliary bus `aux_bus_id` for the particular game object `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsAuxSend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_af9357c33f3ea4f9551b0e169ded73c15.html).
 
 Returns `true` if setting the early reflections auxiliary bus succeeded.
 
@@ -471,7 +471,7 @@ Returns `true` if setting the early reflections auxiliary bus succeeded.
 
 * bool **set_early_reflections_volume**(Object game_object, float volume)<a name="set-early-reflections-volume"></a> 
 
-Set the given early reflections send volume `volume` for the particular `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsVolume](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a8e03e44713c7853a8aa60c419c9c2513.html).
+Set the given early reflections send volume `volume` for the particular `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsVolume](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a691784b217ba9ccd30e6513dedb924e6.html).
 
 Returns `true` if setting the early reflections send volume succeeded.
 
@@ -479,7 +479,7 @@ Returns `true` if setting the early reflections send volume succeeded.
 
 * bool **add_output**(String share_set, int output_id)<a name="add-output"></a>
 
-Adds an output to with the given `share_set` name and `output_id` to the sound engine. Calls [AK::SoundEngine::AddOutput](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a741752841bc0d49bd3852fac60f880e5.html).
+Adds an output to with the given `share_set` name and `output_id` to the sound engine. Calls [AK::SoundEngine::AddOutput](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a15ab79f954a307902f529d8ccde8ad48.html).
 
 Returns `true` if adding the output succeeded.
 
@@ -487,7 +487,7 @@ Returns `true` if adding the output succeeded.
  
 * bool **remove_output**(int output_id)<a name="remove-output"></a>
 
-Removes an output with the given `output_id`. Calls [AK::SoundEngine::RemoveOutput](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1d89f30ae61eb0d24fcc276927a41ba4.html).
+Removes an output with the given `output_id`. Calls [AK::SoundEngine::RemoveOutput](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a0932ed2a3669258ecc3bbe6448314020.html).
 
 Returns `true` if removing the output succeeded.
 
@@ -495,7 +495,7 @@ Returns `true` if removing the output succeeded.
 
 * bool **suspend**(bool render_anyway)<a name="suspend"></a> 
 
-Suspends the sound engine. Set `render_anyway` to `true` if your game still runs in backround. Calls [AK::SoundEngine::Suspend](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ac453986c77e66018e5d13b7f13d9a517.html).
+Suspends the sound engine. Set `render_anyway` to `true` if your game still runs in backround. Calls [AK::SoundEngine::Suspend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_afc66d31bf5c6425d841ca3510e2d0539.html).
 
 Returns `true` if suspending the sound engine succeeded.
 
@@ -503,6 +503,6 @@ Returns `true` if suspending the sound engine succeeded.
 
 * bool **wakeup_from_suspend**()<a name="wakeup-from-suspend"></a>
 
-Wakes up the sound engine and starts processing audio again. Calls [AK::SoundEngine::WakeupFromSuspend](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ab44407a89b66aaf92f801f2dfd98e61c.html).
+Wakes up the sound engine and starts processing audio again. Calls [AK::SoundEngine::WakeupFromSuspend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a9244da1d4d0deedcabdaaae863fcff47.html).
 
 Returns `true` if waking up the sound engine succeeded.
