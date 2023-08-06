@@ -154,12 +154,12 @@ Returns `true` if registering succeeded.
 
 * **unregister_game_obj**(game_object: Object) -> bool<a name="unregister-game-obj"></a>
 
-
 Unregisters a game object with the given `game_object`. Calls [AK::SoundEngine::UnregisterGameObj](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_af53445c959103c84ea50c17d665f254a.html).
 
 ---
 
 * **set_listeners**(emitter: Object, listener: Object) -> bool<a name="set-listeners"></a>
+
 Associates the game object `emitter` with a `listener` object. 
 
 Returns `true` if succeeded.
@@ -168,22 +168,40 @@ Returns `true` if succeeded.
 
 * **set_random_seed**(seed: int) -> void<a name="set-random-seed"></a>
 
+Sets the random seed value. Can be used to synchronize randomness across instances of the Sound Engine. Calls [AK::SoundEngine::SetRandomSeed](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a78af1f6a2130a905d671ed372d7bd20e.html).
+
+This seeds the number generator used for all container randomizations and the plug-in RNG; since it acts globally, this should be called right before any PostEvent call where randomness synchronization is required, and cannot guarantee similar results for continuous containers.
+
 
 ---
 
 * **set_3d_position**(game_object: Object, transform_3d: Transform3D) -> bool<a name="set-3d-position"></a>
 
+Sets the 3D position of the given `game_object` with the given `transform_3d`. Calls [AK::SoundEngine::SetPosition](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a789e25bda32d1e11849afb6584942455.html#a789e25bda32d1e11849afb6584942455).
+
+Returns `true` if setting the position succeeded.
+
 ---
 
 * **set_2d_position**(game_object: Object, transform_2d: Transform2D, z_depth: float) -> bool<a name="set-2d-position"></a>
+
+Sets the 3D position of the given `game_object` with the given `transform_2d` and `z_depth`. Calls [AK::SoundEngine::SetPosition](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a789e25bda32d1e11849afb6584942455.html#a789e25bda32d1e11849afb6584942455).
+
+Use the `z_depth` parameter to position the game object on the z-axis.
+
+Returns `true` if positioning succeeded.
 
 ---
 
 * **set_multiple_positions_3d**(game_object: Object, positions: Array[Transform3D], num_positions: int, multi_position_type: MultiPositionType) -> bool<a name="set-multiple-positions-3d"></a>
 
+Sets the 3D position of the given `game_object` with the given `positions` array. Specify the number of position with `num_positions` and the position type with `MultiPositionType`. Calls `AK::SoundEngine::SetMultiplePositions`.
+
 ---
 
 * **set_multiple_positions_2d**(game_object: Object, positions: Array[Transform2D], z_depths: Array, num_positions: int, multi_position_type: MultiPositionType) -> bool<a name="set-multiple-positions-2d"></a>
+
+Sets the 2D position of the given `game_object` with the given `positions` array. Specify the number of position with `num_positions` and the position type with `MultiPositionType`. Calls `AK::SoundEngine::SetMultiplePositions`.
 
 ---
 
