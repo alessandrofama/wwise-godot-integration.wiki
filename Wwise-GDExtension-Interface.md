@@ -29,7 +29,7 @@
 | unsigned int | [post_event_callback](#post-event-callback)(event_name: String, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) |
 | unsigned int | [post_event_id](#post-event-id)(event_id: int, game_object: Object) |
 | unsigned int | [post_event_id_callback](#post-event-id-callback)(event_id: int, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) |
-| bool | [stop_event](#stop-event)(playing_id: int, fade_time: int, interpolation: AkCurveInterpolation) |
+| void | [stop_event](#stop-event)(playing_id: int, fade_time: int, interpolation: AkCurveInterpolation) |
 | bool | [set_switch](#set-switch)(switch_group: String, switch_value: String, game_object: Object) |
 | bool | [set_switch_id](#set-switch-id)(switch_group_id: int, switch_value_id: int, game_object: Object) |
 | bool | [set_state](#set-state)(state_group: String, state_value: String) |
@@ -50,7 +50,7 @@
 | bool | [set_geometry](#set-geometry)(vertices: Array, triangles: Array, acoustic_texture: Resource, occlusion_value: float, game_object: Object, enable_diffraction: bool, enable_diffraction_on_boundary_edges: bool, associated_room: Object) |
 | bool | [remove_geometry](#remove-geometry)(game_object: Object) |
 | bool | [register_spatial_listener](#register-spatial-listener)(game_object: Object) |
-| bool | [set_room](#set-room)(game_object: Object, ak_aux_bus_id: int, room_name: String) |
+| bool | [set_room](#set-room)(game_object: Object, ak_aux_bus_id: int, reverb_level: float, transmission_loss: float, front_vector: Vector3, up_vector: Vector3, keep_registered: bool, associated_geometry_instance: Object) |
 | bool | [remove_room](#remove-room)(game_object: Object) |
 | bool | [set_portal](#set-portal)(game_object: Object, transform: Transform3D, extent: Vector3, front_room: Object, back_room: Object, enabled: bool, portal_name: String) |
 | bool | [remove_portal](#remove-portal)(game_object: Object) |
@@ -207,117 +207,239 @@ Sets the 2D position of the given `game_object` with the given `positions` array
 
 * **set_game_object_radius**(game_object: Object, outer_radius: float, inner_radius: float) -> bool<a name="set-game-object-radius"></a>
 
+Sets the outer and inner radius for the specified `game_object`. Calls [AK::SpatialAudio::SetGameObjectRadius](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a8c2e8f50769b6ae29dcbcb636e9c33f2.html).
+
 ---
 
 * **post_event**(event_name: String, game_object: Object) -> unsigned int<a name="post-event"></a>
+
+Posts an Event with the given `event_name` on the given `game_object` to the sound engine. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 ---
 
 * **post_event_callback**(event_name: String, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-callback"></a>
 
+Posts an Event (with callbacks) with the given `event_name` on the given `game_object` to the sound engine. Pass the `AkCallbackType` bitmask specified in the `AkUtils` class to `flags`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice.
+
+Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
 ---
 
 * **post_event_id**(event_id: int, game_object: Object) -> unsigned int<a name="post-event-id"></a>
+
+Posts an Event with the given `event_id` on the given `game_object` to the sound engine. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 ---
 
 * **post_event_id_callback**(event_id: int, flags: AkCallbackType, game_object: Object, cookie: CookieWrapper) -> unsigned int<a name="post-event-id-callback"></a>
 
+Posts an Event (with callbacks) with the given `event_id` on the given `game_object` to the sound engine. Pass the `AkCallbackType` bitmask specified in the `AkUtils` class to `flags`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice.
+
+Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
+
 ---
 
-* **stop_event**(playing_id: int, fade_time: int, interpolation:  AkCurveInterpolation) -> bool<a name="stop-event"></a>
+* **stop_event**(playing_id: int, fade_time: int, interpolation: AkCurveInterpolation) -> void<a name="stop-event"></a>
+
+Stops an Event with the given `playing_id`. `fade_time` describes the fade time duration in milliseconds. Pass the `AkCurveInterpolation` value from the `AkUtils` class to `interpolation`. Calls [AK::SoundEngine::ExecuteActionOnPlayingID](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_aafa66841a791ef5e024fe4e99caf3e91.html).
 
 ---
 
 * **set_switch**(switch_group: String, switch_value: String, game_object: Object) -> bool<a name="set-switch"></a>
 
+Sets the given `switch_value` of the `switch_group` on the given `game_object`. Calls [AK::SoundEngine::SetSwitch](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a9c9d57ba7b3af2b896e26297a7657264.html).
+
+Returns `true` if setting the switch succeeded.
+
 ---
 
 * **set_switch_id**(switch_group_id: int, switch_value_id: int, game_object: Object) -> bool<a name="set-switch-id"></a>
+
+Sets the given `switch_value_id` of the `switch_group_id` on the given `game_object`. Calls [AK::SoundEngine::SetSwitch](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a9c9d57ba7b3af2b896e26297a7657264.html).
+
+Returns `true` if setting the switch succeeded.
 
 ---
 
 * **set_state**(state_group: String, state_value: String) -> bool<a name="set-state"></a>
 
+Sets the given `state_value` of the `state_group`. Calls [AK::SoundEngine::SetState](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a68dc9be195962c671b82fbb354b68cc5.html).
+
+Returns `true` if setting the state succeeded.
+
 ---
 
 * **set_state_id**(state_group_id: int, state_value_id: int) -> bool<a name="set-state-id"></a>
+
+Sets the given `state_value_id` of the `state_group_id`. Calls [AK::SoundEngine::SetState](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a68dc9be195962c671b82fbb354b68cc5.html).
+
+Returns `true` if setting the state succeeded.
 
 ---
 
 * **get_rtpc_value**(rtpc_name: String, game_object: Object) -> float<a name="get-rtpc-value"></a>
 
+Gets the RTPC value of the given `rtpc_name` of the `game_object`. Pass `null` to `game_object` to get a global RTPC value. Calls [AK::SoundEngine::Query::GetRTPCValue](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_a1149dfe866412f53644e3236639ba951.html).
+
+Returns the RTPC value if succeeded, 1.0f (INVALID_RTPC_VALUE) if failed.
+
 ---
 
 * **get_rtpc_value_id**(rtpc_id: int, game_object: Object) -> float<a name="get-rtpc-value-id"></a>
+
+Gets the RTPC value of the given `rtpc_id` of the `game_object`. Pass `null` to `game_object` to get a global RTPC value. Calls [AK::SoundEngine::Query::GetRTPCValue](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_1_1_query_a1149dfe866412f53644e3236639ba951.html).
+
+Returns the RTPC value if succeeded, 1.0f (INVALID_RTPC_VALUE) if failed.
 
 ---
 
 * **set_rtpc_value**(rtpc_name: String, rtpc_value: float, game_object: Object) -> bool<a name="set-rtpc-value"></a>
 
+Sets the RTPC `rtpc_name` with the given `rtpc_value` on the `game_object`. Pass `null` to `game_object` to set a global RTPC value. Calls [AK::SoundEngine::SetRTPCValue](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ab0e4ddefe5ea550b2f356edaa5a49a26.html).
+
+Returns `true` if setting the RTPC succeeded.
+
 ---
 
 * **set_rtpc_value_id**(rtpc_id: int, rtpc_value: float, game_object: Object) -> bool<a name="set-rtpc-value-id"></a>
+
+Sets the RTPC `rtpc_id` with the given `rtpc_value` on the `game_object`. Pass `null` to `game_object` to set a global RTPC value. Calls [AK::SoundEngine::SetRTPCValue](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ab0e4ddefe5ea550b2f356edaa5a49a26.html).
+
+Returns `true` if setting the RTPC succeeded.
 
 ---
 
 * **post_trigger**(trigger_name: String, game_object: Object) -> bool<a name="post-trigger"></a>
 
+Posts a trigger with the given `trigger_name` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
+
+Returns `true` if posting the trigger succeeded.
+
 ---
 
 * **post_trigger_id**(trigger_id: int, game_object: Object) -> bool<a name="post-trigger-id"></a>
 
+Posts a trigger with the given `trigger_id` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
+
+Returns `true` if posting the trigger succeeded.
+
 ---
 
-* **post_external_source**(event_name: String, game_object: Object, source_object_name: String, filename: String, id_codec: int) -> unsigned int<a name="post-external-source"></a>
+* **post_external_source**(event_name: String, game_object: Object, source_object_name: String, filename: String, id_codec: AkCodecID) -> unsigned int<a name="post-external-source"></a>
+
+Posts an Event with the given `event_name` with an External Source on the `game_object`. `source_object_name` is the Wwise External Source SFX name added through the Contents Editor in the authoring application. `file_path` refers to the relative file path of the external source specified in the Output Path of the External Sources settings in the authoring application. Pass the AkCodecID value defined in `AkUtils` class to `id_codec`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 ---
 
-* **post_external_source_id**(event_id: int, game_object: Object, source_object_id: int, filename: String, id_codec: int) -> unsigned int<a name="post-external-source-id"></a>
+* **post_external_source_id**(event_id: int, game_object: Object, source_object_id: int, filename: String, id_codec: AkCodecID) -> unsigned int<a name="post-external-source-id"></a>
+
+Posts an Event with the given `event_id` with an External Source on the `game_object`. `source_object_id` is the Wwise External Source SFX ID added through the Contents Editor in the authoring application. `file_path` refers to the relative file path of the external source specified in the Output Path of the External Sources settings in the authoring application. Pass the AkCodecID value defined in `AkUtils` class to `id_codec`. Calls [AK::SoundEngine::PostEvent](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a41e9ef8d42951871fe4a8ae58a29a68e.html).
+
+Returns the playing ID of the Event launched, or 0 if posting the Event failed.
 
 ---
 
 * **get_source_play_position**(playing_id: int, extrapolate: bool) -> int<a name="get-source-play-position"></a>
 
+Gets the current position of the source associated with the given `playing_id`, obtained from [post_event_callback](#post-event-callback)() or [post_event_id_callback](post-event-id-callback)(). You need to pass the `AK_EnableGetSourcePlayPosition` AkCallbackType flag defined in the `AkUtils` class to use this method. Calls [AK::SoundEngine::GetSourcePlayPosition](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_ae0b469d9fb8a099b40f52f004882d283.html).
+
+Returns the current position of the source if succeeded, 0 if failed.
+
 ---
 
 * **Dictionary get_playing_segment_info**(playing_id: int, extrapolate: bool) -> Dictionary<a name="get-playing-segment-info"></a>
+
+Queries information on the active segment of a music object that is playing, associated with the given `playing_id`, obtained from [post_event_callback](#post-event-callback)() or [post_event_id_callback](post-event-id-callback)(). You need to pass the `AK_EnableGetMusicPlayPosition` AkCallbackType flag defined in the `AkUtils` class to use this method. Calls [AK::MusicEngine::GetPlayingSegmentInfo](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_music_engine_ad10a9fa99ddf21c91718c52da48e460c.html).
+
+Returns a Dictionary with the segment info.
 
 ---
 
 * **set_game_object_output_bus_volume**(game_object: Object, listener: Object, control_value: float) -> bool<a name="set-game-object-output-bus-volume"></a>
 
+Sets the Output Bus Volume of the given `game_object`. Calls [AK::SoundEngine::SetGameObjectOutputBusVolume](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_adf1401ce64872af26cdff05b36e98161.html).
+
+Returns `true` if setting the Output Bus Volume succeeded.
+
 ---
 
 * **set_game_object_aux_send_values**(game_object: Object, ak_aux_send_values: Array, num_send_values: int) -> bool<a name="set-game-object-aux-send-values"></a>
+
+Sets the Auxiliary Busses to route the specified `game_object`. Pass an Array of Dictionaries to `ak_aux_send_values` representing environments. The Dictionaries should contain the keys `aux_bus_id` (the Aux Bus ID) and `control_value` (float representing the attenuation or amplification factor applied to the volume of the sound going through the auxiliary bus). Pass the number of environments to `num_send_values`, 0 to clear the game object's auxiliary send. Calls [AK::SoundEngine::SetGameObjectAuxSendValues](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_af960fca0239e219b9d08c2659fe9e5d4.html).
+
+Returns `true` if succeeded.
 
 ---
 
 * **set_object_obstruction_and_occlusion**(game_object: Object, listener: Object, calculated_obs: float, calculated_occ: float) -> bool<a name="set-object-obstruction-and-occlusion"></a>
 
+Sets the obstruction and occlusion levels of the given `game_object`. It's up to you to calculate the `calculated_obs` and `calculated_occ` values. Calls [AK::SoundEngine::SetObjectObstructionAndOcclusion](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1b3e18a25b405e55ba82de9b70cd11ba.html).
+
+Returns `true` if succeeded.
+
 ---
 
 * **set_geometry**(vertices: Array, triangles: Array, acoustic_texture: Resource, occlusion_value: float, game_object: Object, enable_diffraction: bool, enable_diffraction_on_boundary_edges: bool, associated_room: Object) -> bool<a name="set-geometry"></a>
+
+Adds a set of geometry from the SpatialAudio module for geometric reflection and diffaction processing on the given 'game_object'. `vertices` should be an Array containing Vertices (Vector3), pass an Array of triangles (int) to `triangles`. `enable_diffraction` enables or disables geometric diffraction for this geometry, `enable_diffraction_on_boundary_edges` enables or disables geometric diffraction on boundary edges for this geometry. Pass the `associated_room` object if the geometry is inside a room, `null` if the geometry has a global scope. Doing so reduces the search space for ray casting performed by reflection and diffraction calculations. `acoustic_texture` is a `AkAcousticTexture` resource (currently not supported). Pass `null` here if you don't use acoustic textures. Calls [AK::SpatialAudio::SetGeometry](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a0cada36fab682ebb3005a79dd05a5640.html).
+
+TODO: AcousticTexture
 
 ---
 
 * **remove_geometry**(game_object: Object) -> bool<a name="remove-geometry"></a>
 
+Removes a set of geometry to the SpatialAudio API. Pass the `game_object` that was used to register the geometry. Calls [AK::SpatialAudio::RemoveGeometry](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ae450803c582e5e6e2f8906cfdd384a25.html).
+
+Returns `true` if removing the geometry set succeeded.
+
 ---
 
 * **register_spatial_listener**(game_object: Object) -> bool<a name="register-spatial-listener"></a>
 
+Registers a spatial audio listener with the given `game_object`. 
+
+Note: There can be only one Spatial Audio listener registered at any given time
+
+Calls [AK::SpatialAudio::RegisterListener](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ae7fb9da6f767410842d1a47097fc8913.html).
+
+Returns `true` if registering the spatial audio listener succeeded.
+
 ---
 
-* **set_room**(game_object: Object, ak_aux_bus_id: int, room_name: String) -> bool<a name="set-room"></a>
+* **set_room**(game_object: Object, ak_aux_bus_id: int, reverb_level: float, transmission_loss: float, front_vector: Vector3, up_vector: Vector3, keep_registered: bool, associated_geometry_instance: Object) -> bool<a name="set-room"></a>
+
+Adds a room with the given `game_object`. Pass the reverb aux bus that is associated with the room to `ak_aux_bus_id`.
+
+Calls [AK::SpatialAudio::SetRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ab991cec1e8c9f4d2721fea2d37b285c8.html).
+
+Returns `true` if setting the room succeeded.
 
 ---
 
 * **remove_room**(game_object: Object) -> bool<a name="remove-room"></a>
 
+Removes a room with the given `game_object`. Calls [AK::SpatialAudio::RemoveRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a130a8d8fba48b2207aab063ce9ac729c.html).
+
+Returns `true` if removing the room succeeded.
+
 ---
 
 * **set_portal**(game_object: Object, transform: Transform3D, extent: Vector3, front_room: Object, back_room: Object, enabled: bool) -> bool<a name="set-portal"></a>
+
+Adds an acoustic portal with the given `game_object` at the `transform` position. `extent` defines the dimensions of the portal relative to its center. Pass room objects created with `set_room` to `front_room` and `back_room`. `enabled` defines wheter the portal is active or enabled. Calls [AK::SpatialAudio::SetPortal](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a9025eb3b267743ff5a98884bb5fbbc75.html)
+
+Returns `true` if setting the portal succeeded.
 
 ---
 
