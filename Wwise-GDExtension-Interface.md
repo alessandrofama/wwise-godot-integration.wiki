@@ -96,17 +96,23 @@ Returns `true` if bank loading succeeded.
 
 Loads a bank with the given `bank_id`. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a496b9917fe035f301bcff0accd61f80f.html).
 
-Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [load_bank](#load-bank) as the alternative method.
-
 Returns `true` if bank loading succeeded.
 
 ---
 
 * **load_bank_async**(bank_name: String, cookie: CookieWrapper) -> bool<a name="load-bank-async"></a>
 
+Loads a bank with the given `bank_name`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a496b9917fe035f301bcff0accd61f80f.html).
+
+Returns `true` if bank loading succeeded.
+
 ---
 
 * **load_bank_async_id**(bank_id: int, cookie: CookieWrapper) -> bool<a name="load-bank-async-id"></a>
+
+Loads a bank with the given `bank_id`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a496b9917fe035f301bcff0accd61f80f.html).
+
+Returns `true` if bank loading succeeded.
 
 ---
 
@@ -122,17 +128,23 @@ Returns `true` if bank unloading succeeded.
 
 Unloads a bank with the given `bank_id`. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a4845e3290daebae86782ef10120f3709.html).
 
-Note: You need to uncheck the `Use SoundBank names` option in the SoundBank Settings of the authoring application for this to work. Use [unload_bank](#unload-bank) as the alternative method.
-
 Returns `true` if bank unloading succeeded.
 
 ---
 
 * **unload_bank_async**(bank_name: String, cookie: CookieWrapper) -> bool<a name="unload-bank-async"></a>
 
+Unloads a bank with the given `bank_name`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a14f24a29c85709544f68d13cbfe8ab69.html).
+
+Returns `true` if bank unloading succeeded.
+
 ---
 
 * **unload_bank_async_id**(bank_id: int, cookie: CookieWrapper) -> bool<a name="unload-bank-async-id"></a>
+
+Unloads a bank with the given `bank_id`. The `cookie` Object should be a `CookieWrapper` instance variable. Set the `cookie` property of the wrapper to a `Callable` of your choice. Calls [AK::SoundEngine::UnloadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a14f24a29c85709544f68d13cbfe8ab69.html).
+
+Returns `true` if bank unloading succeeded.
 
 ---
 
@@ -445,34 +457,70 @@ Returns `true` if setting the portal succeeded.
 
 * **remove_portal**(game_object: Object) -> bool<a name="remove-portal"></a>
 
+Removes a portal created previously with `set_portal`. Calls [AK::SpatialAudio::RemovePortal](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a6185cae414e959f5d7e270c4afe0f68f.html).
+
+Returns `true` if removing the portal succeeded.
+
 ---
 
 * **set_game_object_in_room**(game_object: Object, room: Object) -> bool<a name="set-game-object-in-room"></a>
+
+Sets the room that the game object is currently located in. Pass a previously registered game object to `game_object` and the room to `room`. Calls [AK::SpatialAudio::SetGameObjectInRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a3f080206f12c04b3464838cb18c43f4e.html).
+
+Returns `true` if setting the game object in a room succeeded.
 
 ---
 
 * **remove_game_object_from_room**(game_object: Object) -> bool<a name="remove-game-object-from-room"></a>
 
+Removes the given `game_object` from any room. Calls [AK::SpatialAudio::SetGameObjectInRoom](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a3f080206f12c04b3464838cb18c43f4e.html). 
+
+Returns `true` if removing the game object from a room succeeded.
+
 ---
 
 * **set_early_reflections_aux_send**(game_object: Object, aux_bus_id: int) -> bool<a name="set-early-reflections-aux-send"></a>
+
+Set the given early reflections auxiliary bus `aux_bus_id` for the particular game object `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsAuxSend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_af9357c33f3ea4f9551b0e169ded73c15.html).
+
+Returns `true` if setting the early reflections auxiliary bus succeeded.
 
 ---
 
 * **set_early_reflections_volume**(game_object: Object, volume: float) -> bool<a name="set-early-reflections-volume"></a>
 
+Set the given early reflections send volume `volume` for the particular `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsVolume](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_a691784b217ba9ccd30e6513dedb924e6.html).
+
+Returns `true` if setting the early reflections send volume succeeded.
+
 ---
 
 * **add_output**(share_set: String, output_id: int) -> bool<a name="add-output"></a>
+
+Adds an output to with the given `share_set` name and `output_id` to the sound engine. Calls [AK::SoundEngine::AddOutput](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a15ab79f954a307902f529d8ccde8ad48.html).
+
+Returns `true` if adding the output succeeded.
 
 ---
 
 * **remove_output**(output_id: int) -> bool<a name="remove-output"></a>
 
+Removes an output with the given `output_id`. Calls [AK::SoundEngine::RemoveOutput](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a0932ed2a3669258ecc3bbe6448314020.html).
+
+Returns `true` if removing the output succeeded.
+
 ---
 
 * **suspend**(render_anyway: bool) -> bool<a name="suspend"></a>
 
+Suspends the sound engine. Set `render_anyway` to `true` if your game still runs in backround. Calls [AK::SoundEngine::Suspend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_afc66d31bf5c6425d841ca3510e2d0539.html).
+
+Returns `true` if suspending the sound engine succeeded.
+
 ---
 
 * **wakeup_from_suspend**() -> bool<a name="wakeup-from-suspend"></a>
+
+Wakes up the sound engine and starts processing audio again. Calls [AK::SoundEngine::WakeupFromSuspend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a9244da1d4d0deedcabdaaae863fcff47.html).
+
+Returns `true` if waking up the sound engine succeeded.
