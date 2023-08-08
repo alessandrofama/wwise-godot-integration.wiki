@@ -86,6 +86,7 @@
 ---
 
 * **load_bank**(bank_name: String) -> bool<a name="load-bank"></a>
+
 Loads a bank with the given `bank_name`. Calls [AK::SoundEngine::LoadBank](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a496b9917fe035f301bcff0accd61f80f.html).
 
 Returns `true` if bank loading succeeded.
