@@ -67,21 +67,31 @@
 
 * **init()** -> void<a name="init"></a>
 
+Initializes the Wwise Soundengine. This is called automatically by the Wwise Runtime autoload singleton at each game start.
+
 ---
 
 * **render_audio()** -> void<a name="render-audio"></a>
+
+Processes all commands in the sound engine's command queue. This is called automatically by the Wwise Runtime autoload singleton. Calls [AK::SoundEngine::RenderAudio](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_afe54af0f5be38be061e8a3c7d7642bb1.html).
 
 ---
 
 * **shutdown()** -> void<a name="shutdown"></a>
 
+Shuts down the Wwise Soundengine. This is called automatically by the Wwise Runtime autoload singleton.
+
 ---
 
 * **set_base_path**(base_path: String) -> bool<a name="set-base-path"></a>
 
+Configures the root path for the generated soundbanks. This feature proves beneficial when loading soundbanks from external sources beyond Godot's virtual filesystem.
+
 ---
 
 * **set_current_language**(language: String) -> void<a name="set-current-language"></a>
+
+Sets the current language. This is done automatically based on the `startup_language` setting in the Common User Wwise settings (Project Settings).
 
 ---
 
