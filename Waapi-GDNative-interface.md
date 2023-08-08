@@ -77,7 +77,7 @@ Returns a Dictionary with keys `unsubscribeResult`, `resultString`
 
 ***
 
-* Dictionary **unsubscribe_with_timeout**(int unsubscriptionId, int timeoutMs)<a name="subscribe-with-timeout"></a>
+* Dictionary **unsubscribe_with_timeout**(int unsubscriptionId, int timeoutMs)<a name="unsubscribe-with-timeout"></a>
 
 Unsubscribes the Waapi client to changes to e.g. the Wwise project in the authoring app with a timeout in milliseconds.
 Works similarly to unsubscribe but adding a timeout.
@@ -121,7 +121,7 @@ Returns a Dictionary with keys `callResult`, `resultString`
 
 * String **get_last_string**()<a name="get-last-string"></a>
 
-Gets the last string result from `subscribe`, `ùnsubscribe` or `call`. Useful for debugging.
+Gets the last string result from `subscribe`, `unsubscribe` or `call`. Useful for debugging.
 
 Returns a `result` String
 
