@@ -33,3 +33,23 @@ When building the library for iOS, you can optionally pass the `ios_min_version`
 ```
 scons platform=ios target=template_debug arch=arm64 ios_min_version=11.0 wwise_sdk=/Applications/Audiokinetic/Wwise\ 2022.1.4.8202/SDK 
 ```
+
+## Plugins
+
+The integration supports all factory plugins and the following premium plugins:
+
+| Plugin | Compilation Parameter | Supported Platforms |
+|-|-|-|
+| Reflect | reflect | All
+| Motion | motion | Windows
+| Convolution | convolution | All
+| SoundSeed Air + SoundSeed Impact | soundseed_air_impact | All
+| SoundSeed Grain | soundseed_grain | All
+| Impacter | impacter | All
+| Mastering Suite | mastering_suite | All
+
+Add the plugins separated by comma as a compilation parameter to SCons (example):
+
+```
+scons target=target_release platform=windows wwise_sdk="%WWISESDK% plugins=convolution,reflect,motion
+```
