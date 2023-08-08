@@ -8,7 +8,7 @@
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library)
   * GDExtension Interfaces
     * [Wwise](https://github.com/alessandrofama/wwise-godot-integration/wiki/Wwise-GDExtension-Interface)
-    * [Waapi]()
+    * [Waapi](https://github.com/alessandrofama/wwise-godot-integration/wiki/Waapi-GDExtension-Interface)
 * 3.5
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
   * [Tutorials](https://github.com/alessandrofama/wwise-godot-integration/wiki/Tutorials)
