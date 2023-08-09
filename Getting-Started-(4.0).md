@@ -37,7 +37,7 @@ The integration package provides a tool that generates the necessary Wwise IDs f
 <img width="598" alt="wwise-godot-waapi-picker" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/e5e6d0a8-0a76-48d2-aab2-57001c7eb9e9">
 <br><br>
 
-A file dialogue will appear, prompting you to select the existing `wwise_ids.gd` file located in `res://wwise/GeneratedSoundBanks`. Overwrite the existing file with the newly generated one. You will be able to access the id's by referencing the AK class in GDScript.
+A file dialogue will appear, prompting you to select the existing `wwise_ids.gd` file located in `res://GeneratedSoundBanks`. Overwrite the existing file with the newly generated one. You will be able to access the id's by referencing the AK class in GDScript.
 
 After generating the IDs, restart the Godot Editor. The integration setup will now be complete and ready for use.
 
