@@ -88,7 +88,7 @@ Returns a Dictionary with keys `unsubscribe_result`, `result_string`
 
 * client_call(uri: String, args: String, options: String) -> Dictionary <a name="client-call"></a>
 
-Calls the Waapi with a given `uri`, arguments and options. Example of usage:
+Calls the Waapi client with a given `uri`, arguments and options. Example of usage:
 
 ```
 var json: JSON = JSON.new()
@@ -110,7 +110,7 @@ if Waapi.is_client_connected():
    Waapi.disconnect_client()
 ```
 
-Returns a Dictionary with keys `call_result`, `result_string`
+Returns a Dictionary with keys `call_result`, `result_string`.
 
 ---
 
