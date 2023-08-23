@@ -38,8 +38,8 @@
 | float | [get_rtpc_value_id](#get-rtpc-value-id)(rtpc_id: int, game_object: Object) |
 | bool | [set_rtpc_value](#set-rtpc-value)(rtpc_name: String, rtpc_value: float, game_object: Object) |
 | bool | [set_rtpc_value_id](#set-rtpc-value-id)(rtpc_id: int, rtpc_value: float, game_object: Object) |
-| bool | [post_trigger](#post-trigger)(trigger_name: String, game_object: Object) |
-| bool | [post_trigger_id](#post-trigger-id)(trigger_id: int, game_object: Object) |
+| bool | [post_trigger](#post-trigger)(name: String, game_object: Object) |
+| bool | [post_trigger_id](#post-trigger-id)(id: int, game_object: Object) |
 | unsigned int | [post_external_source](#post-external-source)(event_name: String, game_object: Object, source_object_name: String, filename: String, id_codec: AkCodecID) |
 | unsigned int | [post_external_source_id](#post-external-source-id)(event_id: int, game_object: Object, source_object_id: int, filename: String, id_codec: AkCodecID) |
 | int | [get_source_play_position](#get-source-play-position)(playing_id: int, extrapolate: bool) |
@@ -340,17 +340,17 @@ Returns `true` if setting the RTPC succeeded.
 
 ---
 
-* **post_trigger**(trigger_name: String, game_object: Object) -> bool<a name="post-trigger"></a>
+* **post_trigger**(name: String, game_object: Object) -> bool<a name="post-trigger"></a>
 
-Posts a trigger with the given `trigger_name` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
+Posts a trigger with the given `name` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
 
 Returns `true` if posting the trigger succeeded.
 
 ---
 
-* **post_trigger_id**(trigger_id: int, game_object: Object) -> bool<a name="post-trigger-id"></a>
+* **post_trigger_id**(id: int, game_object: Object) -> bool<a name="post-trigger-id"></a>
 
-Posts a trigger with the given `trigger_id` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
+Posts a trigger with the given `id` on the `game_object`. Calls [AK::SoundEngine::PostTrigger](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a1cd4b83f1a684a70e009cc9d81bbe57a.html).
 
 Returns `true` if posting the trigger succeeded.
 
