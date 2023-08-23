@@ -56,7 +56,7 @@
 | bool | [remove_portal](#remove-portal)(game_object: Object) |
 | bool | [set_game_object_in_room](#set-game-object-in-room)(game_object: Object, room: Object) |
 | bool | [remove_game_object_from_room](#remove-game-object-from-room)(game_object: Object) |
-| bool | [set_early_reflections_aux_send](#set-early-reflections-aux-send)(game_object: Object, aux_bus_id: int) |
+| bool | [set_early_reflections_aux_send](#set-early-reflections-aux-send)(game_object: Object, aux_id: int) |
 | bool | [set_early_reflections_volume](#set-early-reflections-volume)(game_object: Object, volume: float) |
 | bool | [add_output](#add-output)(share_set: String, output_id: int) |
 | bool | [remove_output](#remove-output)(output_id: int) |
@@ -490,9 +490,9 @@ Returns `true` if removing the game object from a room succeeded.
 
 ---
 
-* **set_early_reflections_aux_send**(game_object: Object, aux_bus_id: int) -> bool<a name="set-early-reflections-aux-send"></a>
+* **set_early_reflections_aux_send**(game_object: Object, aux_id: int) -> bool<a name="set-early-reflections-aux-send"></a>
 
-Set the given early reflections auxiliary bus `aux_bus_id` for the particular game object `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsAuxSend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_af9357c33f3ea4f9551b0e169ded73c15.html).
+Set the given early reflections auxiliary bus `aux_id` for the particular game object `game_object`. Calls [AK::SpatialAudio::SetEarlyReflectionsAuxSend](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_af9357c33f3ea4f9551b0e169ded73c15.html).
 
 Returns `true` if setting the early reflections auxiliary bus succeeded.
 
