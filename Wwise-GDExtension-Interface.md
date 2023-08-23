@@ -16,7 +16,7 @@
 | bool | [unload_bank_async](#unload-bank-async)(bank_name: String, cookie: CookieWrapper) |
 | bool | [unload_bank_async_id](#unload-bank-async-id)(bank_id: int, cookie: CookieWrapper) |
 | bool | [register_listener](#register-listener)(game_object: Object) |
-| bool | [register_game_obj](#register-game-obj)(game_object: Object, game_object_name: String) |
+| bool | [register_game_obj](#register-game-obj)(game_object: Object, name: String) |
 | bool | [unregister_game_obj](#unregister-game-obj)(game_object: Object) |
 | bool | [set_listeners](#set-listeners)(emitter: Object, listener: Object) |
 | void | [set_random_seed](#set-random-seed)(seed: int) |
@@ -167,9 +167,9 @@ Returns `true` if registering succeeded.
 
 ---
 
-* **register_game_obj**(game_object: Object, game_object_name: String) -> bool<a name="register-game-obj"></a>
+* **register_game_obj**(game_object: Object, name: String) -> bool<a name="register-game-obj"></a>
 
-Registers a game object with the given `game_object` and `game_object_name`. Calls [AK::SoundEngine::RegisterGameObj](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a895ed0f83a0dea8fc284491c0ee0152c.html#a895ed0f83a0dea8fc284491c0ee0152c).
+Registers a game object with the given `game_object` and `name`. Calls [AK::SoundEngine::RegisterGameObj](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_sound_engine_a895ed0f83a0dea8fc284491c0ee0152c.html#a895ed0f83a0dea8fc284491c0ee0152c).
 
 Returns `true` if registering succeeded.
 
