@@ -212,7 +212,7 @@ Sets the 3D position of the given `game_object` with the given `transform_2d` an
 
 Use the `z_depth` parameter to position the game object on the z-axis.
 
-Returns `true` if positioning succeeded.
+Returns `true` if setting the position succeeded.
 
 ---
 
