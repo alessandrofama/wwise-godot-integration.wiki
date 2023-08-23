@@ -422,7 +422,7 @@ TODO: AcousticTexture
 
 * **remove_geometry**(game_object: Object) -> bool<a name="remove-geometry"></a>
 
-Removes a set of geometry to the SpatialAudio API. Pass the `game_object` that was used to register the geometry. Calls [AK::SpatialAudio::RemoveGeometry](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ae450803c582e5e6e2f8906cfdd384a25.html).
+Removes a set of geometry. Pass the `game_object` that was used to register the geometry. Calls [AK::SpatialAudio::RemoveGeometry](https://www.audiokinetic.com/en/library/edge/?source=SDK&id=namespace_a_k_1_1_spatial_audio_ae450803c582e5e6e2f8906cfdd384a25.html).
 
 Returns `true` if removing the geometry set succeeded.
 
