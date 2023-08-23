@@ -47,7 +47,7 @@ Disconnects the client.
 * subscribe(uri: String, options: String) -> Dictionary <a name="subscribe"></a>
 
 Subscribes the Waapi client to changes to e.g. the Wwise project in the authoring app.
-In order to get the `data` dictionary with keys `subscriptionID` and `jsonString`, the signal `wamp_event` should be connected in GDScripts, e.g. 
+In order to get the `data` dictionary with keys `subscription_id`, `subscribe_result` and `result_string`. The signal `wamp_event` should be connected in GDScripts, e.g. 
 
 ```
 Waapi.connect("wamp_event", Callable(self, "_on_wamp_event"))
