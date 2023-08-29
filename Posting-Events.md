@@ -92,6 +92,9 @@ func _ready():
 	Wwise.post_event_id_callback(AK.EVENTS.MUSIC, AkUtils.AK_MUSIC_SYNC_BEAT, self, cookie_wrapper)
 	
 func _event_callback(data):
+# Callbacks are done from the sound engine's main thread. 
+# Gather all the information you need return immediately.
+	Thread.set_thread_safety_checks_enabled(false)
 	print(data)
 ````
 
