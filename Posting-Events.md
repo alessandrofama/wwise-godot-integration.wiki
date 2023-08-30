@@ -3,7 +3,9 @@ In this tutorial, we'll explore two methods for posting Wwise events in Godot: u
 ## Adding a Listener to the scene tree
 Before posting any events, it's essential to incorporate a listener into the scene. Achieve this by integrating an `AkListener3D` or `AkListener2D` node within the scene tree:
 
+<br><br>
 <img width="800" alt="Screenshot 2023-08-30 at 16 32 57" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/59bb5ffa-74f7-4b01-b532-a73b8954a90b">
+<br><br>
 
 As an alternative, you can register a listener via GDScript:
 
@@ -29,7 +31,7 @@ To play events using the AkEvent node, follow these steps:
 1. Add an AkEvent3D or AkEvent2D node to the scene tree:
 
 <br><br>
-<img width="312" alt="wwise-godot-ak-event-scene-tree" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/167a3016-68bd-449f-b990-ca84121e310c">
+<img width="324" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/1c667b13-1a71-4145-82d4-52cc5ec932fe">
 <br><br>
 
 2. Click on the AkEvent node to access various settings in the inspector that can influence event playback:
@@ -115,7 +117,7 @@ func _ready():
 	
 func _event_callback(data):
         # Callbacks are done from the sound engine's main thread. 
-        # Gather all the information you need return immediately.
+        # Gather all the information you need and return immediately.
 	Thread.set_thread_safety_checks_enabled(false)
 	print(data)
 ````
