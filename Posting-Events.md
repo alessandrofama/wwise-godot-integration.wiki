@@ -1,5 +1,27 @@
 In this tutorial, we'll explore two methods for posting Wwise events in Godot: using the AkEvent nodes provided by the integration plugin and writing GDScript code.
 
+## Adding a Listener to the scene tree
+Before posting any events, it's essential to incorporate a listener into the scene. Achieve this by integrating an `AkListener3D` or `AkListener2D` node within the scene tree:
+
+<img width="800" alt="Screenshot 2023-08-30 at 16 32 57" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/59bb5ffa-74f7-4b01-b532-a73b8954a90b">
+
+As an alternative, you can register a listener via GDScript:
+
+```
+extends Node3D
+
+
+func _enter_tree():
+	Wwise.register_listener(self)
+	
+
+func _process(delta):
+	Wwise.set_3d_position(self, get_global_transform())
+```
+
+Should you opt for the custom nodes, the listener's position is automatically set every frame. For the manual approach, call `Wwise.set_3d_position` to set the listener's position.
+
+
 ## Posting Events with the AkEvent Nodes
 
 To play events using the AkEvent node, follow these steps:
