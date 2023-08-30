@@ -1,4 +1,49 @@
-## General Build instructions
+Welcome to the GDExtension building guide. This guide will walk you through the process of downloading and installing the SCons build tool, setting up the repository, and providing general build instructions. 
+
+# Download and install SCons build tool
+## MacOS
+- Using Homebrew
+1. Open your terminal.
+2. Install SCons using Homebrew by entering the following command:
+```
+brew install scons
+```
+
+## Windows
+1. Check for Python Installation
+- Open a command prompt by pressing Win + R, typing cmd, and hitting Enter.
+- Verify if Python is installed by running:
+```
+python --version
+```
+If Python is not installed, proceed to the next steps.
+
+2. Installing Python
+
+- Visit the Python website (python.org) to download the latest version.
+- Run the Python installer.
+- During installation, ensure you select the option to install pip as well.
+
+3. SCons Installation
+- Once Python and pip are installed, open a command prompt.
+- Install SCons using pip:
+```
+pip install SCons
+```
+
+# Repository Setup: wwise-godot-integration
+- Clone the repository and update submodules:
+```
+git clone https://github.com/alessandrofama/wwise-godot-integration.git --recurse-submodules
+```
+- Choose a specific version (tag example: 2.0.0-Wwise2022.1-Godot4.0.4)
+```
+git checkout tags/2.0.0-Wwise2022.1-Godot4.0.4
+```
+
+Proceed with General Build Instructions from this point onward.
+
+# General Build instructions
 
 To build the GDExtension library for this project, we use SCons, a flexible and cross-platform software construction tool. Follow the general build instructions below to compile the library.
 
@@ -43,7 +88,7 @@ The integration supports all factory plugins and the following premium plugins:
 | Reflect | reflect | All
 | Motion | motion | Windows
 | Convolution | convolution | All
-| SoundSeed Air + SoundSeed Impact | soundseed_air_impact | All
+| SoundSeed Air | soundseed_air | All
 | SoundSeed Grain | soundseed_grain | All
 | Impacter | impacter | All
 | Mastering Suite | mastering_suite | All
