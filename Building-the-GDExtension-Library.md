@@ -1,6 +1,7 @@
 Welcome to the GDExtension building guide. This guide will walk you through the process of downloading and installing the SCons build tool, setting up the repository, and providing general build instructions. 
 
 # Download and install SCons build tool
+
 ## MacOS
 - Using Homebrew
 1. Open your terminal.
@@ -10,6 +11,7 @@ brew install scons
 ```
 
 ## Windows
+
 1. Check for Python Installation
 - Open a command prompt by pressing Win + R, typing cmd, and hitting Enter.
 - Verify if Python is installed by running:
