@@ -88,6 +88,7 @@ Example using `post_event`:
 
 ```
 func _ready():
+        # Make sure you have registered a Listener
 	Wwise.register_game_obj(self, "Game Object Name")
 	Wwise.post_event("Music", self)
 ```
@@ -96,6 +97,7 @@ Example using `post_event_id`:
 
 ```
 func _ready():
+        # Make sure you have registered a Listener
 	Wwise.register_game_obj(self, "Game Object Name")
 	Wwise.post_event_id(AK.EVENTS.MUSIC, self)
 ```
