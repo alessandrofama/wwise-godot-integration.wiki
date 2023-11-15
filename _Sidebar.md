@@ -1,4 +1,4 @@
-* 4.0+
+* 4.1+
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
   * [Loading Soundbanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-Soundbanks)
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
