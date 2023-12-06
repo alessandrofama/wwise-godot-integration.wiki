@@ -24,5 +24,12 @@ By following these steps, you can export your Godot project with the appropriate
 Please note that in order to connect to the Wwise profiler on iOS, you must include the "Privacy - Local Network Usage Description" field in your Custom iOS Target Properties within Xcode.
 
 ## Android specific settings
+You need to install the `Android Build Template` to correctly being able to export the project on Android:
 
-Please note that in order to connect to the Wwise profiler on Android, you must activate the "Internet" permission in the Export settings.
+<br><br>
+<img width="330" alt="wwise-godot-export-with-debug" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/f36e3404-b412-44d8-b0a4-d9f202f445c4">
+<br><br>
+
+
+
+Please note that in order to connect to the Wwise profiler on Android, you must activate the "Internet" permission in the Android Export settings.
