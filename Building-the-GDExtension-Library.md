@@ -97,5 +97,5 @@ The integration supports all factory plugins and the following premium plugins:
 Add the plugins separated by comma as a compilation parameter to SCons (example):
 
 ```
-scons target=target_release platform=windows wwise_sdk="%WWISESDK%" plugins=convolution,reflect,motion
+scons target=template_release platform=windows wwise_sdk="%WWISESDK%" plugins=convolution,reflect,motion
 ```
