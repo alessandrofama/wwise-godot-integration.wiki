@@ -16,6 +16,15 @@ The AkState node has the following properties:
 
 To use the AkState node, select the desired state group, state value, and the trigger on callback.
 
+
+## Triggering a AkState node with GDScript
+If you left the `Trigger On` property of an AkState node to `None`, you can trigger setting the state by referencing the node and calling `set_state`:
+```
+func _ready():
+	$AkState.set_state()
+```
+
+
 ## Setting State with GDScript
 
 To set a State using GDScript, you can utilize the `set_state` or `set_state_id` functions provided by the `Wwise` singleton:
