@@ -12,7 +12,7 @@ It's important to note that each release corresponds to a specific version of bo
 <br><br>
 
 
-Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). If you encounter any errors, you may need to restart Godot after importing the addon for the first time. Your project folder structure should look like this one after extracting the files to an empty project:
+Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). Your project folder structure should look like this one after extracting the files to an empty project:
 
 <br><br>
 <img width="465" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/193d3b2a-ab86-46a4-9dbb-5c523198faa3">
@@ -22,7 +22,7 @@ Once downloaded, extract the package to your Godot project root directory (ensur
 - For your generated soundbanks, please utilize the preconfigured `GeneratedSoundBanks` folder. However, it's important to note that you'll still have the flexibility to define a customized path for your banks at your convenience.
 
 
-After extracting the package, open Godot and navigate to the Plugins tab in the Project Settings. Make sure the Wwise plugin is activated.
+After opening the project with Wwise integrated, you may encounter some importing errors in the output log of the ditor. This is a known Godot issue and you may need to restart Godot after importing the integration for the first time.
 
 
 
