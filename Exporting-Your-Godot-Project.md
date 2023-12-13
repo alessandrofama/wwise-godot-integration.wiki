@@ -2,7 +2,7 @@ Exporting your Godot project with the necessary configurations for the Wwise int
 
 1. Open your Godot project and go to the Export menu by clicking on Project → Export.
 2. In the export window, navigate to the Resources tab.
-3. Locate the `Filters to export non-resource files/folders` setting. Here, you need to add the `*.bnk` filter to ensure that your banks are exported. Optionally, you can also add the `*.wem` filter if you want to export the audio files as well.
+3. Locate the `Filters to export non-resource files/folders` setting. Here, you need to add the `*.bnk` filter to ensure that your banks are exported. Optionally, you can also add the `*.wem` filter if you have streamed media.
 
 <br><br>
 <img width="987" alt="wwise-godot-export-filter" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/b041e462-9370-4559-aaed-76b9db47675d">
