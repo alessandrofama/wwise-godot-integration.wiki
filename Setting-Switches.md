@@ -17,6 +17,13 @@ The AkSwitch node has the following properties:
 
 To use the AkSwitch node, select the event from the scene tree and fill out the other properties accordingly.
 
+## Triggering a AkSwitch node with GDScript
+If you left the `Trigger On` property of an AkSwitch node to `None`, you can trigger setting the switch by referencing the node and calling `set_switch`:
+```
+func _ready():
+	$AkSwitch.set_switch()
+```
+
 ## Setting Switches with GDScript
 
 To set a switch using GDScript, you can utilize the `set_switch` or `set_switch_id` functions provided by the `Wwise` singleton:
