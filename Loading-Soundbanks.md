@@ -1,6 +1,6 @@
 ## Setting up the Base path location
 
-Before attempting to load any banks, make sure to set the correct Base path location in the Wwise settings located in the Project Settings (the Advanced Settings toggle needs to be activated for the Wwise settings to show up):
+Before attempting to load any banks, make sure to set the correct Base path location in the Wwise settings located in the Project Settings (the Advanced Settings toggle at the top right section of the window needs to be activated for the Wwise settings to show up):
 
 <br><br>
 <img width="898" alt="wwise-godot-base-path-settings" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/2ed3840f-f0ca-40ba-9e2a-cdc79d38ff6d">
