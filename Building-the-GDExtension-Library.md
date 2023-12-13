@@ -52,27 +52,26 @@ To build the GDExtension library for this project, we use SCons, a flexible and 
 1. Open a command prompt/terminal and navigate to the `addons/Wwise/native` directory of the project.
 2. Execute the following command to build the library:
 
+Debug library:
 ```
-scons platform=macos target=template_debug wwise_sdk=/Applications/Audiokinetic/Wwise\ 2022.1.4.8202/SDK
+scons platform=windows target=template_debug wwise_sdk=$env:WWISESDK use_static_cpp=yes dev_build=yes
+```
+Release library:
+```
+scons platform=windows target=template_debug wwise_sdk=$env:WWISESDK use_static_cpp=yes dev_build=yes
 ```
 
 The command requires the following compilation parameters:
 
-* `platform`: Specify the target platform, such as `windows`, `macos`, `linux`, `android`, or `ios`.
+* `platform`: Specify the target platform, such as `windows`, `macos`, `linux` or `ios`.
 * `target`: Choose between `template_debug` or `template_release`.
 * `wwise_sdk`: Provide the path to the directory that contains the SDK folder installed from the Wwise Launcher.
+* `use_static_cpp`: required on Windows.
 
 Optional parameters include:
 * `asserts`: Set it to `true` or `false` to enable or disable `AKASSERT` checks in the code. Only works in combination with the `template_debug` parameter.
 * `dev_build`: Build a library with debug symbols and no optimizations. The `template_debug` libraries in the GitHub releases use `dev_build` by default.
 
-## Android Build Instructions
-
-For Android builds, you need to specify the `ANDROID_NDK_ROOT` and `arch` parameters. Use the following command:
-
-```
-scons platform=android target=template_debug ANDROID_NDK_ROOT=$ANDROID_NDK_LATEST_HOME arch=arm64 wwise_sdk=/Applications/Audiokinetic/Wwise\ 2022.1.4.8202/SDK 
-```
 
 ## iOS Build Instructions
 When building the library for iOS, you can optionally pass the `ios_min_version` parameter to SCons, specifying a minimum iOS version for the library. Use the following command:
