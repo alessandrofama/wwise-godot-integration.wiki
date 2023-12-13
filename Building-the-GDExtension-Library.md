@@ -49,7 +49,7 @@ Proceed with General Build Instructions from this point onward.
 
 To build the GDExtension library for this project, we use SCons, a flexible and cross-platform software construction tool. Follow the general build instructions below to compile the library.
 
-1. Open a command prompt/terminal and navigate to the `addons/Wwise/native` directory of the project.
+1. Open a powershell/terminal and navigate to the `addons/Wwise/native` directory of the project.
 2. Execute the following command to build the library:
 
 Debug library:
@@ -58,7 +58,7 @@ scons platform=windows target=template_debug wwise_sdk=$env:WWISESDK use_static_
 ```
 Release library:
 ```
-scons platform=windows target=template_debug wwise_sdk=$env:WWISESDK use_static_cpp=yes dev_build=yes
+scons platform=windows target=template_release wwise_sdk=$env:WWISESDK use_static_cpp=yes
 ```
 
 The command requires the following compilation parameters:
