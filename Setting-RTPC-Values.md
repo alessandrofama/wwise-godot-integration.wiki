@@ -28,3 +28,10 @@ func _ready():
 func _process(delta):
 	Wwise.set_rtpc_value("Volume", randf_range(0, 100), self)
 ```
+
+## Setting global RTPC values
+If you need to set a global RTPC value simply pass `null` as the third `game_object` parameter to `Wwise.set_rtpc_value`:
+```
+func _process(delta):
+	Wwise.set_rtpc_value("Volume", randf_range(0, 100), null)
+```
