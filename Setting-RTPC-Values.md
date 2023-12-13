@@ -1,5 +1,3 @@
-In this tutorial, you will learn how to set RTPC values in GDScript.
-
 ## Setting RTPC values for AkEvent nodes
 Consider this simple scene tree:
 <br><br>
