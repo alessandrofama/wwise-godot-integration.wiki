@@ -28,9 +28,15 @@ If Python is not installed, proceed to the next steps.
 
 3. SCons Installation
 - Once Python and pip are installed, open a command prompt.
-- Install SCons using pip:
+- Install SCons 4.7.0 using pip:
 ```
-pip install SCons
+pip install SCons==4.7.0
+```
+
+4. NumPy Installation
+- Install NumPy 2.0.1
+```
+pip install numpy==2.0.1
 ```
 
 # Repository Setup: wwise-godot-integration
@@ -71,6 +77,9 @@ The command requires the following compilation parameters:
 Optional parameters include:
 * `asserts`: Set it to `true` or `false` to enable or disable `AKASSERT` checks in the code. Only works in combination with the `template_debug` parameter.
 * `dev_build`: Build a library with debug symbols and no optimizations. The `template_debug` libraries in the GitHub releases use `dev_build` by default.
+
+Other notes:
+- If you installed SDK for Visual Studio other than VS2019, you'll need to edit the `addons/Wwise/native/SConstruct` file and change any instance of `x64_vc160` to (e.g. for VS2022) `x64_vc170`
 
 
 ## iOS Build Instructions
