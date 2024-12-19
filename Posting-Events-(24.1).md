@@ -44,7 +44,7 @@ Callbacks in AkEvent nodes are exposed as Signals. To connect a Signal to a rece
 2. Connect the signal to a receiving node that has a script attached:
 
 <br><br>
-<img width="704" alt="wwise-godot-ak-event-signal-connection" src="https://github.com/user-attachments/assets/3732ec21-6d86-42e7-aadb-4c6883fc48dd">
+<img width="504" alt="wwise-godot-ak-event-signal-connection" src="https://github.com/user-attachments/assets/3732ec21-6d86-42e7-aadb-4c6883fc48dd">
 <br><br>
 
 3. Godot will automatically create a function in the receiving node's script:
