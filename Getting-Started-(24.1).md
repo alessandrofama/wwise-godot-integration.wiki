@@ -1,0 +1,62 @@
+## Setting up the integration<a name="getting-started-24-1"></a>
+
+In this tutorial, I will guide you through the process of setting up Wwise integration in Godot. By following these three easy steps, you'll be able to get started with Wwise quickly and efficiently.
+
+### Step 1: Installing the Integration Package
+To begin, download the integration add-on from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of the repository. 
+
+It's important to note that each release corresponds to a specific version of both the Wwise SDK and the Godot Engine. You can identify the compatibility of a release by checking its filename. For example, the release "Godot 4.0.3 stable" and "Wwise 2022.1" indicates compatibility with those versions:
+
+TODO: New Image
+
+Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). Your project folder structure should look like this one after extracting the files to an empty project:
+
+TODO: New Image
+<br><br>
+<img width="465" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/alessandrofama/wwise-godot-integration/assets/26153311/193d3b2a-ab86-46a4-9dbb-5c523198faa3">
+<br><br>
+
+- Located in the `addons/Wwise` directory are all the pertinent files related to the addon, including the platform-specific native libraries.
+
+After opening the project with Wwise integrated, you may encounter some importing errors in the output log of the ditor. This is a known Godot issue and you may prompted to restart Godot after importing the integration for the first time.
+
+
+### Step 2: Configuring Project and SoundBank Settings in Wwise
+
+Launch the Wwise Authoring Application and access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot:
+
+![image](https://github.com/user-attachments/assets/7f05c94b-028d-41a3-976f-1e1335d134e5)
+
+**Important**: You'll need to generate the SoundBanks to a directory that resides inside the GodotProject. To do this, edit the `Root Output Path` and the individual `SoundBank Path` settings directly below:
+
+![image](https://github.com/user-attachments/assets/9a46a3cb-fbd9-4f08-b786-31218aaef688)
+
+
+
+<br><br>
+![wwise-soundbanks-output-paths](https://i.imgur.com/7ucftGp.png)
+<br><br>
+
+<br><br>
+![](https://i.imgur.com/vKZsbNM.png)
+<br><br>
+
+### Step 3: Updating the Root Output Path setting in Godot
+
+The Godot integration now needs to know where your SoundBanks are located. Go to the Godot Project Settings and scroll down until you'll find the Wwise `Common User Settings`. Locate the `Root Output Path` setting at the top and change it to select the directory where your SoundBanks were generated.
+
+![image](https://github.com/user-attachments/assets/5fbe1dda-b9f0-4302-8d0a-0b66383f4533)
+
+If you've done this correct, the integration will detect the generated SoundBanks and you'll find a log entry in the Godot Output Console:
+
+![image](https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c)
+
+The integration setup will is now complete and by following these three steps, you have successfully set up the Wwise Integration in Godot.
+
+### Optional: Generating Wwise IDs in Godot
+
+The integration provides a tool that generates Wwise IDs that can be used in scripts. To use this tool, locate the Wwise Browser in the bottom dock of Godot and click on the "Generate Wwise IDs" button:
+
+![image](https://github.com/user-attachments/assets/74f63f8d-5974-461a-ad90-a95496cc5cbf)
+
+A `wwise_ids.gd` file will be generated in `res://Wwise/resources`.
