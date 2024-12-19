@@ -31,16 +31,6 @@ Launch the Wwise Authoring Application and access the SoundBanks settings inside
 
 ![image](https://github.com/user-attachments/assets/9a46a3cb-fbd9-4f08-b786-31218aaef688)
 
-
-
-<br><br>
-![wwise-soundbanks-output-paths](https://i.imgur.com/7ucftGp.png)
-<br><br>
-
-<br><br>
-![](https://i.imgur.com/vKZsbNM.png)
-<br><br>
-
 ### Step 3: Updating the Root Output Path setting in Godot
 
 The Godot integration now needs to know where your SoundBanks are located. Go to the Godot Project Settings and scroll down until you'll find the Wwise `Common User Settings`. Locate the `Root Output Path` setting at the top and change it to select the directory where your SoundBanks were generated.
