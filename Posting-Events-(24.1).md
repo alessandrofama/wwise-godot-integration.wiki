@@ -140,3 +140,23 @@ WwiseGodot: Post Event failed. This Event is in a User Defined Soundbank. Make s
 ```
 
 By examining this error message, you can gain insight into the specific issue that occurred.
+
+Todo: post midi
+
+```
+extends Node
+
+@export var event:WwiseEvent
+
+func _ready() -> void:
+	var array:Array[AkMidiPost]
+	
+	var m1:AkMidiPost = AkMidiPost.new()
+	m1.by_type = AkMidiPost.MIDI_EVENT_TYPE_NOTE_ON
+	m1.by_note = 42
+	m1.u_offset = 0
+	array.push_back(m1)
+	
+	event.post_midi(self, array)
+
+````
