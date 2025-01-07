@@ -18,8 +18,7 @@ TODO: New Image
 
 - Located in the `addons/Wwise` directory are all the pertinent files related to the addon, including the platform-specific native libraries.
 
-After opening the project with Wwise integrated, you may encounter some importing errors in the output log of the ditor. This is a known Godot issue and you may prompted to restart Godot after importing the integration for the first time.
-
+After opening the project with Wwise integrated, you may encounter importing errors in the output log of the editor. This is a known Godot issue and you may prompted to restart Godot after importing the integration for the first time.
 
 ### Step 2: Configuring Project and SoundBank Settings in Wwise
 
