@@ -5,7 +5,7 @@ Switches are a type of Game Sync that enable the implementation of variations fo
 The integration provides a custom node called `AkSwitch`, which allows you to set Switches easily:
 
 <br>
-<img width="800" alt="wwise-godot-ak-switch-inspector" src="https://github.com/user-attachments/assets/538526d0-aeac-4b7f-8beb-93a0a998c9c3">
+<img width="600" alt="wwise-godot-ak-switch-inspector" src="https://github.com/user-attachments/assets/538526d0-aeac-4b7f-8beb-93a0a998c9c3">
 <br><br>
 
 
