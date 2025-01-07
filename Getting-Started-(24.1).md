@@ -5,7 +5,7 @@ In this tutorial, I will guide you through the process of setting up Wwise integ
 ### Step 1: Installing the Integration Package
 To begin, download the integration add-on from the [Releases page](https://github.com/alessandrofama/wwise-godot-integration/releases) of the repository. 
 
-It's important to note that each release corresponds to a specific version of both the Wwise SDK and the Godot Engine. You can identify the compatibility of a release by checking its filename. For example, the release "Godot 4.0.3 stable" and "Wwise 2022.1" indicates compatibility with those versions:
+It's important to note that each release corresponds to a specific version of both the Wwise SDK and the Godot Engine. You can identify the compatibility of a release by checking its filename. For example, the release "Godot 4.3.0 stable" and "Wwise 2024.1" indicates compatibility with those versions:
 
 TODO: New Image
 
