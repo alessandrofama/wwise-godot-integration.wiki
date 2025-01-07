@@ -4,7 +4,7 @@ We'll explore two methods for posting Wwise Events in Godot: using the `AkEvent`
 Before posting any events, it's essential to incorporate a listener into the scene. Achieve this by integrating an `AkListener3D` or `AkListener2D` node within the Scene Tree:
 
 <br>
-<img width="800" alt="Screenshot 2023-08-30 at 16 32 57" src="https://i.imgur.com/7BpRCju.png">
+<img width="600" alt="Screenshot 2023-08-30 at 16 32 57" src="https://i.imgur.com/7BpRCju.png">
 <br><br>
 
 ## Posting Events with the AkEvent Nodes
@@ -44,7 +44,7 @@ Callbacks in AkEvent nodes are exposed as Signals. To connect a Signal to a rece
 2. Connect the signal to a receiving node that has a script attached:
 
 <br><br>
-<img width="504" alt="wwise-godot-ak-event-signal-connection" src="https://github.com/user-attachments/assets/3732ec21-6d86-42e7-aadb-4c6883fc48dd">
+<img width="404" alt="wwise-godot-ak-event-signal-connection" src="https://github.com/user-attachments/assets/3732ec21-6d86-42e7-aadb-4c6883fc48dd">
 <br><br>
 
 3. Godot will automatically create a function in the receiving node's script:
