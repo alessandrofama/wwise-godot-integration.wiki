@@ -3,9 +3,7 @@ We'll explore two methods for posting Wwise Events in Godot: using the `AkEvent`
 ## Adding a Listener to the Scene Tree
 Before posting any events, it's essential to incorporate a listener into the scene. Achieve this by integrating an `AkListener3D` or `AkListener2D` node within the Scene Tree:
 
-<br>
 <img width="600" alt="Screenshot 2023-08-30 at 16 32 57" src="https://i.imgur.com/7BpRCju.png">
-<br><br>
 
 ## Posting Events with the AkEvent Nodes
 
@@ -13,15 +11,13 @@ To play events using the AkEvent node, follow these steps:
 
 1. Add an AkEvent3D or AkEvent2D node to the scene tree:
 
-<br>
 <img width="524" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/3b55f1a4-1624-4c55-9b76-661aec3f99f9">
-<br><br>
 
 2. Click on the AkEvent node to access various settings in the inspector that can influence event playback:
 
 <br>
 <img width="486" alt="wwise-godot-ak-event-inspector" src="https://github.com/user-attachments/assets/dbc27e0a-8a99-4371-ae00-ce44ac23b426">
-<br><br>
+
 
 * Event: Select the desired Event from a list of available Events.
 * Trigger On and Stop On: Choose when the Event should be posted and stopped (e.g., Enter Tree, Ready, Exit Tree).
