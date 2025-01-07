@@ -81,9 +81,9 @@ extends Node3D
 func _enter_tree() -> void:
 	event.post(self)
 ```
-`post` expects a `game_object` argument. GameObjects are automatically registered when you post an Event. Choosing what to define as a GameObject is your own choice, but remember that the Event will update its position based on the assigned `game_objects's position.
+`post` expects a `game_object` argument. GameObjects are automatically registered when you post an Event. Choosing what to define as a GameObject is your own choice, but remember that the Event will update its position based on the assigned `game_objects`'s position.
 
-You can stop the Event by posting an additional Event that has a `Stop` action assigned, or for convinience, call `stop` on the exported `WwiseEvent`:
+You can stop the Event by posting an additional Event that has a `Stop` action assigned, or for convenience, call `stop` on the exported `WwiseEvent`:
 
 ```
 extends Node3D
@@ -129,20 +129,10 @@ func _ready():
 	Wwise.post_event_id(AK.EVENTS.MUSIC, self)
 ```
 
-It is important to remember here that this will only work for Events residing in User-Defined SoundBanks. Use the `WwiseEvent` type for auto-defined SoundBanks.
+It is important to remember here that this will only work for Events assigned User-Defined SoundBanks. Use the `WwiseEvent` type when using auto-defined SoundBanks.
 
-## Handling Errors 
-If an error occurs while posting an event, Godot will print an error message in the `Errors` dock, providing information about the nature of the error. Here is an example of such an error message:
-
-```
-WwiseGodot: Post Event failed. This Event is in a User Defined Soundbank. Make sure to add an AkBank Node to the Scene Tree and load the corresponding SoundBank before posting the Event.
-
-```
-
-By examining this error message, you can gain insight into the specific issue that occurred.
-
-Todo: post midi
-
+### Posting MIDI using the `WwiseEvent` type:
+Is it possible to post MIDI Events on an Event by calling the `post_midi` function on an exported `WwiseEvent` type:
 ```
 extends Node
 
@@ -160,3 +150,15 @@ func _ready() -> void:
 	event.post_midi(self, array)
 
 ````
+
+Call `stop_midi` on the `WwiseEvent` to stop MIDI Events associated with a GameObject.
+
+## Handling Errors 
+If an error occurs while posting an event, Godot will print an error message in the `Errors` dock, providing information about the nature of the error. Here is an example of such an error message:
+
+```
+WwiseGodot: Post Event failed. This Event is in a User Defined Soundbank. Make sure to add an AkBank Node to the Scene Tree and load the corresponding SoundBank before posting the Event.
+
+```
+
+By examining this error message, you can gain insight into the specific issue that occurred.
