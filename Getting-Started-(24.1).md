@@ -10,7 +10,7 @@ It's important to note that each release corresponds to a specific version of bo
 Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). Your project folder structure should look like this one after extracting the files to an empty project:
 
 <br>
-<img width="465" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/user-attachments/assets/25bea237-c8b8-4581-95ed-51428935b976">
+<img width="800" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/user-attachments/assets/25bea237-c8b8-4581-95ed-51428935b976">
 <br><br>
 
 - Located in the `addons/Wwise` directory are all the pertinent files related to the addon, including the platform-specific native libraries.
