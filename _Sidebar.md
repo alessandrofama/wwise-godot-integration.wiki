@@ -7,6 +7,7 @@
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States-(24.1))
   * [Exporting a Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-a-Godot-Project-(24.1))
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library-(24.1))
+  * [Plugins Support](https://github.com/alessandrofama/wwise-godot-integration/wiki/Plugins-support-(24.1))
   * [Linux-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/Linux%E2%80%90specific-information-(24.1))
 * 4.1+
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
