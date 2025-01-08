@@ -22,14 +22,15 @@ After opening the project with Wwise integrated, you may encounter importing err
 Launch the Wwise Authoring Application and the project you want to integrate into Godot.
 Access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot:
 
+<br>
 <img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/141ff702-786d-4a96-9b51-e9021729981c">
 <br><br>
 
 **Important**: You'll need to generate the SoundBanks to a directory that resides inside your Godot Project. To do this, edit the `Root Output Path` and the individual `SoundBank Path` settings directly below:
-<br><br>
+<br>
 
 <img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/9a46a3cb-fbd9-4f08-b786-31218aaef688">
-<br>
+<br><br>
 
 Generate the SoundBanks after having applied the settings described above.
 
@@ -38,18 +39,26 @@ You can open the Godot Editor and project with Wwise integrated now.
 
 The Wwise integration needs to know where your SoundBanks are located. Go to the Godot Project Settings and scroll down until you'll find the Wwise `Common User Settings`. Locate the `Root Output Path` setting at the top and change it to select the directory where your SoundBanks were generated.
 
+<br>
 <img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/5fbe1dda-b9f0-4302-8d0a-0b66383f4533">
+<br><br>
 
 If you've done this correct, the integration will detect the generated SoundBanks and you'll find a log entry in the Godot Output Console:
 
-![image](https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c)
 
-The integration setup will is now complete and by following these three steps, you have successfully set up the Wwise Integration in Godot.
+![image](https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c)
+<br><br>
+
+### The integration setup is now complete, and by following these three steps, you have successfully set up the Wwise Integration in Godot.
+
+Try to post your first Event by following this tutorial: https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1)
 
 ### Optional: Generating Wwise IDs in Godot
 
 The integration provides a tool that generates Wwise IDs that can be used in scripts. To use this tool, locate the Wwise Browser in the bottom dock of Godot and click on the "Generate Wwise IDs" button:
 
+<br>
 ![image](https://github.com/user-attachments/assets/74f63f8d-5974-461a-ad90-a95496cc5cbf)
+<br><br>
 
 A `wwise_ids.gd` file will be generated in `res://Wwise/resources`.
