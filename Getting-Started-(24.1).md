@@ -10,16 +10,17 @@ It's important to note that each release corresponds to a specific version of bo
 Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). Your project folder structure should look like this one after extracting the files to an empty project:
 
 <br>
-<img width="800" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/user-attachments/assets/25bea237-c8b8-4581-95ed-51428935b976">
+<img width="400" alt="Screenshot 2023-08-30 at 16 59 52" src="https://github.com/user-attachments/assets/b830398a-e49b-48e2-b387-ec75ee8cce70">
 <br><br>
 
-- Located in the `addons/Wwise` directory are all the pertinent files related to the addon, including the platform-specific native libraries.
+- Located in the `addons/Wwise` directory are all the pertinent files related to the integration, including the platform-specific native libraries.
 
 After opening the project with Wwise integrated, you may encounter importing errors in the output log of the editor. This is a known Godot issue and you may prompted to restart Godot after importing the integration for the first time.
 
 ### Step 2: Configuring Project and SoundBank Settings in Wwise
 
-Launch the Wwise Authoring Application and access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot:
+Launch the Wwise Authoring Application and the project you want to integrate into Godot.
+Access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot:
 
 <img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/141ff702-786d-4a96-9b51-e9021729981c">
 <br><br>
