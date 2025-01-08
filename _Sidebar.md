@@ -1,3 +1,13 @@
+* 2024.1 / 4.3
+  * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(24.1))
+  * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks-(24.1))
+  * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1))
+  * [Setting RTPC Values](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-RTPC-Values-(24.1))
+  * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches-(24.1))
+  * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States-(24.1))
+  * [Exporting a Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-a-Godot-Project-(24.1))
+  * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library-(24.1))
+  * [Linux-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/Linux%E2%80%90specific-information-(24.1))
 * 4.1+
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
   * [Loading Soundbanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-Soundbanks)
