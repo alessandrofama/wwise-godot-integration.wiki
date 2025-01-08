@@ -11,13 +11,14 @@ To play events using the AkEvent node, follow these steps:
 
 1. Add an AkEvent3D or AkEvent2D node to the scene tree:
 
-<img width="524" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/3b55f1a4-1624-4c55-9b76-661aec3f99f9">
-
+<br>
+<img width="424" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/3b55f1a4-1624-4c55-9b76-661aec3f99f9">
+<br><br>
 2. Click on the AkEvent node to access various settings in the inspector that can influence event playback:
 
+<br><br>
+<img width="386" alt="wwise-godot-ak-event-inspector" src="https://github.com/user-attachments/assets/dbc27e0a-8a99-4371-ae00-ce44ac23b426">
 <br>
-<img width="486" alt="wwise-godot-ak-event-inspector" src="https://github.com/user-attachments/assets/dbc27e0a-8a99-4371-ae00-ce44ac23b426">
-
 
 * Event: Select the desired Event from a list of available Events.
 * Trigger On and Stop On: Choose when the Event should be posted and stopped (e.g., Enter Tree, Ready, Exit Tree).
@@ -45,7 +46,6 @@ Callbacks in AkEvent nodes are exposed as Signals. To connect a Signal to a rece
 
 3. Godot will automatically create a function in the receiving node's script:
 
-<br>
 <img width="633" alt="wwise-godot-ak-event-generated-callback-function" src="https://github.com/user-attachments/assets/d057299b-3226-4e75-b208-6a9c3032b747">
 <br><br>
 
