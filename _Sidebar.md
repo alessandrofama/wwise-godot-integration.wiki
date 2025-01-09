@@ -1,7 +1,7 @@
 * 2024.1 / 4.3
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(24.1))
-  * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks-(24.1))
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1))
+  * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks-(24.1))
   * [Setting RTPC Values](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-RTPC-Values-(24.1))
   * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches-(24.1))
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States-(24.1))
