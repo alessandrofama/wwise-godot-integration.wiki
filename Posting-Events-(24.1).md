@@ -32,7 +32,7 @@ Select the desired Event, Trigger Onn Stop On callbacks, and try posting an Even
 
 Callbacks in AkEvent nodes are exposed as Signals. To connect a Signal to a receiving node, follow these steps:
 
-1. Identify the desired Signal/callback in the AkEvent Node and double click on it to open the signal conenction window:
+1. Identify the desired Signal/callback in the AkEvent Node and double click on it to open the signal connection window:
 
 <br>
 <img width="376" alt="wwise-godot-ak-event-callbacks" src="https://github.com/user-attachments/assets/146551d2-1258-42b3-932d-7f104b5becf3">
