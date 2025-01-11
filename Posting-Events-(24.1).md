@@ -125,7 +125,7 @@ func _ready():
 	Wwise.post_event_id(AK.EVENTS.MUSIC, self)
 ```
 
-It is important to remember here that this will only work for Events assigned User-Defined SoundBanks. Use the `WwiseEvent` type when using auto-defined SoundBanks.
+It is important to remember here that this will only work for Events assigned to User-Defined SoundBanks. Use the `WwiseEvent` type when using Auto-Defined SoundBanks.
 
 ### Posting MIDI using the `WwiseEvent` type:
 Is it possible to post MIDI Events on an Event by calling the `post_midi` function on an exported `WwiseEvent` type:
