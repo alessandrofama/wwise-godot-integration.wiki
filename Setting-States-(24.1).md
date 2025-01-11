@@ -62,4 +62,4 @@ func _enter_tree():
 	Wwise.set_state_id(AK.STATES.MUSICSTATE.GROUP, AK.STATES.MUSICSTATE.STATE.CALM)
 ```
 
-The `set_state` functions take the `State Group` and `State Value` as names or IDsIf you have generated the Wwise IDs, you can access them by referencing the AK class.
+The `set_state` functions take the `State Group` and `State Value` as names or IDs. If you have generated the Wwise IDs, you can access them by referencing the AK class.
