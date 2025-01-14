@@ -140,6 +140,7 @@ func _ready() -> void:
 	var m1:AkMidiPost = AkMidiPost.new()
 	m1.by_type = AkMidiPost.MIDI_EVENT_TYPE_NOTE_ON
 	m1.by_note = 42
+	m1.by_velocity = 127
 	m1.u_offset = 0
 	array.push_back(m1)
 	
