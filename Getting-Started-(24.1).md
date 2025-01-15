@@ -58,7 +58,7 @@ Try to post your first Event by following this tutorial: https://github.com/ales
 The integration provides a tool that generates Wwise IDs that can be used in scripts. To use this tool, locate the Wwise Browser in the bottom dock of Godot and click on the "Generate Wwise IDs" button:
 
 
-![image](https://github.com/user-attachments/assets/74f63f8d-5974-461a-ad90-a95496cc5cbf)
+<img width="500" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/74f63f8d-5974-461a-ad90-a95496cc5cbf">
 <br><br>
 
 A `wwise_ids.gd` file will be generated in `res://Wwise/resources`.
