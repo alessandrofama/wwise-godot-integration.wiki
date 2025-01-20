@@ -47,8 +47,8 @@ The Wwise integration needs to know where your SoundBanks are located. Go to the
 
 If you've done this correct, the integration will detect the generated SoundBanks and you'll find a log entry in the Godot Output Console:
 
-
-![image](https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c)
+<br>
+<img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c">
 <br><br>
 
 ### The integration setup is now complete, and by following these three steps, you have successfully set up the Wwise Integration in Godot.
