@@ -1,4 +1,4 @@
-* 2024.1 / 4.3 (Not released yet)
+* 2024.1 / 4.3
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(24.1))
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1))
   * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks-(24.1))
