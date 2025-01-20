@@ -1,4 +1,4 @@
-Due to the security policies in macOS, the operating system will block the plugin from executing.  
+Due to the security policies in macOS, the operating system will block the integration from executing.  
 To bypass this restriction, please run the following command:  
 
 ```
