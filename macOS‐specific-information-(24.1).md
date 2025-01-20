@@ -5,4 +5,4 @@ To bypass this restriction, please run the following command:
 xattr -dr com.apple.quarantine path/to/addon
 ```  
 
-This command removes the quarantine attribute from the specified plugin file, allowing it to execute.  
+This command removes the quarantine attribute from the files in the specified directory, allowing it to execute.  
