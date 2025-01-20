@@ -8,6 +8,7 @@
   * [Exporting a Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-a-Godot-Project-(24.1))
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library-(24.1))
   * [Plugin Support](https://github.com/alessandrofama/wwise-godot-integration/wiki/Plugin-support-(24.1))
+  * [macOS-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/macOS%E2%80%90specific-information-(24.1))
   * [Linux-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/Linux%E2%80%90specific-information-(24.1))
   * [Version Control](https://github.com/alessandrofama/wwise-godot-integration/wiki/Version-Control-(24.1))
   * [Important Migration Notes](https://github.com/alessandrofama/wwise-godot-integration/wiki/Important-Migration-Notes-(24.1))
