@@ -23,7 +23,7 @@ Launch the Wwise Authoring Application and the project you want to integrate int
 Access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot:
 
 <br>
-<img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/141ff702-786d-4a96-9b51-e9021729981c">
+<img width="800" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/141ff702-786d-4a96-9b51-e9021729981c">
 <br><br>
 
 **Important**: You'll need to generate the SoundBanks to a directory that resides inside your Godot Project. To do this, edit the `Root Output Path` and the individual `SoundBank Path` settings directly below:
@@ -48,7 +48,7 @@ The Wwise integration needs to know where your SoundBanks are located. Go to the
 If you've done this correct, the integration will detect the generated SoundBanks and you'll find a log entry in the Godot Output Console:
 
 <br>
-<img width="700" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c">
+<img width="500" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/5dc587da-54c5-4ca7-9f9d-d4a80321067c">
 <br><br>
 
 ### The integration setup is now complete, and by following these three steps, you have successfully set up the Wwise Integration in Godot.
