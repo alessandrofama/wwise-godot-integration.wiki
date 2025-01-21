@@ -27,7 +27,7 @@ func _ready():
 
 To set a State using GDScript, you can use the `WwiseState` type in a script, or call directly the exposed `set_state` function in the `Wwise` singleton.
 
-### Using the WwiseSwitch Type
+### Using the WwiseState Type
 When you export a `WwiseState` type variable in a script, a button will appear in the inspector, allowing you to select your desired State from the Wwise Picker:
 
 <br>
