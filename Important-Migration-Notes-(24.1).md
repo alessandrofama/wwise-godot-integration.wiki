@@ -4,7 +4,7 @@
 - If you were extensively using custom nodes, you will need to reassign the selected Wwise objects to the respective properties in the custom nodes.  
 - Most of the `Wwise` singleton functions now accept a `Node*` instead of an `Object*` for registered game objects.
 - The `post_event` functions in the `Wwise` singleton will register passed nodes as Game Objects automatically.
-- The Init Bank is now loaded by default.  
+- The Init Bank is now loaded by default at startup.
 - The `CookieWrapper` object passed to the `_callback` versions of Wwise functions has been removed. You can now pass a `Callable` directly to these functions.  
 - You no longer need to add the `.bnk` and `.wem` file extensions to the `Filters to export non-resource files/folders` setting in the Godot Export window. The integration now handles this automatically.
 - Generating Wwise IDs is now completely optional.
