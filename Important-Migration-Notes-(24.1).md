@@ -1,4 +1,5 @@
-- If you encounter a `Unable to load addon plugin at res://addons/Wwise/plugin.cfg` error popup, please open the `project.godot` file and delete that plugin from there. Unfortunately, Godot doesn't seem to automatically remove plugins that were removed from the file system.
+- Delete the previous installed Wwise addon in `res://addons/Wwise` before upgrading and follow the new [Getting Started Guide](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(24.1)) in Wiki.
+- If you encounter a `Unable to load addon plugin at res://addons/Wwise/plugin.cfg` error popup after upgrading, please open the `project.godot` file and delete that plugin from there. Unfortunately, Godot doesn't seem to automatically remove plugins that were removed from the file system.
 - Project settings that were removed or renamed in the new version of the Wwise integration will still persist in the `project.godot` file. To avoid displaying these, you can manually open the `project.godot` file and remove them.
 - If you were extensively using custom nodes, you will need to reassign the selected Wwise objects to the respective properties in the custom nodes.  
 - Most of the `Wwise` singleton functions now accept a `Node*` instead of an `Object*` for registered game objects.  
