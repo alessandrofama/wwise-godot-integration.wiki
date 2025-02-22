@@ -47,7 +47,7 @@ func _ready() -> void:
 
 ### Setting a State using the `set_state` function in the `Wwise` singleton
 
-Alternatively you can use the `set_switch` or `set_switch_id` functions provided by the `Wwise` singleton:
+Alternatively you can use the `set_state` or `set_state_id` functions provided by the `Wwise` singleton:
 
 Using State names:
 ```
