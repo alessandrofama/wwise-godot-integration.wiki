@@ -24,7 +24,7 @@ After opening the project with Wwise integrated, you may encounter importing err
 ### Step 2: Configuring Project and SoundBank Settings in Wwise
 
 Launch the Wwise Authoring Application and the project you want to integrate into Godot.
-Access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot (the only setting that doesn't need to match is `Enabled Auto-Defined SoundBanks`):
+Access the SoundBanks settings inside the Wwise Project Settings (Project->Project Settings). Here, make sure that your settings match the settings in this screenshot. The only setting that doesn’t need to match is "Enable Auto-Defined SoundBanks", if you prefer not to use that workflow. Auto-defined SoundBanks are fully supported.
 
 <br>
 <img width="800" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/141ff702-786d-4a96-9b51-e9021729981c">
