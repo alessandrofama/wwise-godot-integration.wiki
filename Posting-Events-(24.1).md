@@ -26,7 +26,7 @@ To play events using the AkEvent node, follow these steps:
 * Interpolation Mode: Define the curve used for the fade-out.
 * Is Environment Aware: Activate this option if the event should be assigned to the specified aux bus when the corresponding AkEnvironment node is active.
 
-Select the desired Event, Trigger Onn Stop On callbacks, and try posting an Event by playing the scene in the editor. Don't forget to add an AkListener node to the tree.
+Select the desired Event, `Trigger On` and `Stop On` callbacks, and try posting an Event by playing the scene in the editor. Don't forget to add an AkListener node to the tree.
 
 ### Using Callbacks with the AkEvent Node
 
