@@ -23,3 +23,5 @@ res://addons/Wwise/native/lib/win64/template_release/release/DSP
 ```  
 
 For other platforms, ensure you copy the plugins to the respective DSP directory in the platform's library folder.
+
+Make sure your plugin‘s version matches the integration‘s version. Plugins built for 23.1.x won’t work in 24.1.x for example.
