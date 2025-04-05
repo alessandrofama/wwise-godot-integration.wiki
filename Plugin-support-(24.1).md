@@ -1,10 +1,10 @@
 ## Plugin Support  
 
-The integration supports all factory plugins, as well as premium plugins that can be installed through the Wwise Launcher. It automatically detects the plugins used in your project and manages both the loading and export processes in the Godot Engine.  
+The integration supports all factory plugins, as well as all plugins that can be installed through the Wwise Launcher. It automatically detects the plugins used in your project and manages both the loading and export processes in the Godot Engine.  
 
-## Using Custom Plugins  
+## Using Custom or Third-Party Plugins  
 
-The integration also detects custom plugins in your project. If you are using a custom plugin, you must copy the plugin’s shared library into the dedicated DSP directory within the integration. For example, in the Editor build on Windows:  
+The integration also detects if you are using custom or third-party plugins in your Wwise project. If you are using a custom plugin, you must copy the plugin’s shared soundengine library into the dedicated DSP directory within the integration. For example, in the Editor build on Windows:  
 
 ```  
 res://addons/Wwise/native/lib/win64/editor/profile/DSP  
