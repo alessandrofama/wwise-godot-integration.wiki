@@ -9,7 +9,7 @@ To begin, download the integration .zip package from the [Releases page](https:/
 <img width="500" alt="Screenshot 2023-08-30 at 16 39 03" src="https://github.com/user-attachments/assets/1e033201-9c8a-47ff-a008-382d646387bb">
 <br><br>
 
-It's important to note that each release corresponds to a specific version of both the Wwise SDK and the Godot Engine. You can identify the compatibility of a release by checking its filename. For example, the release "Godot 4.3.0 stable" and "Wwise 2024.1.1" indicates compatibility with those versions.
+It's important to note that each release corresponds to a specific version of both the Wwise SDK and the Godot Engine. You can identify the compatibility of a release by checking its filename. For example, the release "Godot 4.3.0 stable" and "Wwise 2024.1.1" indicates compatibility with those versions. If you are using a double-precision build of the Godot Engine, please download the appropriate archive with the `double-precision` suffix.
 
 Once downloaded, extract the package to your Godot project root directory (ensure that Godot is closed during this step). Your project folder structure might look similar to this one after extracting the files to an empty project:
 
