@@ -1,4 +1,4 @@
-* 2024.1 / 4.3, 4.4, 4.5
+* Wwise 24.1, 25.1 / Godot 4.3, 4.4, 4.5
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(24.1))
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1))
   * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks-(24.1))
@@ -12,7 +12,7 @@
   * [Linux-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/Linux%E2%80%90specific-information-(24.1))
   * [Version Control](https://github.com/alessandrofama/wwise-godot-integration/wiki/Version-Control-(24.1))
   * [Important Migration Notes](https://github.com/alessandrofama/wwise-godot-integration/wiki/Important-Migration-Notes-(24.1))
-* 2023.1 / 4.1+
+* 2023.1 / 4.1
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
   * [Loading Soundbanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-Soundbanks)
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
