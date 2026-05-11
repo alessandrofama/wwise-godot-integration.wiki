@@ -57,7 +57,7 @@ If you've done this correct, the integration will detect the generated SoundBank
 
 ### The integration setup is now complete, and by following these three steps, you have successfully set up the Wwise Integration in Godot.
 
-Try to post your first Event by following this tutorial: https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events-(24.1)
+Try to post your first Event by following this tutorial: https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events
 
 ### Optional: Generating Wwise IDs in Godot
 
