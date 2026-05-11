@@ -3,7 +3,7 @@
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
   * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks)
   * [Setting RTPC Values](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-RTPC-Values)
-  * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switche)
+  * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches)
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States)
   * [Exporting a Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-a-Godot-Project)
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library)
