@@ -10,8 +10,9 @@
   * [Plugin Support](https://github.com/alessandrofama/wwise-godot-integration/wiki/Plugin-support)
   * [macOS-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/macOS%E2%80%90specific-information)
   * [Linux-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/Linux%E2%80%90specific-information)
+  * [Web-specific information](https://github.com/alessandrofama/wwise-godot-integration/wiki/https://github.com/alessandrofama/wwise-godot-integration/wiki/Web%E2%80%90specific-information)
   * [Version Control](https://github.com/alessandrofama/wwise-godot-integration/wiki/Version-Control)
-  * [Important Migration Notes](https://github.com/alessandrofama/wwise-godot-integration/wiki/Important-Migration-Notes-(24.1))
+  * [Important Migration Notes 24.1](https://github.com/alessandrofama/wwise-godot-integration/wiki/Important-Migration-Notes-(24.1))
 * 2023.1 / 4.1
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started-(4.0))
   * [Loading Soundbanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-Soundbanks)
