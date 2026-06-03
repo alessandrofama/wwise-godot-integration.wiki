@@ -1,3 +1,5 @@
+- Add the **Web** platform in the **Platform Manager** within Wwise Authoring. (Shift+Alt+P)
+
 - Enable the **Extension Support** option in the Web Export settings. This is required for the integration to function correctly.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/0d08bb18-439f-4018-81c2-dfd19fa9baf8" />
