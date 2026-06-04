@@ -1,4 +1,4 @@
-* Wwise 24.1, 25.1 / Godot 4.3, 4.4, 4.5.x, 4.6.x
+* Wwise 24.1, 25.1, 26.1 / Godot 4.3+
   * [Getting Started](https://github.com/alessandrofama/wwise-godot-integration/wiki/Getting-Started)
   * [Posting Events](https://github.com/alessandrofama/wwise-godot-integration/wiki/Posting-Events)
   * [Loading SoundBanks](https://github.com/alessandrofama/wwise-godot-integration/wiki/Loading-SoundBanks)
