@@ -1,5 +1,3 @@
-# Acoustics: Rooms, Portals, and Geometry
-
 The Wwise integration uses three building blocks to simulate how sound moves through your level:
 
 | Concept | Godot Node | What it represents |
