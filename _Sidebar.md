@@ -5,6 +5,7 @@
   * [Setting RTPC Values](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-RTPC-Values)
   * [Setting Switches](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-Switches)
   * [Setting States](https://github.com/alessandrofama/wwise-godot-integration/wiki/Setting-States)
+  * [Acoustics: Rooms, Portals, and Geometry](https://github.com/alessandrofama/wwise-godot-integration/wiki/Acoustics)
   * [Exporting a Godot Project](https://github.com/alessandrofama/wwise-godot-integration/wiki/Exporting-a-Godot-Project)
   * [Building the GDExtension Library](https://github.com/alessandrofama/wwise-godot-integration/wiki/Building-the-GDExtension-Library)
   * [Plugin Support](https://github.com/alessandrofama/wwise-godot-integration/wiki/Plugin-support)
