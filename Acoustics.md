@@ -7,7 +7,7 @@ The Wwise integration uses three building blocks to simulate how sound moves thr
 | **Geometry** | `AkGeometry3D` | Physical surfaces that block, absorb, or reflect sound. |
 | **Acoustic Volume** | `AkAcousticVolume3D` | A helper volume that creates a matched `AkRoom3D` and `AkGeometry3D` for you. |
 
-For deeper detail on how Wwise calculates spatial audio under the hood, see the [Rooms and Portals documentation](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=using_rooms_and_portals.html).
+For deeper detail on how Wwise's Rooms and Portals work under the hood, see the [Rooms and Portals documentation](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=using_rooms_and_portals.html).
 
 > **Before you start (Wwise Authoring checklist)**
 > * **For portals and walls:** Enable **Diffraction and Transmission** in your sound's Positioning settings.
