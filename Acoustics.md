@@ -84,7 +84,7 @@ A **reverb zone** gives part of a larger space its own acoustic character withou
 2. On its `AkRoom3D`, assign an **Aux Bus** and **Reverb Level**. If it overlaps a parent room, give the zone a higher **Room Priority** so objects inside it pick the zone.
 3. Enable **Enable Reverb Zone** and set **Parent Room** to the containing `AkRoom3D` (or leave it empty for Outdoors).
    * A parent room can have multiple zones, but each zone can only have one parent (and cannot reference itself or form a loop).
-4. On the zone's `AkGeometry3D`, set **TL** (Transmission Loss) to `0` on the open boundary faces where you want a smooth crossfade.
+4. On the zone's `AkGeometry3D`, set **TL** (Transmission Loss) to `0` on the open boundary faces where you want a smooth transition.
 5. Start with **Transition Region Width** at `1.0` and adjust it while moving the listener across the boundary.
 
 Because Wwise links a reverb zone directly to its parent, no portal is needed between them. Still use portals to connect to separate rooms.
