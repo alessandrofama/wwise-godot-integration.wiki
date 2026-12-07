@@ -95,7 +95,7 @@ Because Wwise links a reverb zone directly to its parent, no portal is needed be
 
 Surfaces tell Wwise how sound behaves when it hits or passes through a wall:
 * **Acoustic Texture:** Controls which frequencies bounce back as early reflections (used by **Wwise Reflect**).
-* **Transmission Loss (TL):** Controls how much sound is muffled when passing *through* a wall (`0` = passes straight through, `1` = maximum muffling).
+* **Transmission Loss (TL):** Controls how much sound is attenuated when passing *through* a wall (`0` = passes straight through, `1` = maximum attenuation).
 
 1. Select the `AkGeometry3D` node on your volume, mesh, or collision source.
 2. In **Surfaces**, use the **All Surfaces** row to set a baseline **Texture** and **TL** for the entire shape.
@@ -164,7 +164,7 @@ Check that:
 #### Room
 | Property | What it does |
 | --- | --- |
-| **Transmission Loss** | Fallback muffling value for the whole room (`0` to `1`). Used for room tone heard from adjacent rooms, room output spatialization, and direct transmission when geometry isn't handling it. Set a reasonable default even if you configure individual surfaces. |
+| **Transmission Loss** | Fallback value for the whole room (`0` to `1`). Used for room tone heard from adjacent rooms, room output spatialization, and direct transmission when geometry isn't handling it. Set a reasonable default even if you configure individual surfaces. |
 | **Distance Behavior** | Controls how this room affects distance math for parent or lower-priority overlapping rooms. **Substract** *(Inspector spelling)* treats it as a separate space and subtracts it; **Exclude** (experimental in Wwise) omits it from distance calculations. See [Room Distance Behavior](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=spatial_audio_roomsportals_distance.html). |
 | **Room Priority** | Resolves overlapping rooms. Higher numbers win (default: `100`). On a tie, Wwise picks the inner room. |
 | **Associated Geometry** | The `AkGeometry3D` defining the room's shape. Auto-assigned by `AkAcousticVolume3D`. |
