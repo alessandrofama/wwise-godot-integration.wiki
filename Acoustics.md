@@ -5,7 +5,7 @@ The Wwise integration uses three building blocks to simulate how sound moves thr
 | **Room** | `AkRoom3D` | An enclosed space (bedroom, hallway, warehouse) with its own reverb and ambience. |
 | **Portal** | `AkPortal3D` | An opening (doorway, window) that lets sound travel between rooms or outdoors. |
 | **Geometry** | `AkGeometry3D` | Physical surfaces that block, absorb, or reflect sound. |
-| **Acoustic Volume** | `AkAcousticVolume3D` | A helper box that creates a matched `AkRoom3D` and `AkGeometry3D` for you. |
+| **Acoustic Volume** | `AkAcousticVolume3D` | A helper volume that creates a matched `AkRoom3D` and `AkGeometry3D` for you. |
 
 For deeper detail on how Wwise calculates spatial audio under the hood, see the [Rooms and Portals documentation](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=using_rooms_and_portals.html).
 
