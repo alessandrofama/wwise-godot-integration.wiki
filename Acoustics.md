@@ -159,29 +159,39 @@ Check that:
 
 ### `AkRoom3D`
 
-#### Room
-| Property | What it does |
-| --- | --- |
-| **Transmission Loss** | Fallback value for the whole room (`0` to `1`). Used for room tone heard from adjacent rooms, room output spatialization, and direct transmission when geometry isn't handling it. Set a reasonable default even if you configure individual surfaces. |
-| **Distance Behavior** | Controls how this room affects distance math for parent or lower-priority overlapping rooms. **Substract** treats it as a separate space and subtracts it; **Exclude** (experimental in Wwise) omits it from distance calculations. See [Room Distance Behavior](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=spatial_audio_roomsportals_distance.html). |
-| **Room Priority** | Resolves overlapping rooms. Higher numbers win (default: `100`). On a tie, Wwise picks the inner room. |
-| **Associated Geometry** | The `AkGeometry3D` defining the room's shape. Auto-assigned by `AkAcousticVolume3D`. |
-| **Keep Registered** | Keeps the room's Wwise game object active for manual RTPC updates or ambience calls. (Unnecessary if a **Room Tone Event** is already set.) |
+### Room properties
 
-#### Room Reverb & Tone
+#### Room
+
 | Property | What it does |
 | --- | --- |
-| **Aux Bus** | The Wwise Auxiliary Bus providing the room's reverb. |
-| **Reverb Level** | Scales how much emitters send to the room's reverb bus (`0` to `1`, default: `1`). |
-| **Room Tone Event** | An Event posted on the room itself for diffuse ambient sound. Stops automatically when the room leaves the scene tree. (Use a positioned emitter for localized sources like a fan.) |
-| **Aux Send Level to Self** | Sends the room's own sounds (including room tone) to its reverb bus. `0` disables it. |
+| **Transmission Loss** | A representative loss value for the whole room, from `0` to `1`. Wwise uses it for room tone heard from another room, room output spatialization, and direct transmission when both rooms lack geometry enabled for reflection and diffraction. Geometry surface values provide more detailed direct transmission and override the room value. Set a representative room value even when using surface values. |
+| **Distance Behavior** | Controls how this room affects distance calculations for parent and lower-priority overlapping rooms. **Substract** (the Inspector's spelling) treats it as a distinct space and subtracts it from those rooms. **Exclude** leaves it out of their distance calculation; this option is experimental in Wwise. See [Room Distance Behavior](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=spatial_audio_roomsportals_distance.html). |
+| **Room Priority** | Decides which room wins when rooms overlap: a higher value takes priority. The default is `100`. If priorities tie, Wwise selects the inner room. |
+| **Associated Geometry** | Points to the `AkGeometry3D` that defines the room's shape. A volume sets this up for you. For a custom room, assign it yourself. |
+| **Keep Registered** | Keeps the room's Wwise game object registered, which is useful for calls such as RTPC updates or manually posted ambience. An assigned **Room Tone Event** already keeps it registered. |
+
+#### Room Reverb
+
+| Property | What it does |
+| --- | --- |
+| **Aux Bus** | The Wwise Auxiliary Bus used for the room's reverb. |
+| **Reverb Level** | Scales the send from emitters to the room's bus, from `0` to `1`. The default is `1`. |
+
+#### Room Tone
+
+| Property | What it does |
+| --- | --- |
+| **Room Tone Event** | An Event posted on the room game object for diffuse ambience. The integration stops it when the room leaves the tree. Use a separate positioned emitter for a source such as a fan. |
+| **Aux Send Level to Self** | Adds reverb to sounds posted on the room game object, including room tone. `0` disables this send. It is separate from **Reverb Level**, which controls sends from emitters. |
 
 #### Reverb Zone
+
 | Property | What it does |
 | --- | --- |
-| **Enable Reverb Zone** | Turns this room into a portal-free reverb zone. |
-| **Parent Room** | The containing `AkRoom3D` (leave empty for Outdoors). |
-| **Transition Region Width** | Width of the crossfade zone centered on triangles with `0` transmission loss. |
+| **Enable Reverb Zone** | Makes this room a reverb zone. |
+| **Parent Room** | The room containing the zone. Leave it empty to use Outdoors. A parent can have several zones; each zone has one parent. |
+| **Transition Region Width** | The width of the transition centered on the zone's geometry. Wwise applies it at triangles with `0` transmission loss. A wider region gives you more space over which to transition. |
 
 ### `AkPortal3D`
 | Property | What it does |
