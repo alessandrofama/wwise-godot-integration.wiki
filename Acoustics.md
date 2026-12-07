@@ -31,7 +31,7 @@ For any box-shaped space, `AkAcousticVolume3D` is the fastest way to start.
 
 <img width="2976" alt="akacousticvolume3d" src="https://github.com/user-attachments/assets/55af49c7-d5d6-48a3-9c81-911c37fa788e" vspace="20" />
 
-Wwise uses the room's geometry to automatically track which room a listener or sound source is in—you do not need to write area-entry or exit signals. For non-box shapes, see [Use custom geometry for a room](#use-custom-geometry-for-a-room).
+Wwise uses the room's geometry to automatically track which room a listener or sound source is in, you do not need to write area-entry or exit signals. For non-box shapes, see [Use custom geometry for a room](#use-custom-geometry-for-a-room).
 
 ## 2. Add reverb to a room
 
@@ -76,11 +76,11 @@ func set_door_open(is_open: bool) -> void:
 
 You can also check the state with `get_current_state()` or restore **Initial State** with `reset_portal_state()`.
 
-> **Note:** Closing a portal does not always make a sound completely silent—sound can still pass through walls (transmission) or travel through other open doorways.
+> **Note:** Closing a portal does not always make a sound completely silent, sound can still pass through walls (transmission) or travel through other open doorways.
 
 ## 4. Set up a reverb zone
 
-A **reverb zone** gives part of a larger space its own acoustic character without needing a doorway or portal—for example, an alcove inside a hall or a covered porch open to Outdoors.
+A **reverb zone** gives part of a larger space its own acoustic character without needing a doorway or portal, for example, an alcove inside a hall or a covered porch open to Outdoors.
 
 1. Add an `AkAcousticVolume3D` and size it around the sub-area.
 2. On its `AkRoom3D`, assign an **Aux Bus** and **Reverb Level**. If it overlaps a parent room, give the zone a higher **Room Priority** so objects inside it pick the zone.
@@ -99,7 +99,7 @@ Surfaces tell Wwise how sound behaves when it hits or passes through a wall:
 
 1. Select the `AkGeometry3D` node on your volume, mesh, or collision source.
 2. In **Surfaces**, use the **All Surfaces** row to set a baseline **Texture** and **TL** for the entire shape.
-3. Override individual rows where materials differ—for example, carpet on the floor and concrete on the walls. On an upright volume, `-Y` is the floor and `+Y` is the ceiling.
+3. Override individual rows where materials differ, for example, carpet on the floor and concrete on the walls. On an upright volume, `-Y` is the floor and `+Y` is the ceiling.
 
 <img width="3838" alt="akgeometry-surfaces" src="https://github.com/user-attachments/assets/bde0e51c-e5e0-46ec-9776-12f91de2ff6d" vspace="20" />
 
@@ -116,7 +116,7 @@ For irregular rooms, use a simplified, watertight shell instead of a detailed le
 1. Add a `MeshInstance3D` with a closed room shell.
 2. Add an `AkGeometry3D` as a direct child of the mesh (it inherits the mesh's triangles and transform).
 3. Add an `AkRoom3D` and assign the `AkGeometry3D` to **Associated Geometry**.
-4. Keep the shell closed across doorways—portals will cut the acoustic openings for you.
+4. Keep the shell closed across doorways, portals will cut the acoustic openings for you.
 
 ```text
 CustomAcoustics (Node3D)
@@ -130,7 +130,7 @@ CustomAcoustics (Node3D)
 
 ### Standalone walls and obstacles
 
-You can use `AkGeometry3D` without an `AkRoom3D`—for example, on a freestanding wall or pillar that blocks or reflects sound. Open meshes work fine for propagation; only room containment requires a closed shape.
+You can use `AkGeometry3D` without an `AkRoom3D`, for example, on a freestanding wall or pillar that blocks or reflects sound. Open meshes work fine for propagation. Only room containment requires a closed shape.
 
 If you use a simple `AkAcousticVolume3D` for room containment *plus* detailed meshes for walls, turn off **Use for Reflections and Diffraction** on the volume's `AkGeometry3D` so Wwise does not calculate the same walls twice.
 
@@ -166,7 +166,7 @@ Check that:
 | --- | --- |
 | **Transmission Loss** | Fallback muffling value for the whole room (`0` to `1`). Used for room tone heard from adjacent rooms, room output spatialization, and direct transmission when geometry isn't handling it. Set a reasonable default even if you configure individual surfaces. |
 | **Distance Behavior** | Controls how this room affects distance math for parent or lower-priority overlapping rooms. **Substract** *(Inspector spelling)* treats it as a separate space and subtracts it; **Exclude** (experimental in Wwise) omits it from distance calculations. See [Room Distance Behavior](https://www.audiokinetic.com/en/public-library/2026.1.5_9357/?source=SDK&id=spatial_audio_roomsportals_distance.html). |
-| **Room Priority** | Resolves overlapping rooms—higher numbers win (default: `100`). On a tie, Wwise picks the inner room. |
+| **Room Priority** | Resolves overlapping rooms. Higher numbers win (default: `100`). On a tie, Wwise picks the inner room. |
 | **Associated Geometry** | The `AkGeometry3D` defining the room's shape. Auto-assigned by `AkAcousticVolume3D`. |
 | **Keep Registered** | Keeps the room's Wwise game object active for manual RTPC updates or ambience calls. (Unnecessary if a **Room Tone Event** is already set.) |
 
